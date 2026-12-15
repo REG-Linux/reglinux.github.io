@@ -3,7 +3,7 @@ title: AYANEO Pocket ACE
 description: REG Linux on AYANEO Pocket ACE powered by Qualcomm 8gen2 (SM8550).
 manufacturer: AYANEO
 slug: ayaneo/pocket-ace
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # AYANEO Pocket ACE
@@ -17,7 +17,7 @@ generated: 2026-11-24 11:02:08
 ## Install REG Linux
 
 !!! note
-    This device has a Qualcomm SoC. Qualcomm devices are not part of the REG Linux 26.12 release: no image is published for them yet. They need a bootloader change before REG Linux can start from the card, and that step will be documented once it is verified for this device.
+    This device has a Qualcomm SoC and is not part of the REG Linux 26.12 release: it has not been tested. Qualcomm handhelds start REG Linux through OpenABL, a replacement bootloader; the steps will be documented once they are verified for this device.
 
 1. Download the image for this device, a `reglinux-<target>-<board>-<version>.img.gz`
    file, from the [download page](https://reglinux.org/download/). REG Linux is in

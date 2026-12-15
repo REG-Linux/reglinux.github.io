@@ -3,7 +3,7 @@ title: X96 Air
 description: REG Linux on X96 Air powered by Amlogic S905X3.
 manufacturer: X96
 slug: x96/air
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # X96 Air

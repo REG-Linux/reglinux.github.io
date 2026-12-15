@@ -1,7 +1,7 @@
 ---
 title: ODROID-M1S
 description: ODROID-M1S — single-board computer powered by Rockchip RK3566/RK3568.
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # ODROID-M1S

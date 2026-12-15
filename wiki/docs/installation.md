@@ -113,4 +113,21 @@ Write the image to a USB stick or card and choose it in the firmware boot menu.
 
 ### Qualcomm devices
 
-Qualcomm-based handhelds are not part of the 26.12 release.
+The stock bootloader of Qualcomm handhelds starts Android only. REG Linux starts
+through [OpenABL](https://github.com/OpenHandheldCollective/OpenABL), a replacement
+bootloader from the Open Handheld Collective. Install it once, from Android:
+
+1. Install the OpenABL installer app on the device, from the OpenABL project
+   page. It needs root access and an internet connection.
+   - Retroid: root comes from *Handheld Settings → Advanced → Run script as root*.
+   - AYN, AYANEO and Mangmi: the app finds the vendor root service by itself.
+2. Run the installer. It saves a copy of the stock bootloader in
+   `Download/OpenABL/` on the device: **copy that folder to your computer**, it
+   is the way back to stock.
+3. Write the REG Linux image to a microSD card and insert it. With a card that
+   holds REG Linux, OpenABL starts it; without one, it shows its menu, from which
+   Android still starts.
+
+The Qualcomm images serve several models of one brand: the boot menu of REG
+Linux lists them, pick yours. See [REG Linux 26.12 devices](release.md) for
+which Qualcomm handhelds are in the release.

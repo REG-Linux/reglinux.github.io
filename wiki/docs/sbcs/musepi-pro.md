@@ -1,7 +1,7 @@
 ---
 title: MusePi Pro
 description: MusePi Pro — single-board computer powered by SpacemiT K1.
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # MusePi Pro

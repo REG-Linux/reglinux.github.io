@@ -3,7 +3,7 @@ title: Unknown Powkiddy
 description: REG Linux on Unknown Powkiddy powered by Allwinner A133.
 manufacturer: Unknown
 slug: unknown/powkiddy
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # Unknown Powkiddy

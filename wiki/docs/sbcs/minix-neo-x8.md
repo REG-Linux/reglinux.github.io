@@ -1,10 +1,13 @@
 ---
 title: Minix Neo X8
 description: Minix Neo X8 — device powered by Amlogic S812.
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # Minix Neo X8
+
+!!! warning "Experimental in REG Linux 26.12"
+    An image for this device is part of the REG Linux 26.12 release, as experimental. It has not been tested on this release yet.
 
 Minix Neo X8 — device powered by Amlogic S812.
 

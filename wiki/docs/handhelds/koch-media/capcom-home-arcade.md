@@ -3,10 +3,13 @@ title: Capcom Home Arcade
 description: REG Linux on Capcom Home Arcade powered by Allwinner H3.
 manufacturer: Koch Media
 slug: koch media/capcom-home-arcade
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # Capcom Home Arcade
+
+!!! success "In REG Linux 26.12"
+    An image for this device is part of the REG Linux 26.12 release.
 
 
 ## Hardware & Compatibility

@@ -1,10 +1,13 @@
 ---
 title: HardKernel ODROID XU3/XU4
 description: HardKernel ODROID XU3/XU4 — single-board computer powered by Samsung Exynos 5422.
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # HardKernel ODROID XU3/XU4
+
+!!! warning "Experimental in REG Linux 26.12"
+    An image for this device is part of the REG Linux 26.12 release, as experimental. Not tested on the 7.3 kernel yet.
 
 HardKernel ODROID XU3/XU4 — single-board computer powered by Samsung Exynos 5422.
 

@@ -55,6 +55,8 @@ nav:
 - Devices:
   - Overview: devices/index.md
   - Compatibility: devices/compatibility.md
+  - REG Linux 26.12 devices: release.md
+  - "Anbernic H700: device trees": handhelds/anbernic/h700-device-trees.md
   - Single-Board Computers:
     - Overview:
       - Catalog: sbcs/catalog.md

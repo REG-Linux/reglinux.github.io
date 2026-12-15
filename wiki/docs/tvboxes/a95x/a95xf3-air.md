@@ -3,7 +3,7 @@ title: A95X F3 Air
 description: REG Linux on A95X F3 Air powered by Amlogic S905X3.
 manufacturer: A95X
 slug: a95x/f3-air
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:39
 ---
 
 # A95X F3 Air

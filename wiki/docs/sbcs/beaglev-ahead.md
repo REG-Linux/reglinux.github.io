@@ -1,7 +1,7 @@
 ---
 title: BeagleBoard Ahead
 description: BeagleBoard Ahead — single-board computer powered by T-Head TH1520.
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # BeagleBoard Ahead

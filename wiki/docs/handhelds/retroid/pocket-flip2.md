@@ -3,10 +3,13 @@ title: Retroid Pocket Flip2
 description: REG Linux on Retroid Pocket Flip2 powered by Qualcomm SD865 (SM8250).
 manufacturer: Retroid
 slug: retroid/pocket-flip2
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # Retroid Pocket Flip2
+
+!!! info "Planned for REG Linux 26.12"
+    This device goes into the REG Linux 26.12 release only if it is ready in time.
 
 
 ## Hardware & Compatibility
@@ -17,7 +20,7 @@ generated: 2026-11-24 11:02:08
 ## Install REG Linux
 
 !!! note
-    This device has a Qualcomm SoC. Qualcomm devices are not part of the REG Linux 26.12 release: no image is published for them yet. They need a bootloader change before REG Linux can start from the card, and that step will be documented once it is verified for this device.
+    This device has a Qualcomm SoC. Its stock bootloader cannot start REG Linux from the card: REG Linux starts through OpenABL, a replacement bootloader, which has to be installed first. See [Install: Qualcomm devices](https://reglinux.org/wiki/installation/#qualcomm-devices).
 
 1. Download the image for this device, a `reglinux-<target>-<board>-<version>.img.gz`
    file, from the [download page](https://reglinux.org/download/). REG Linux is in

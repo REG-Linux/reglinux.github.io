@@ -27,6 +27,8 @@ MKDOCS_YML = REPO_ROOT / "wiki" / "mkdocs.yml"
 NAV_BEGIN = "    # BEGIN generated handhelds nav (compat/scripts/generate_wiki.py)"
 NAV_END = "    # END generated handhelds nav"
 CANONICAL_JSON = Path(__file__).resolve().parent / "devices_canonical.json"
+RELEASE_YML = REPO_ROOT / "_data" / "release_devices.yml"
+DOWNLOAD_MAP_YML = REPO_ROOT / "_data" / "download_map.yml"
 
 # Type → wiki directory
 TYPE_DIRS = {
@@ -85,19 +87,69 @@ REG Linux runs from the card and leaves the device's internal storage alone."""
 
 # Devices that don't simply boot from the card (verified notes go in wiki/notes/<id>.md)
 BOOT_CAVEATS = {
-    "qualcomm": "This device has a Qualcomm SoC. Qualcomm devices are not part of the "
-                "REG Linux 26.12 release: no image is published for them yet. They need a "
-                "bootloader change before REG Linux can start from the card, and that step "
-                "will be documented once it is verified for this device.",
+    "qualcomm": "This device has a Qualcomm SoC and is not part of the REG Linux {release} "
+                "release: it has not been tested. Qualcomm handhelds start REG Linux through "
+                "OpenABL, a replacement bootloader; the steps will be documented once they "
+                "are verified for this device.",
+    "qualcomm-release": "This device has a Qualcomm SoC. Its stock bootloader cannot start "
+                        "REG Linux from the card: REG Linux starts through OpenABL, a "
+                        "replacement bootloader, which has to be installed first. See "
+                        "[Install: Qualcomm devices](https://reglinux.org/wiki/installation/#qualcomm-devices).",
     "x86": "This is an x86_64 device: write the image to a USB stick or microSD card and pick "
            "it from the firmware boot menu.",
 }
 
 
+def load_release() -> tuple[str, dict[str, dict]]:
+    """Release name and {device-id: {"status", "note"}} from _data/release_devices.yml."""
+    if not RELEASE_YML.exists():
+        return "", {}
+    with open(RELEASE_YML) as f:
+        data = yaml.safe_load(f) or {}
+    devices = {}
+    for dev_id, entry in (data.get("devices") or {}).items():
+        if isinstance(entry, str):
+            entry = {"status": entry}
+        status = entry.get("status", "")
+        if status not in RELEASE_STATUSES:
+            sys.exit(f"{RELEASE_YML.name}: {dev_id}: unknown status {status!r}")
+        devices[dev_id] = {"status": status, "note": entry.get("note", "")}
+    return str(data.get("release", "")), devices
+
+
+# status -> (admonition type, title, sentence, default note when the entry has none)
+RELEASE_STATUSES = {
+    "supported": ("success", "In REG Linux {release}",
+                  "An image for this device is part of the REG Linux {release} release.", ""),
+    "experimental": ("warning", "Experimental in REG Linux {release}",
+                     "An image for this device is part of the REG Linux {release} release, "
+                     "as experimental.", "It has not been tested on this release yet."),
+    "pending": ("info", "Planned for REG Linux {release}",
+                "This device goes into the REG Linux {release} release only if it is ready "
+                "in time.", ""),
+}
+
+
+RELEASE, RELEASE_DEVICES = load_release()
+
+
+def release_banner(dev_id: str) -> str:
+    """Admonition giving the device's status in the current release, or ""."""
+    entry = RELEASE_DEVICES.get(dev_id)
+    if not entry:
+        return ""
+    kind, title, text, default_note = RELEASE_STATUSES[entry["status"]]
+    note = entry["note"] or default_note
+    body = text.format(release=RELEASE) + (" " + note if note else "")
+    return f'!!! {kind} "{title.format(release=RELEASE)}"\n    {body}\n\n'
+
+
 def boot_caveat(device: dict) -> str:
     soc = (device.get("soc_name", "") or "").lower()
     if "qualcomm" in soc or "snapdragon" in soc:
-        return BOOT_CAVEATS["qualcomm"]
+        if device.get("id") in RELEASE_DEVICES:
+            return BOOT_CAVEATS["qualcomm-release"]
+        return BOOT_CAVEATS["qualcomm"].format(release=RELEASE or "current")
     if any(x in soc for x in ("intel", "amd", "x86")) or device.get("id", "") in ("valve-steam-deck", "asus-rog-ally"):
         return BOOT_CAVEATS["x86"]
     return ""
@@ -260,7 +312,7 @@ generated: {now}
 
 # {title}
 
-{widget}
+{release_banner(dev_id)}{widget}
 {tail}
 """
     return page
@@ -321,7 +373,7 @@ generated: {now}
 
 # {title}
 
-{lede}
+{release_banner(dev_id)}{lede}
 
 {widget}
 {tail}
@@ -401,6 +453,64 @@ def generate_data_files(devices_raw: dict, socs_raw: dict) -> None:
     print(f"  Wrote {WIKI_DATA / 'socs.json'} ({len(socs_raw)} SoCs)")
 
 
+RELEASE_SECTIONS = [
+    ("handheld", "Handhelds"),
+    ("console", "Consoles"),
+    ("sbc", "Single-board computers"),
+    ("tvbox", "TV boxes"),
+    ("pc", "PCs"),
+]
+
+
+def write_release_page(pages: dict[str, tuple[str, str, str, str]]) -> None:
+    """wiki/docs/release.md: every device of the release, its status and image.
+
+    pages: device-id -> (type, title, SoC, page path relative to wiki/docs).
+    """
+    if not RELEASE_DEVICES:
+        return
+    with open(DOWNLOAD_MAP_YML) as f:
+        images = yaml.safe_load(f) or {}
+    missing = [d for d in RELEASE_DEVICES if d not in pages]
+    if missing:
+        sys.exit(f"{RELEASE_YML.name}: no device page for {', '.join(missing)}")
+    labels = {"supported": "Supported", "experimental": "Experimental", "pending": "If ready in time"}
+    lines = [
+        "---",
+        f"title: REG Linux {RELEASE} devices",
+        f"description: Devices with an image in the REG Linux {RELEASE} release.",
+        "---",
+        "",
+        f"# REG Linux {RELEASE} devices",
+        "",
+        f"The REG Linux {RELEASE} release publishes an image for the devices below.",
+        "",
+        "- **Supported**: tested by the team on the release images.",
+        "- **Experimental**: the image is published, but it has not been tested on this",
+        "  release or has known issues. Reports are welcome.",
+        "- **If ready in time**: the device goes into the release only if it is ready.",
+        "",
+        "Several devices share one image: the *Image* column gives the name to look for",
+        "on the [download page](https://reglinux.org/download/).",
+    ]
+    for type_key, heading in RELEASE_SECTIONS:
+        rows = sorted(
+            (pages[d][1], d) for d in RELEASE_DEVICES if pages[d][0] == type_key)
+        if not rows:
+            continue
+        lines += ["", f"## {heading}", "", "| Device | SoC | Status | Image | Notes |",
+                  "|---|---|---|---|---|"]
+        for title, dev_id in rows:
+            _, _, soc, path = pages[dev_id]
+            entry = RELEASE_DEVICES[dev_id]
+            image = images.get(dev_id, "")
+            image = f"`{image}`" if image else "—"
+            lines.append(f"| [{title}]({path}) | {soc or '—'} | {labels[entry['status']]} "
+                         f"| {image} | {entry['note'] or ''} |")
+    lines.append("")
+    (WIKI_DOCS / "release.md").write_text("\n".join(lines), encoding="utf-8")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Generate wiki pages from device data")
     parser.add_argument("--dry-run", action="store_true", help="Report only, don't write files")
@@ -435,6 +545,7 @@ def main() -> None:
     generated = 0
     skipped = 0
     handheld_pages: list[tuple[str, str, str]] = []
+    release_pages: dict[str, tuple[str, str, str, str]] = {}
 
     for dev_id, dev in sorted(devices_raw.items()):
         # Detect type using canonical JSON if available, else patterns
@@ -525,6 +636,10 @@ def main() -> None:
             preserved = extract_manual_sections(out_path)
             content = generate_sbc_page(device, soc, preserved, widget_url)
 
+        release_type = device_type if device_type in dict(RELEASE_SECTIONS) else "sbc"
+        release_pages[dev_id] = (release_type, device["title"], soc_name,
+                                 out_path.relative_to(WIKI_DOCS).as_posix())
+
         if args.dry_run:
             exists = "overwrite" if out_path.exists() else "NEW"
             pres = " [preserved manual sections]" if preserved else ""
@@ -543,6 +658,7 @@ def main() -> None:
         generate_data_files(devices_raw, socs_raw)
         write_handheld_index(handheld_pages)
         write_handheld_nav(handheld_pages)
+        write_release_page(release_pages)
 
     print("Done.")
 

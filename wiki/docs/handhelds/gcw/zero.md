@@ -3,7 +3,7 @@ title: GCW Zero
 description: REG Linux on GCW Zero powered by Ingenic JZ4770.
 manufacturer: GCW
 slug: gcw/zero
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # GCW Zero

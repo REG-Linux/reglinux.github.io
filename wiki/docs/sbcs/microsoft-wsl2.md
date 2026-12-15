@@ -1,7 +1,7 @@
 ---
 title: Microsoft
 description: Microsoft pairs the Microsoft WSL2 (x86_64) SoC with the REG Linux stack for a polished retro console.
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # Microsoft

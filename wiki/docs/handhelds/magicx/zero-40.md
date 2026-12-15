@@ -3,7 +3,7 @@ title: MagicX Zero 40
 description: REG Linux on MagicX Zero 40 powered by Allwinner A133.
 manufacturer: MagicX
 slug: magicx/zero-40
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 16:29:40
 ---
 
 # MagicX Zero 40
