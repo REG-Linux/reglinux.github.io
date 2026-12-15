@@ -1,7 +1,9 @@
 ---
 title: Banana Pi M7
 description: Banana Pi M7 — single-board computer powered by Rockchip RK3588.
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Banana Pi M7

@@ -3,7 +3,9 @@ title: Steam Deck
 description: REG Linux on Steam Deck powered by AMD Zen 2 APU.
 manufacturer: Valve
 slug: x86_64/steam-deck
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Steam Deck

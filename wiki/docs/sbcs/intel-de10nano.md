@@ -1,7 +1,9 @@
 ---
 title: Intel DE10-Nano
 description: Intel DE10-Nano — device powered by Intel Cyclone V.
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Intel DE10-Nano

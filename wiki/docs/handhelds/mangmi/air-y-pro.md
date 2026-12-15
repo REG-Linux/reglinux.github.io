@@ -3,7 +3,9 @@ title: Mangmi Air Y Pro
 description: REG Linux on Mangmi Air Y Pro powered by Qualcomm SD865 (SM8250).
 manufacturer: Mangmi
 slug: mangmi/air-y-pro
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Mangmi Air Y Pro

@@ -3,7 +3,9 @@ title: Retroid Pocket RPMINIV2
 description: REG Linux on Retroid Pocket RPMINIV2 powered by Qualcomm SD865 (SM8250).
 manufacturer: Retroid
 slug: retroid/pocket-rpminiv2
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Retroid Pocket RPMINIV2

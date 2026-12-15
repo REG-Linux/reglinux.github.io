@@ -1,7 +1,9 @@
 ---
 title: Orange Pi 800
 description: Orange Pi 800 — single-board computer powered by Rockchip RK3399.
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Orange Pi 800

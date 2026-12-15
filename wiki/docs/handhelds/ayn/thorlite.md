@@ -3,7 +3,9 @@ title: Ayn Thorlite
 description: REG Linux on Ayn Thorlite powered by Qualcomm SD865 (SM8250).
 manufacturer: Ayn
 slug: ayn/thorlite
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Ayn Thorlite

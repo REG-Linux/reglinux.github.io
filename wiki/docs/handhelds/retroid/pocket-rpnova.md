@@ -3,7 +3,9 @@ title: Retroid Pocket Rpnova
 description: REG Linux on Retroid Pocket Rpnova powered by Qualcomm 8gen2 (SM8550).
 manufacturer: Retroid
 slug: retroid/pocket-rpnova
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Retroid Pocket Rpnova

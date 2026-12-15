@@ -1,7 +1,9 @@
 ---
 title: Raspberry Pi 5
 description: Raspberry Pi 5 — single-board computer powered by Broadcom BCM2712.
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Raspberry Pi 5

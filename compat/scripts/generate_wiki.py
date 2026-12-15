@@ -24,8 +24,8 @@ WIKI_DATA = WIKI_DOCS / "assets" / "data"
 # REG-verified, hand-written notes appended to a device page: wiki/notes/<device-id>.md
 WIKI_NOTES = REPO_ROOT / "wiki" / "notes"
 MKDOCS_YML = REPO_ROOT / "wiki" / "mkdocs.yml"
-NAV_BEGIN = "    # BEGIN generated handhelds nav (compat/scripts/generate_wiki.py)"
-NAV_END = "    # END generated handhelds nav"
+NAV_BEGIN = "    # BEGIN generated device nav (compat/scripts/generate_wiki.py)"
+NAV_END = "    # END generated device nav"
 CANONICAL_JSON = Path(__file__).resolve().parent / "devices_canonical.json"
 RELEASE_YML = REPO_ROOT / "_data" / "release_devices.yml"
 DOWNLOAD_MAP_YML = REPO_ROOT / "_data" / "download_map.yml"
@@ -131,6 +131,22 @@ RELEASE_STATUSES = {
 
 
 RELEASE, RELEASE_DEVICES = load_release()
+
+
+def search_meta(dev_id: str) -> str:
+    """Front-matter lines hiding a device outside the release from the wiki search.
+
+    Its page is still built (and listed in the sitemap): only the menus, the
+    device indexes and the search leave it out.
+    """
+    if RELEASE_DEVICES and dev_id not in RELEASE_DEVICES:
+        return "search:\n  exclude: true\n"
+    return ""
+
+
+def in_release(dev_id: str) -> bool:
+    """True when the device is listed in menus and indexes (all devices without a release list)."""
+    return not RELEASE_DEVICES or dev_id in RELEASE_DEVICES
 
 
 def release_banner(dev_id: str) -> str:
@@ -308,7 +324,7 @@ description: REG Linux on {title} powered by {soc_name}.
 manufacturer: {brand}
 slug: {slug}
 generated: {now}
----
+{search_meta(dev_id)}---
 
 # {title}
 
@@ -369,7 +385,7 @@ def generate_sbc_page(device: dict, soc: dict | None, preserved_sections: str | 
 title: {title}
 description: {lede[:200]}
 generated: {now}
----
+{search_meta(dev_id)}---
 
 # {title}
 
@@ -381,7 +397,19 @@ generated: {now}
     return page
 
 
-def grouped_handhelds(pages: list[tuple[str, str, str]]) -> dict[str, list[tuple[str, str]]]:
+# Device sections of the nav: (key, title, overview pages)
+SBC_OVERVIEW = [
+    ("Allwinner Boards", "sbcs/allwinner.md"),
+    ("Amlogic Boards", "sbcs/amlogic.md"),
+    ("Broadcom Boards", "sbcs/broadcom.md"),
+    ("Qualcomm Boards", "sbcs/qualcomm.md"),
+    ("Mediatek Boards", "sbcs/mediatek.md"),
+    ("Samsung Boards", "sbcs/samsung.md"),
+    ("Rockchip Boards", "sbcs/rockchip.md"),
+]
+
+
+def grouped(pages: list[tuple[str, str, str]]) -> dict[str, list[tuple[str, str]]]:
     groups: dict[str, list[tuple[str, str]]] = {}
     for brand, title, rel in sorted(pages, key=lambda p: (p[0].lower(), p[1].lower())):
         groups.setdefault(brand, []).append((title, rel))
@@ -389,7 +417,12 @@ def grouped_handhelds(pages: list[tuple[str, str, str]]) -> dict[str, list[tuple
 
 
 def write_handheld_index(pages: list[tuple[str, str, str]]) -> None:
-    """handhelds/index.md: every handheld page, grouped by manufacturer."""
+    """handhelds/index.md: handheld pages listed in the menus, grouped by manufacturer."""
+    intro = ("Handhelds in the [REG Linux " + RELEASE + " release](../release.md), grouped by "
+             "manufacturer. Each page gives the device's status, its hardware and how to "
+             "install REG Linux.") if RELEASE_DEVICES else (
+             "Each page shows the device's REG Linux status, its hardware and how to "
+             "install REG Linux.")
     lines = [
         "---",
         "title: Handhelds",
@@ -398,11 +431,10 @@ def write_handheld_index(pages: list[tuple[str, str, str]]) -> None:
         "",
         "# Handhelds",
         "",
-        "Each page shows the device's REG Linux status, its hardware and how to",
-        "install REG Linux. The status comes from the compatibility matrix.",
+        intro,
         "",
     ]
-    for brand, items in grouped_handhelds(pages).items():
+    for brand, items in grouped(pages).items():
         lines.append(f"## {brand}")
         lines.append("")
         for title, rel in items:
@@ -412,18 +444,33 @@ def write_handheld_index(pages: list[tuple[str, str, str]]) -> None:
     (WIKI_DOCS / "handhelds" / "index.md").write_text("\n".join(lines), encoding="utf-8")
 
 
-def write_handheld_nav(pages: list[tuple[str, str, str]]) -> None:
-    """Replace the Handhelds part of the nav in mkdocs.yml, between NAV_BEGIN and NAV_END."""
+def write_device_nav(sections: dict[str, list[tuple[str, str, str]]]) -> None:
+    """Replace the device part of the nav in mkdocs.yml, between NAV_BEGIN and NAV_END.
+
+    sections: "handheld" / "sbc" / "tvbox" -> [(brand, title, page)], already
+    limited to the devices shown in menus.
+    """
     text = MKDOCS_YML.read_text(encoding="utf-8")
     start, end = text.find(NAV_BEGIN), text.find(NAV_END)
     if start < 0 or end < 0:
-        print("  mkdocs.yml has no generated handhelds nav markers, nav left alone")
+        print("  mkdocs.yml has no generated device nav markers, nav left alone")
         return
+
+    def brand_block(pages):
+        out = []
+        for brand, items in grouped(pages).items():
+            out.append(f"    - \"{brand}\":")
+            for title, rel in items:
+                out.append(f"      - \"{title}\": {rel}")
+        return out
+
     block = [NAV_BEGIN, "  - Handhelds:", "    - Overview: handhelds/index.md"]
-    for brand, items in grouped_handhelds(pages).items():
-        block.append(f"    - {brand}:")
-        for title, rel in items:
-            block.append(f"      - \"{title}\": {rel}")
+    block += brand_block(sections.get("handheld", []))
+    block += ["  - Single-Board Computers:", "    - Overview:"]
+    block += [f"      - {title}: {rel}" for title, rel in SBC_OVERVIEW]
+    block += brand_block(sections.get("sbc", []))
+    if sections.get("tvbox"):
+        block += ["  - TV Boxes:"] + brand_block(sections["tvbox"])
     text = text[:start] + "\n".join(block) + "\n" + text[end:]
     MKDOCS_YML.write_text(text, encoding="utf-8")
 
@@ -544,7 +591,7 @@ def main() -> None:
 
     generated = 0
     skipped = 0
-    handheld_pages: list[tuple[str, str, str]] = []
+    nav_sections: dict[str, list[tuple[str, str, str]]] = {}
     release_pages: dict[str, tuple[str, str, str, str]] = {}
 
     for dev_id, dev in sorted(devices_raw.items()):
@@ -627,8 +674,6 @@ def main() -> None:
             # other projects' docs). Verified notes go in wiki/notes/<id>.md.
             preserved = None
             content = generate_handheld_page(device, soc, widget_url)
-            if device_type in ("handheld", "console", "pc"):
-                handheld_pages.append((brand or "Other", device["title"], out_path.relative_to(WIKI_DOCS).as_posix()))
         else:
             out_dir = WIKI_DOCS / "sbcs"
             filename = f"{dev_id}.md"
@@ -637,8 +682,11 @@ def main() -> None:
             content = generate_sbc_page(device, soc, preserved, widget_url)
 
         release_type = device_type if device_type in dict(RELEASE_SECTIONS) else "sbc"
-        release_pages[dev_id] = (release_type, device["title"], soc_name,
-                                 out_path.relative_to(WIKI_DOCS).as_posix())
+        page_rel = out_path.relative_to(WIKI_DOCS).as_posix()
+        release_pages[dev_id] = (release_type, device["title"], soc_name, page_rel)
+        if in_release(dev_id):
+            section = {"console": "handheld", "pc": "handheld"}.get(release_type, release_type)
+            nav_sections.setdefault(section, []).append((brand or "Other", device["title"], page_rel))
 
         if args.dry_run:
             exists = "overwrite" if out_path.exists() else "NEW"
@@ -656,8 +704,8 @@ def main() -> None:
     if not args.dry_run:
         print("\nGenerating data files...")
         generate_data_files(devices_raw, socs_raw)
-        write_handheld_index(handheld_pages)
-        write_handheld_nav(handheld_pages)
+        write_handheld_index(nav_sections.get("handheld", []))
+        write_device_nav(nav_sections)
         write_release_page(release_pages)
 
     print("Done.")

@@ -3,7 +3,9 @@ title: Retroid Pocket RP5 Visionox
 description: REG Linux on Retroid Pocket RP5 Visionox powered by Qualcomm SD865 (SM8250).
 manufacturer: Retroid
 slug: retroid/pocket-rp5-visionox
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Retroid Pocket RP5 Visionox

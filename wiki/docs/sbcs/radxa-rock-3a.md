@@ -1,7 +1,9 @@
 ---
 title: Radxa 3A
 description: Radxa 3A — single-board computer powered by Rockchip RK3566/RK3568.
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Radxa 3A

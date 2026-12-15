@@ -1,7 +1,7 @@
 ---
 title: Orange Pi Plus 2E
 description: Orange Pi Plus 2E — single-board computer powered by Allwinner H3.
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
 ---
 
 # Orange Pi Plus 2E

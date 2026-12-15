@@ -3,7 +3,9 @@ title: Miyoo Flip
 description: REG Linux on Miyoo Flip powered by Rockchip RK3566/RK3568.
 manufacturer: Miyoo
 slug: miyoo/flip
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Miyoo Flip

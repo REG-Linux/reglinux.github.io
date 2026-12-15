@@ -54,101 +54,17 @@ nav:
   - FAQ: help/faq.md
 - Devices:
   - Overview: devices/index.md
-  - Compatibility: devices/compatibility.md
   - REG Linux 26.12 devices: release.md
   - "Anbernic H700: device trees": handhelds/anbernic/h700-device-trees.md
-  - Single-Board Computers:
-    - Overview:
-      - Catalog: sbcs/catalog.md
-      - Allwinner Boards: sbcs/allwinner.md
-      - Amlogic Boards: sbcs/amlogic.md
-      - Broadcom Boards: sbcs/broadcom.md
-      - Qualcomm Boards: sbcs/qualcomm.md
-      - Mediatek Boards: sbcs/mediatek.md
-      - Samsung Boards: sbcs/samsung.md
-      - Rockchip Boards: sbcs/rockchip.md
-    - Asus:
-      - Asus Tinker Board S: sbcs/asus-tinker-board-s.md
-    - Banana Pi:
-      - Banana Pi M2S: sbcs/banana-pi-m2s.md
-      - Banana Pi M2 Zero: sbcs/banana-pi-m2-zero.md
-      - Banana Pi M4 Berry: sbcs/banana-pi-m4-berry.md
-      - Banana Pi M5: sbcs/banana-pi-m5.md
-      - Banana Pi M7: sbcs/banana-pi-m7.md
-    - Firefly:
-      - Firefly Station M2 ROC-RK3566 PC: sbcs/firefly-station-m2-roc-rk3566-pc.md
-      - Firefly Station M3 ROC-RK3588S PC: sbcs/firefly-station-m3-roc-rk3588s-pc.md
-      - Firefly Station P2 ROC-RK3568 PC: sbcs/firefly-station-p2-roc-rk3568-pc.md
-    - Hardkernel:
-      - Hardkernel Odroid C2: sbcs/hardkernel-odroid-c2.md
-      - Hardkernel Odroid C4: sbcs/hardkernel-odroid-c4.md
-      - Hardkernel Odroid C5: sbcs/hardkernel-odroid-c5.md
-      - Hardkernel Odroid M1: sbcs/hardkernel-odroid-m1.md
-      - Hardkernel Odroid XU3/XU4: sbcs/hardkernel-odroid-xu3-xu4.md
-    - Khadas:
-      - Khadas Edge 2: sbcs/khadas-edge-2.md
-      - Khadas VIM 1: sbcs/khadas-vim-1.md
-      - Khadas VIM 1S: sbcs/khadas-vim-1s.md
-      - Khadas VIM 2: sbcs/khadas-vim-2.md
-      - Khadas VIM 3L: sbcs/khadas-vim-3l.md
-      - Khadas VIM 3: sbcs/khadas-vim-3.md
-      - Khadas VIM 4: sbcs/khadas-vim-4.md
-    - Milk-V:
-      - Milk-V Mars: sbcs/milk-v-mars.md
-      - Milk-V Meles: sbcs/milk-v-meles.md
-    - MQMaker MiQi: sbcs/mqmaker-miqi.md
-    - FriendlyElec:
-      - NanoPi K2: sbcs/nano-pi-k2.md
-      - NanoPi M4V2: sbcs/nano-pi-m4v2.md
-    - Orange Pi:
-      - Orange Pi 800: sbcs/orange-pi-800.md
-      - Orange Pi One: sbcs/orange-pi-one.md
-      - Orange Pi One Plus: sbcs/orange-pi-one-plus.md
-      - Orange Pi PC 2: sbcs/orange-pi-pc-2.md
-      - Orange Pi PC: sbcs/orange-pi-pc.md
-      - Orange Pi Plus 2E: sbcs/orange-pi-plus-2e.md
-      - Orange Pi Zero 2: sbcs/orange-pi-zero-2.md
-      - Orange Pi Zero 2W: sbcs/orange-pi-zero-2w.md
-      - Orange Pi Zero 3: sbcs/orange-pi-zero-3.md
-    - Radxa:
-      - Radxa Dragon Q6A: sbcs/radxa-dragon-q6a.md
-      - Radxa Nio 12L: sbcs/radxa-nio-12l.md
-      - Radxa Rock 5A: sbcs/radxa-rock-5a.md
-      - Radxa Rock 5B: sbcs/radxa-rock-5b.md
-      - Radxa Zero: sbcs/radxa-zero.md
-      - Radxa Zero 2: sbcs/radxa-zero-2.md
-    - Raspberry Pi:
-      - Raspberry Pi 2: sbcs/raspberry-pi-2.md
-      - Raspberry Pi 3: sbcs/raspberry-pi-3.md
-      - Raspberry Pi 400: sbcs/raspberry-pi-400.md
-      - Raspberry Pi 4: sbcs/raspberry-pi-4.md
-      - Raspberry Pi 5: sbcs/raspberry-pi-5.md
-      - Raspberry Pi A/A+/B/B+: sbcs/raspberry-pi-a-a-b-b.md
-      - Raspberry Pi Zero 2: sbcs/raspberry-pi-zero-2.md
-      - Raspberry Pi Zero: sbcs/raspberry-pi-zero.md
-    - StarFive VisionFive 2: sbcs/starfive-visionfive-2.md
-    # BEGIN generated handhelds nav (compat/scripts/generate_wiki.py)
+    # BEGIN generated device nav (compat/scripts/generate_wiki.py)
   - Handhelds:
     - Overview: handhelds/index.md
-    - Anbernic:
-      - "Anbernic": handhelds/anbernic/rg-vita.md
-      - "Anbernic RG ARC": handhelds/anbernic/rgarc.md
+    - "Anbernic":
       - "Anbernic RG CubeXX": handhelds/anbernic/rg-cubexx.md
       - "Anbernic RG DS": handhelds/anbernic/rg-ds.md
       - "Anbernic Rg Vita Pro": handhelds/anbernic/rg-vita-pro.md
-      - "Anbernic RG280M": handhelds/anbernic/rg280m.md
-      - "Anbernic RG280V": handhelds/anbernic/rg280v.md
       - "Anbernic RG28XX": handhelds/anbernic/rg28xx.md
-      - "Anbernic RG300": handhelds/anbernic/rg300.md
-      - "Anbernic RG300X": handhelds/anbernic/rg300x.md
       - "Anbernic RG34XX": handhelds/anbernic/rg34xx.md
-      - "Anbernic RG350": handhelds/anbernic/rg350.md
-      - "Anbernic RG350M": handhelds/anbernic/rg350m.md
-      - "Anbernic RG351 P/M/MP": handhelds/anbernic/rg351-p-m-mp.md
-      - "Anbernic RG351V": handhelds/anbernic/rg351v.md
-      - "Anbernic RG353M": handhelds/anbernic/rg353m.md
-      - "Anbernic RG353P(S)": handhelds/anbernic/rg353p-s.md
-      - "Anbernic RG353V(S)": handhelds/anbernic/rg353v-s.md
       - "Anbernic RG35XX 2024": handhelds/anbernic/rg35xx-2024.md
       - "Anbernic RG35XX H": handhelds/anbernic/rg35xx-h.md
       - "Anbernic RG35XX Plus": handhelds/anbernic/rg35xx-plus.md
@@ -156,84 +72,68 @@ nav:
       - "Anbernic RG35XX SP": handhelds/anbernic/rg35xx-sp.md
       - "Anbernic RG40XX H": handhelds/anbernic/rg40xx-h.md
       - "Anbernic RG40XX V": handhelds/anbernic/rg40xx-v.md
-      - "Anbernic RG503": handhelds/anbernic/rg503.md
-      - "Anbernic RG552": handhelds/anbernic/rg552.md
-    - ASUS:
-      - "Asus ROG Ally": handhelds/x86_64/rog-ally.md
-    - AYANEO:
-      - "AYANEO Pocket ACE": handhelds/ayaneo/pocket-ace.md
-      - "AYANEO Pocket DMG": handhelds/ayaneo/pocket-dmg.md
-      - "AYANEO Pocket DS": handhelds/ayaneo/pocket-ds.md
-      - "AYANEO Pocket EVO": handhelds/ayaneo/pocket-evo.md
+    - "AYANEO":
       - "AYANEO Pocket S": handhelds/ayaneo/pockets.md
-    - Ayn:
-      - "Ayn Odin": handhelds/ayn/odin.md
-      - "Ayn Odin 2": handhelds/ayn/odin2.md
+    - "Ayn":
       - "Ayn Odin 2 Portal": handhelds/ayn/odin2-portal.md
-      - "Ayn Odin M2": handhelds/ayn/odin-m2.md
-      - "Ayn ODIN2MINI": handhelds/ayn/odin2-mini.md
-      - "Ayn Thor": handhelds/ayn/thor.md
-      - "Ayn Thorlite": handhelds/ayn/thorlite.md
-    - Gameforce:
+    - "Gameforce":
       - "Gameforce ACE": handhelds/gameforce/ace.md
-      - "Gameforce CHI": handhelds/gameforce/chi.md
-    - GCW:
-      - "GCW Zero": handhelds/gcw/zero.md
-    - GPD:
-      - "GPD Q9": handhelds/gpd/q9.md
-      - "GPD XD": handhelds/gpd/xd.md
-    - HardKernel:
-      - "HardKernel ODROID Go Super": handhelds/hardkernel/odroid-go-super.md
-      - "HardKernel ODROID GO Ultra": handhelds/hardkernel/odroid-go-ultra.md
-      - "Odroid Go Advance": handhelds/hardkernel/odroid-go-advance.md
-    - Koch Media:
+    - "Koch Media":
       - "Capcom Home Arcade": handhelds/koch-media/capcom-home-arcade.md
-    - MagicX:
-      - "MagicX Zero 28": handhelds/magicx/zero-28.md
-      - "MagicX Zero 40": handhelds/magicx/zero-40.md
-    - Mangmi:
-      - "Mangmi Air Y": handhelds/mangmi/air-y.md
-      - "Mangmi Air Y Pro": handhelds/mangmi/air-y-pro.md
+    - "Mangmi":
+      - "Mangmi Air X": handhelds/mangmi/air-x.md
       - "Mangmi Pocketmax": handhelds/mangmi/pocketmax.md
-    - MiniLoong:
+    - "MiniLoong":
       - "MiniLoong Pocket 1": handhelds/miniloong/pocket1.md
-    - Miyoo:
+    - "Miyoo":
       - "Miyoo A30": handhelds/miyoo/a30.md
-      - "Miyoo Flip": handhelds/miyoo/flip.md
-    - Nintendo:
-      - "Nintendo Nes Classic": handhelds/unbranded/nes-classic.md
-      - "Nintendo Super Nes Classic": handhelds/unbranded/snes-classic.md
-    - PocketGo:
+    - "PocketGo":
       - "PocketGo S30": handhelds/pocketgo/s30.md
-    - Powkiddy:
-      - "PocketGo 2": handhelds/powkiddy/pocketgo-2.md
-      - "Powkiddy A13": handhelds/powkiddy/a13.md
-      - "Powkiddy RGB20SX": handhelds/powkiddy/rgb20sx.md
-      - "Powkiddy RGB30": handhelds/powkiddy/rgb30.md
-      - "Powkiddy RK2023": handhelds/powkiddy/rk2023.md
-      - "Powkiddy V90S": handhelds/powkiddy/v90s.md
-      - "Powkiddy X55": handhelds/powkiddy/x55.md
-      - "RGB10 Max 3": handhelds/powkiddy/rgb10-max-3.md
-    - Retroid:
+    - "Retroid":
       - "Retroid Pocket 5": handhelds/retroid/pocket-5.md
       - "Retroid Pocket Flip2": handhelds/retroid/pocket-flip2.md
-      - "Retroid Pocket FLIP2 Visionox": handhelds/retroid/pocket-flip2-visionox.md
-      - "Retroid Pocket Mini": handhelds/retroid/pocket-mini.md
-      - "Retroid Pocket RP5 Visionox": handhelds/retroid/pocket-rp5-visionox.md
-      - "Retroid Pocket RP6": handhelds/retroid/pocket-6.md
-      - "Retroid Pocket RPMINIV2": handhelds/retroid/pocket-rpminiv2.md
-      - "Retroid Pocket Rpnova": handhelds/retroid/pocket-rpnova.md
-    - TrimUI:
-      - "TrimUI Brick": handhelds/trimui/brick.md
-      - "TrimUI Smart Pro": handhelds/trimui/smart-pro.md
+    - "TrimUI":
       - "TrimUI Smart Pro S": handhelds/trimui/smart-pro-s.md
-    - Unbranded:
-      - "G28": handhelds/unbranded/g28.md
-    - Unknown:
-      - "Unknown Powkiddy": handhelds/unknown/powkiddy.md
-    - Valve:
-      - "Steam Deck": handhelds/x86_64/steam-deck.md
-    # END generated handhelds nav
+  - Single-Board Computers:
+    - Overview:
+      - Allwinner Boards: sbcs/allwinner.md
+      - Amlogic Boards: sbcs/amlogic.md
+      - Broadcom Boards: sbcs/broadcom.md
+      - Qualcomm Boards: sbcs/qualcomm.md
+      - Mediatek Boards: sbcs/mediatek.md
+      - Samsung Boards: sbcs/samsung.md
+      - Rockchip Boards: sbcs/rockchip.md
+    - "Banana Pi":
+      - "Banana Pi M2 Zero": sbcs/banana-pi-m2-zero.md
+    - "Firefly":
+      - "Firefly Renegade": sbcs/firefly-renegade.md
+    - "HardKernel":
+      - "HardKernel ODROID C2": sbcs/hardkernel-odroid-c2.md
+      - "HardKernel ODROID XU3/XU4": sbcs/hardkernel-odroid-xu3-xu4.md
+    - "Libre Computer":
+      - "Libre Computer Tritium H5": sbcs/libretech-tritium-h5.md
+    - "Orange Pi":
+      - "Orange Pi 3": sbcs/orange-pi-3.md
+      - "Orange Pi 3 LTS": sbcs/orange-pi-3-lts.md
+      - "Orange Pi One": sbcs/orange-pi-one.md
+      - "Orange Pi One Plus": sbcs/orange-pi-one-plus.md
+      - "Orange Pi PC": sbcs/orange-pi-pc.md
+      - "Orange Pi PC 2": sbcs/orange-pi-pc-2.md
+      - "Orange Pi Pc Plus": sbcs/orange-pi-pc-plus.md
+      - "Orange Pi Plus 2E": sbcs/orange-pi-plus-2e.md
+    - "Pine64":
+      - "Pine64 Rock64": sbcs/pine64-rock64.md
+  - TV Boxes:
+    - "Amlogic":
+      - "MXIII Plus TV Box": tvboxes/amlogic/mxiii-plus.md
+      - "MXIII TV Box": tvboxes/amlogic/mxiii.md
+    - "Minix":
+      - "Minix Neo X8": tvboxes/minix/neo-x8.md
+    - "Tronsmart":
+      - "Tronsmart S82": tvboxes/tronsmart/s82.md
+    - "WeTek":
+      - "WeTek Core": tvboxes/wetek/core.md
+    # END generated device nav
 - Systems & Emulators:
   - Overview: systems/index.md
   - Emulated Systems:
@@ -466,6 +366,8 @@ plugins:
 - redirects:
     redirect_maps:
       dev-guide.md: developers/build.md
+      sbcs/mangmi-air-x.md: handhelds/mangmi/air-x.md
+      sbcs/minix-neo-x8.md: tvboxes/minix/neo-x8.md
       sbcs/x96-max-plus.md: tvboxes/x96/max-plus.md
       sbcs/x96-mate.md: tvboxes/x96/mate.md
       sbcs/x96-air.md: tvboxes/x96/air.md

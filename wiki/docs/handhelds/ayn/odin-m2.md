@@ -3,7 +3,9 @@ title: Ayn Odin M2
 description: REG Linux on Ayn Odin M2 powered by Qualcomm SDM845.
 manufacturer: Ayn
 slug: ayn/odin-m2
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Ayn Odin M2

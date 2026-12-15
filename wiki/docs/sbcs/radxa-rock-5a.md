@@ -1,7 +1,9 @@
 ---
 title: Radxa Rock 5A
 description: Radxa Rock 5A — single-board computer powered by Rockchip RK3588.
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Radxa Rock 5A

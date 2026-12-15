@@ -3,7 +3,7 @@ title: Anbernic RG35XX SP
 description: REG Linux on Anbernic RG35XX SP powered by Allwinner H700.
 manufacturer: Anbernic
 slug: anbernic/rg35xx-sp
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
 ---
 
 # Anbernic RG35XX SP

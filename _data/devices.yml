@@ -1565,9 +1565,10 @@ mangmi-air-x:
   soc:
   - Qualcomm SM6115
   image: /assets/images/mangmi-air-x.webp
-  board_url: https://reglinux.org/wiki/sbcs/mangmi-air-x/
+  board_url: https://reglinux.org/wiki/handhelds/mangmi/air-x/
   description: REG Linux for Mangmi Air X (Qualcomm SM6115).
   lede: Mangmi Air X — handheld powered by Qualcomm SM6115.
+  type: handheld
 mangmi-air-y:
   title: Mangmi Air Y
   brand: Mangmi
@@ -1703,9 +1704,10 @@ minix-neo-x8:
   soc:
   - Amlogic S812
   image: /assets/images/minix-neo-x8.webp
-  board_url: https://reglinux.org/wiki/sbcs/minix-neo-x8/
+  board_url: https://reglinux.org/wiki/tvboxes/minix/neo-x8/
   description: REG Linux for Minix Neo X8 (Amlogic S812).
   lede: Minix Neo X8 — device powered by Amlogic S812.
+  type: tvbox
 miyoo-a30:
   title: Miyoo A30
   brand: Miyoo

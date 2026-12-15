@@ -34,6 +34,7 @@ on the [download page](https://reglinux.org/download/).
 | [Anbernic Rg Vita Pro](handhelds/anbernic/rg-vita-pro.md) | Rockchip RK3576 | Supported | `rk3576-anbernic-rg-vita-pro` |  |
 | [Ayn Odin 2 Portal](handhelds/ayn/odin2-portal.md) | Qualcomm 8gen2 (SM8550) | Experimental | `sm8550-ayn-sm8550` |  |
 | [Gameforce ACE](handhelds/gameforce/ace.md) | Rockchip RK3588 | Supported | `rk3588-gameforce-ace` |  |
+| [Mangmi Air X](handhelds/mangmi/air-x.md) | Qualcomm SM6115 | Experimental | `sm6115-mangmi-air-x` |  |
 | [Mangmi Pocketmax](handhelds/mangmi/pocketmax.md) | Qualcomm SD865 (SM8250) | Experimental | `sm8250-mangmi-sm8250` |  |
 | [MiniLoong Pocket 1](handhelds/miniloong/pocket1.md) | Rockchip RK3566/RK3568 | Experimental | `rk3568-miniloong-pocket1` | No tester owns this device. |
 | [Miyoo A30](handhelds/miyoo/a30.md) | Allwinner A33 | Supported | `a33-miyoo-a30` |  |
@@ -57,8 +58,6 @@ on the [download page](https://reglinux.org/download/).
 | [HardKernel ODROID C2](sbcs/hardkernel-odroid-c2.md) | Amlogic S905(X) | Experimental | `s905-odroid-c2` |  |
 | [HardKernel ODROID XU3/XU4](sbcs/hardkernel-odroid-xu3-xu4.md) | Samsung Exynos 5422 | Experimental | `xu4-odroidxu4` | Not tested on the 7.3 kernel yet. |
 | [Libre Computer Tritium H5](sbcs/libretech-tritium-h5.md) | Allwinner H3 | Experimental | `sun50i-tritium-h5` |  |
-| [Mangmi Air X](sbcs/mangmi-air-x.md) | Qualcomm SM6115 | Experimental | `sm6115-mangmi-air-x` |  |
-| [Minix Neo X8](sbcs/minix-neo-x8.md) | Amlogic S812 | Experimental | `s812` |  |
 | [Orange Pi 3](sbcs/orange-pi-3.md) | Allwinner H5/H6 | Experimental | `sun50i-orangepi-3` |  |
 | [Orange Pi 3 LTS](sbcs/orange-pi-3-lts.md) | Allwinner H5/H6 | Experimental | `sun50i-orangepi-3-lts` |  |
 | [Orange Pi One](sbcs/orange-pi-one.md) | Allwinner H3 | Experimental | `h3-orangepi-one` |  |
@@ -75,5 +74,6 @@ on the [download page](https://reglinux.org/download/).
 |---|---|---|---|---|
 | [MXIII Plus TV Box](tvboxes/amlogic/mxiii-plus.md) | Amlogic S812 | Experimental | `s812` |  |
 | [MXIII TV Box](tvboxes/amlogic/mxiii.md) | Amlogic S812 | Experimental | `s812` |  |
+| [Minix Neo X8](tvboxes/minix/neo-x8.md) | Amlogic S812 | Experimental | `s812` |  |
 | [Tronsmart S82](tvboxes/tronsmart/s82.md) | Amlogic S812 | Experimental | `s812` |  |
 | [WeTek Core](tvboxes/wetek/core.md) | Amlogic S812 | Experimental | `s812` |  |

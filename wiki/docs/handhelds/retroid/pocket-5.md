@@ -3,7 +3,7 @@ title: Retroid Pocket 5
 description: REG Linux on Retroid Pocket 5 powered by Qualcomm SD865 (SM8250).
 manufacturer: Retroid
 slug: retroid/pocket-5
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
 ---
 
 # Retroid Pocket 5

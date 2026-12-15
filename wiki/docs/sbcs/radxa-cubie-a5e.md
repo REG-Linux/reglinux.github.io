@@ -1,7 +1,9 @@
 ---
 title: Radxa Rock A5E
 description: Radxa Rock A5E pairs the Allwinner T527 SoC with the REG Linux stack for a polished retro console.
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Radxa Rock A5E

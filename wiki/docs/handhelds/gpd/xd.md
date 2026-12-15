@@ -3,7 +3,9 @@ title: GPD XD
 description: REG Linux on GPD XD powered by Rockchip RK3288.
 manufacturer: GPD
 slug: gpd/xd
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # GPD XD

@@ -7,15 +7,13 @@ description: Hardware supported by REG Linux across handhelds, SBCs, and console
 
 REG Linux targets handhelds, single-board computers, and small consoles across multiple architectures.
 
-## Compatibility matrix
+## REG Linux 26.12
 
-- [Device compatibility matrix](compatibility.md)
+- [Devices in the 26.12 release](../release.md), with their status and image
 
 ## Device families
 
 - [Handhelds](../handhelds/index.md)
-- [Single-board computers](../sbcs/catalog.md)
-- [Consoles](../handhelds/koch-media/capcom-home-arcade.md)
 
 ## SoC families
 

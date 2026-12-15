@@ -704,7 +704,7 @@
     "title": "Mangmi Air X",
     "brand": "Mangmi",
     "soc": "Qualcomm SM6115",
-    "board_url": "https://reglinux.org/wiki/sbcs/mangmi-air-x/"
+    "board_url": "https://reglinux.org/wiki/handhelds/mangmi/air-x/"
   },
   {
     "slug": "mangmi-air-y",
@@ -788,7 +788,7 @@
     "title": "Minix Neo X8",
     "brand": "Minix",
     "soc": "Amlogic S812",
-    "board_url": "https://reglinux.org/wiki/sbcs/minix-neo-x8/"
+    "board_url": "https://reglinux.org/wiki/tvboxes/minix/neo-x8/"
   },
   {
     "slug": "miyoo-a30",

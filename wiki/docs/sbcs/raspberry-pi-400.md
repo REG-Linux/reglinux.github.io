@@ -1,7 +1,9 @@
 ---
 title: Raspberry Pi 400
 description: Raspberry Pi 400 — single-board computer powered by Broadcom BCM2711.
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Raspberry Pi 400

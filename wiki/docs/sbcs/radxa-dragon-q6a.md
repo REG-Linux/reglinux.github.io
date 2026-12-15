@@ -1,7 +1,9 @@
 ---
 title: Radxa Dragon Q6A
 description: Radxa Dragon Q6A — single-board computer powered by Qualcomm QCS6490.
-generated: 2026-12-15 16:29:40
+generated: 2026-12-15 16:53:29
+search:
+  exclude: true
 ---
 
 # Radxa Dragon Q6A
