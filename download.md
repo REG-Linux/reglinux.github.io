@@ -1,11 +1,13 @@
 ---
 layout: default
-title: Download — 186 Supported Devices
+title: Download — REG Linux 26.12
 permalink: /download/
 body_class: download
-description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxes, and PCs supported.
+description: Download REG Linux 26.12 for your handheld, single-board computer or TV box.
 ---
 {% assign devices_data = site.data.devices %}
+{% comment %} Only the devices of the release are listed; the other device pages stay online. {% endcomment %}
+{% assign release_devices = site.data.release_devices.devices %}
 {% assign manufacturers = site.data.manufacturers %}
 {% include site-header.html nav_current="download" %}
 
@@ -35,10 +37,9 @@ description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxe
         </div>
         <div class="filter-group" id="status-filters">
           <button class="filter-btn status-filter active" data-status="all">All statuses</button>
-          <button class="filter-btn status-filter" data-status="released">Released</button>
-          <button class="filter-btn status-filter" data-status="testing">Testing</button>
-          <button class="filter-btn status-filter" data-status="wip">WIP</button>
-          <button class="filter-btn status-filter" data-status="todo">Planned</button>
+          <button class="filter-btn status-filter" data-status="released">Supported</button>
+          <button class="filter-btn status-filter" data-status="testing">Experimental</button>
+          <button class="filter-btn status-filter" data-status="todo">If ready in time</button>
         </div>
       </div>
     </div>
@@ -51,9 +52,14 @@ description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxe
         {% assign slug = entry[0] %}
         {% assign device = entry[1] %}
         {% if device.dropped %}{% continue %}{% endif %}
+        {% assign rel = release_devices[slug] %}
+        {% unless rel %}{% continue %}{% endunless %}
+        {% assign rel_status = rel.status | default: rel %}
         {% assign soc_name = device.soc | first | default: "" %}
         {% assign device_type = "unknown" %}
-        {% if slug contains "rg" or slug contains "rgb" or slug contains "pocket" or slug contains "odin" or slug contains "gameforce" or slug contains "powkiddy" or slug contains "odroid-go" or slug contains "ayaneo" or slug contains "trimui" or slug contains "miniloong" or slug contains "mangmi" %}
+        {% if device.type %}
+          {% assign device_type = device.type %}
+        {% elsif slug contains "rg" or slug contains "rgb" or slug contains "pocket" or slug contains "odin" or slug contains "gameforce" or slug contains "powkiddy" or slug contains "odroid-go" or slug contains "ayaneo" or slug contains "trimui" or slug contains "miniloong" or slug contains "mangmi" %}
           {% assign device_type = "handheld" %}
         {% elsif slug contains "steam-deck" or slug contains "rog-ally" %}
           {% assign device_type = "pc" %}
@@ -64,8 +70,11 @@ description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxe
         {% elsif slug contains "raspberry" or slug contains "banana-pi" or slug contains "orange-pi" or slug contains "khadas" or slug contains "radxa" or slug contains "firefly" or slug contains "milk-v" or slug contains "starfive" or slug contains "pine64" or slug contains "tinker" or slug contains "miqi" %}
           {% assign device_type = "sbc" %}
         {% endif %}
-        {% assign dev_override = site.data.device_overrides[slug] %}
-        {% assign dev_status = dev_override.status | default: "todo" %}
+        {% case rel_status %}
+          {% when "supported" %}{% assign dev_status = "released" %}
+          {% when "experimental" %}{% assign dev_status = "testing" %}
+          {% else %}{% assign dev_status = "todo" %}
+        {% endcase %}
         <a class="device-card{% if dev_status == 'todo' %} device-card-todo{% endif %}" href="{{ '/download/' | append: slug | append: '/' | relative_url }}"
            data-type="{{ device_type }}"
            data-status="{{ dev_status }}"
@@ -106,7 +115,7 @@ description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxe
       {% for mfr in sorted_manufacturers %}
         {% assign mfr_count = 0 %}
         {% for d in devices_data %}
-          {% if d[1].brand == mfr.id and d[1].dropped != true %}
+          {% if d[1].brand == mfr.id and d[1].dropped != true and release_devices[d[0]] %}
             {% assign mfr_count = mfr_count | plus: 1 %}
           {% endif %}
         {% endfor %}

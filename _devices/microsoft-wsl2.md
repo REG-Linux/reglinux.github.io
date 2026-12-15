@@ -1,0 +1,4 @@
+---
+layout: device
+title: "Microsoft"
+---
