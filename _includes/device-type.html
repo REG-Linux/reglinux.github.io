@@ -1,0 +1,18 @@
+{% comment %}
+  Sets device_type (handheld, sbc, tvbox, pc, console or unknown) for
+  include.slug / include.device. Used by the download page and the home page counts.
+{% endcomment %}
+{% assign device_type = "unknown" %}
+{% if include.device.type %}
+  {% assign device_type = include.device.type %}
+{% elsif include.slug contains "rg" or include.slug contains "rgb" or include.slug contains "pocket" or include.slug contains "odin" or include.slug contains "gameforce" or include.slug contains "powkiddy" or include.slug contains "odroid-go" or include.slug contains "ayaneo" or include.slug contains "trimui" or include.slug contains "miniloong" or include.slug contains "mangmi" or include.slug contains "miyoo" %}
+  {% assign device_type = "handheld" %}
+{% elsif include.slug contains "steam-deck" or include.slug contains "rog-ally" %}
+  {% assign device_type = "pc" %}
+{% elsif include.slug contains "x96" or include.slug contains "h96" or include.slug contains "a95x" or include.slug contains "tx3" or include.slug contains "nexbox" or include.slug contains "wetek" or include.slug contains "tronsmart" or include.slug contains "mxiii" or include.slug contains "beelink" %}
+  {% assign device_type = "tvbox" %}
+{% elsif include.slug contains "capcom" or include.slug contains "nintendo" %}
+  {% assign device_type = "console" %}
+{% elsif include.slug contains "raspberry" or include.slug contains "banana-pi" or include.slug contains "orange-pi" or include.slug contains "khadas" or include.slug contains "radxa" or include.slug contains "firefly" or include.slug contains "milk-v" or include.slug contains "starfive" or include.slug contains "pine64" or include.slug contains "tinker" or include.slug contains "miqi" or include.slug contains "hardkernel" or include.slug contains "libretech" %}
+  {% assign device_type = "sbc" %}
+{% endif %}

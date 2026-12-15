@@ -56,20 +56,7 @@ description: Download REG Linux 26.12 for your handheld, single-board computer o
         {% unless rel %}{% continue %}{% endunless %}
         {% assign rel_status = rel.status | default: rel %}
         {% assign soc_name = device.soc | first | default: "" %}
-        {% assign device_type = "unknown" %}
-        {% if device.type %}
-          {% assign device_type = device.type %}
-        {% elsif slug contains "rg" or slug contains "rgb" or slug contains "pocket" or slug contains "odin" or slug contains "gameforce" or slug contains "powkiddy" or slug contains "odroid-go" or slug contains "ayaneo" or slug contains "trimui" or slug contains "miniloong" or slug contains "mangmi" %}
-          {% assign device_type = "handheld" %}
-        {% elsif slug contains "steam-deck" or slug contains "rog-ally" %}
-          {% assign device_type = "pc" %}
-        {% elsif slug contains "x96" or slug contains "h96" or slug contains "a95x" or slug contains "tx3" or slug contains "nexbox" or slug contains "wetek" or slug contains "tronsmart" or slug contains "mxiii" or slug contains "beelink" %}
-          {% assign device_type = "tvbox" %}
-        {% elsif slug contains "capcom" or slug contains "nintendo" %}
-          {% assign device_type = "console" %}
-        {% elsif slug contains "raspberry" or slug contains "banana-pi" or slug contains "orange-pi" or slug contains "khadas" or slug contains "radxa" or slug contains "firefly" or slug contains "milk-v" or slug contains "starfive" or slug contains "pine64" or slug contains "tinker" or slug contains "miqi" %}
-          {% assign device_type = "sbc" %}
-        {% endif %}
+        {% include device-type.html slug=slug device=device %}
         {% case rel_status %}
           {% when "supported" %}{% assign dev_status = "released" %}
           {% when "experimental" %}{% assign dev_status = "testing" %}
