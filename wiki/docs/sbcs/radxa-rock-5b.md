@@ -1,7 +1,7 @@
 ---
 title: Radxa Rock 5B
 description: Radxa Rock 5B — single-board computer powered by Rockchip RK3588.
-generated: 2026-12-15 16:53:29
+generated: 2026-12-15 17:04:42
 search:
   exclude: true
 ---

@@ -1,7 +1,7 @@
 ---
 title: Minix Neo U1
 description: Minix Neo U1 — device powered by Amlogic S905(X).
-generated: 2026-12-15 16:53:29
+generated: 2026-12-15 17:04:42
 search:
   exclude: true
 ---

@@ -3,7 +3,7 @@ title: Retroid Pocket FLIP2 Visionox
 description: REG Linux on Retroid Pocket FLIP2 Visionox powered by Qualcomm SD865 (SM8250).
 manufacturer: Retroid
 slug: retroid/pocket-flip2-visionox
-generated: 2026-12-15 16:53:29
+generated: 2026-12-15 17:04:42
 search:
   exclude: true
 ---

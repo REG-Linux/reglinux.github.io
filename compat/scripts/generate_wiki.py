@@ -124,9 +124,6 @@ RELEASE_STATUSES = {
     "experimental": ("warning", "Experimental in REG Linux {release}",
                      "An image for this device is part of the REG Linux {release} release, "
                      "as experimental.", "It has not been tested on this release yet."),
-    "pending": ("info", "Planned for REG Linux {release}",
-                "This device goes into the REG Linux {release} release only if it is ready "
-                "in time.", ""),
 }
 
 
@@ -521,7 +518,7 @@ def write_release_page(pages: dict[str, tuple[str, str, str, str]]) -> None:
     missing = [d for d in RELEASE_DEVICES if d not in pages]
     if missing:
         sys.exit(f"{RELEASE_YML.name}: no device page for {', '.join(missing)}")
-    labels = {"supported": "Supported", "experimental": "Experimental", "pending": "If ready in time"}
+    labels = {"supported": "Supported", "experimental": "Experimental"}
     lines = [
         "---",
         f"title: REG Linux {RELEASE} devices",
@@ -535,7 +532,6 @@ def write_release_page(pages: dict[str, tuple[str, str, str, str]]) -> None:
         "- **Supported**: tested by the team on the release images.",
         "- **Experimental**: the image is published, but it has not been tested on this",
         "  release or has known issues. Reports are welcome.",
-        "- **If ready in time**: the device goes into the release only if it is ready.",
         "",
         "Several devices share one image: the *Image* column gives the name to look for",
         "on the [download page](https://reglinux.org/download/).",

@@ -3,7 +3,7 @@ title: Anbernic RG35XX Plus
 description: REG Linux on Anbernic RG35XX Plus powered by Allwinner H700.
 manufacturer: Anbernic
 slug: anbernic/rg35xx-plus
-generated: 2026-12-15 16:53:29
+generated: 2026-12-15 17:04:42
 ---
 
 # Anbernic RG35XX Plus

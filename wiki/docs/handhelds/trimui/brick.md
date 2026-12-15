@@ -3,7 +3,7 @@ title: TrimUI Brick
 description: REG Linux on TrimUI Brick powered by Allwinner A133.
 manufacturer: TrimUI
 slug: trimui/brick
-generated: 2026-12-15 16:53:29
+generated: 2026-12-15 17:04:42
 search:
   exclude: true
 ---

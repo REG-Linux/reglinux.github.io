@@ -1,7 +1,7 @@
 ---
 title: Orange Pi 3 LTS
 description: Orange Pi 3 LTS — single-board computer powered by Allwinner H5/H6.
-generated: 2026-12-15 16:53:29
+generated: 2026-12-15 17:04:42
 ---
 
 # Orange Pi 3 LTS

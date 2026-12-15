@@ -36,10 +36,9 @@ description: Download REG Linux 26.12 for your handheld, single-board computer o
           <button class="filter-btn" data-filter="console">Consoles <span id="count-console"></span></button>
         </div>
         <div class="filter-group" id="status-filters">
-          <button class="filter-btn status-filter active" data-status="all">All statuses</button>
-          <button class="filter-btn status-filter" data-status="released">Supported</button>
+          <button class="filter-btn status-filter active" data-status="released">Supported</button>
           <button class="filter-btn status-filter" data-status="testing">Experimental</button>
-          <button class="filter-btn status-filter" data-status="todo">If ready in time</button>
+          <button class="filter-btn status-filter" data-status="all">All</button>
         </div>
       </div>
     </div>
@@ -57,12 +56,8 @@ description: Download REG Linux 26.12 for your handheld, single-board computer o
         {% assign rel_status = rel.status | default: rel %}
         {% assign soc_name = device.soc | first | default: "" %}
         {% include device-type.html slug=slug device=device %}
-        {% case rel_status %}
-          {% when "supported" %}{% assign dev_status = "released" %}
-          {% when "experimental" %}{% assign dev_status = "testing" %}
-          {% else %}{% assign dev_status = "todo" %}
-        {% endcase %}
-        <a class="device-card{% if dev_status == 'todo' %} device-card-todo{% endif %}" href="{{ '/download/' | append: slug | append: '/' | relative_url }}"
+        {% if rel_status == "supported" %}{% assign dev_status = "released" %}{% else %}{% assign dev_status = "testing" %}{% endif %}
+        <a class="device-card" href="{{ '/download/' | append: slug | append: '/' | relative_url }}"
            data-type="{{ device_type }}"
            data-status="{{ dev_status }}"
            data-brand="{{ device.brand | downcase }}"
@@ -263,21 +258,32 @@ description: Download REG Linux 26.12 for your handheld, single-board computer o
   var statusFilters = document.getElementById('status-filters');
   var cards = Array.from(grid.querySelectorAll('.device-card'));
   var activeType = 'all';
-  var activeStatus = 'all';
+  // Supported devices by default; experimental ones only when asked for.
+  var activeStatus = 'released';
 
-  // Count per type
-  var typeCounts = {};
-  cards.forEach(function(c) {
-    var t = c.dataset.type || 'unknown';
-    typeCounts[t] = (typeCounts[t] || 0) + 1;
-  });
-  document.getElementById('count-all').textContent = '(' + cards.length + ')';
-  ['handheld','sbc','tvbox','pc','console'].forEach(function(t) {
-    var el = document.getElementById('count-' + t);
-    if (el) el.textContent = typeCounts[t] ? '(' + typeCounts[t] + ')' : '(0)';
-  });
+  function statusMatches(card) {
+    return activeStatus === 'all' || (card.dataset.status || '') === activeStatus;
+  }
+
+  // Count per type, among the devices of the selected status
+  function updateCounts() {
+    var typeCounts = {};
+    var total = 0;
+    cards.forEach(function(c) {
+      if (!statusMatches(c)) return;
+      var t = c.dataset.type || 'unknown';
+      typeCounts[t] = (typeCounts[t] || 0) + 1;
+      total++;
+    });
+    document.getElementById('count-all').textContent = '(' + total + ')';
+    ['handheld','sbc','tvbox','pc','console'].forEach(function(t) {
+      var el = document.getElementById('count-' + t);
+      if (el) el.textContent = typeCounts[t] ? '(' + typeCounts[t] + ')' : '(0)';
+    });
+  }
 
   function filter() {
+    updateCounts();
     var q = search.value.toLowerCase();
     var visible = 0;
     cards.forEach(function(card) {
@@ -285,9 +291,8 @@ description: Download REG Linux 26.12 for your handheld, single-board computer o
       var brand = card.dataset.brand || '';
       var soc = card.dataset.soc || '';
       var type = card.dataset.type || '';
-      var status = card.dataset.status || 'todo';
       var matchesType = activeType === 'all' || type === activeType;
-      var matchesStatus = activeStatus === 'all' || status === activeStatus;
+      var matchesStatus = statusMatches(card);
       var matchesSearch = !q || title.indexOf(q) >= 0 || brand.indexOf(q) >= 0 || soc.indexOf(q) >= 0;
       var show = matchesType && matchesStatus && matchesSearch;
       card.setAttribute('data-hidden', show ? 'false' : 'true');

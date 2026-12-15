@@ -29,7 +29,7 @@ layout: default
   {% case rel_status %}
     {% when "supported" %}{% assign device_status = "released" %}
     {% when "experimental" %}{% assign device_status = "testing" %}
-    {% else %}{% assign device_status = "pending" %}
+    {% else %}{% assign device_status = "testing" %}
   {% endcase %}
 {% else %}
   {% assign device_status = "notinrelease" %}
@@ -52,8 +52,6 @@ layout: default
     <div class="dev-status-banner dev-status-todo">REG Linux no longer builds an image for this device.</div>
   {% elsif device_status == "testing" %}
     <div class="dev-status-banner dev-status-testing">Experimental in REG Linux {{ release_name }}: {{ rel.note | default: "not tested on this release yet." | markdownify | remove: "<p>" | remove: "</p>" | strip }} Feedback welcome on <a href="https://discord.gg/a9HH4ZpVqp">Discord</a>.</div>
-  {% elsif device_status == "pending" %}
-    <div class="dev-status-banner dev-status-wip">Planned for REG Linux {{ release_name }} if it is ready in time.</div>
   {% elsif device_status == "notinrelease" %}
     <div class="dev-status-banner dev-status-todo">This device is not part of the REG Linux {{ release_name }} release.</div>
   {% elsif device_status == "released" and rel.note %}
@@ -76,7 +74,7 @@ layout: default
           <span class="btn primary" style="opacity: 0.4; pointer-events: none;">No longer supported</span>
         {% elsif device_status == "notinrelease" %}
           <span class="btn primary" style="opacity: 0.4; pointer-events: none;">Not in {{ release_name }}</span>
-        {% elsif device_status == "pending" or site.data.release.available != true %}
+        {% elsif site.data.release.available != true %}
           <span class="btn primary" style="opacity: 0.4; pointer-events: none;">Coming soon</span>
         {% else %}
           <a class="btn primary" href="{{ device_download }}" target="_blank" rel="noreferrer">Download{% if device_status == "testing" %} (experimental){% endif %}</a>

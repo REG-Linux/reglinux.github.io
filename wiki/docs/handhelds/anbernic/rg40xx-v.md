@@ -3,7 +3,7 @@ title: Anbernic RG40XX V
 description: REG Linux on Anbernic RG40XX V powered by Allwinner H700.
 manufacturer: Anbernic
 slug: anbernic/rg40xx-v
-generated: 2026-12-15 16:53:29
+generated: 2026-12-15 17:04:42
 ---
 
 # Anbernic RG40XX V

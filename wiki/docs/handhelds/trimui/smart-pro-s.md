@@ -3,7 +3,7 @@ title: TrimUI Smart Pro S
 description: REG Linux on TrimUI Smart Pro S powered by Allwinner T527.
 manufacturer: TrimUI
 slug: trimui/smart-pro-s
-generated: 2026-12-15 16:53:29
+generated: 2026-12-15 17:04:42
 ---
 
 # TrimUI Smart Pro S

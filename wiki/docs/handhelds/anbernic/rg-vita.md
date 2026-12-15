@@ -3,7 +3,7 @@ title: Anbernic
 description: REG Linux on Anbernic powered by Unisoc T618 (UMS512).
 manufacturer: Anbernic
 slug: anbernic/rg-vita
-generated: 2026-12-15 16:53:29
+generated: 2026-12-15 17:04:42
 search:
   exclude: true
 ---

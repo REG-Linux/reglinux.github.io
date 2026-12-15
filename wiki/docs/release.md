@@ -10,7 +10,6 @@ The REG Linux 26.12 release publishes an image for the devices below.
 - **Supported**: tested by the team on the release images.
 - **Experimental**: the image is published, but it has not been tested on this
   release or has known issues. Reports are welcome.
-- **If ready in time**: the device goes into the release only if it is ready.
 
 Several devices share one image: the *Image* column gives the name to look for
 on the [download page](https://reglinux.org/download/).
@@ -40,7 +39,7 @@ on the [download page](https://reglinux.org/download/).
 | [Miyoo A30](handhelds/miyoo/a30.md) | Allwinner A33 | Supported | `a33-miyoo-a30` |  |
 | [PocketGo S30](handhelds/pocketgo/s30.md) | Allwinner A33 | Supported | `a33-pocketgo-s30` |  |
 | [Retroid Pocket 5](handhelds/retroid/pocket-5.md) | Qualcomm SD865 (SM8250) | Supported | `sm8250-retroid-sm8250` |  |
-| [Retroid Pocket Flip2](handhelds/retroid/pocket-flip2.md) | Qualcomm SD865 (SM8250) | If ready in time | `sm8250-retroid-sm8250` |  |
+| [Retroid Pocket Flip2](handhelds/retroid/pocket-flip2.md) | Qualcomm SD865 (SM8250) | Experimental | `sm8250-retroid-sm8250` |  |
 | [TrimUI Smart Pro S](handhelds/trimui/smart-pro-s.md) | Allwinner T527 | Supported | `t527-trimui-smart-pro-s` |  |
 
 ## Consoles

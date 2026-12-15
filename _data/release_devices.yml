@@ -4,7 +4,6 @@
 #   supported     tested by the team on the release images
 #   experimental  image published, not tested on this release yet (default note)
 #                 or with the known issues given in `note`
-#   pending       goes in only if it is ready in time
 #
 # A device page gets a banner from its status; the wiki page
 # wiki/docs/release.md lists every device below. Device IDs are the keys of
@@ -20,7 +19,7 @@ devices:
     note: Pocket S 2K only. Bluetooth with a DualShock 4 may still fail.
   ayn-odin2-portal: experimental
   retroid-pocket-5: supported
-  retroid-pocket-flip2: pending
+  retroid-pocket-flip2: experimental
   mangmi-pocketmax: experimental
   mangmi-air-x: experimental
   anbernic-rg-ds: supported
