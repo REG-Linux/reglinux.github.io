@@ -5,17 +5,17 @@
 # Format: device_id: asset_slug
 
 # Allwinner H700 — one image for all Anbernic H700 handhelds
-anbernic-rg-cubexx: h700-anbernic-rg35xx
-anbernic-rg-ds: rk3568-anbernic-rgxx3
-anbernic-rg28xx: h700-anbernic-rg35xx
-anbernic-rg34xx: h700-anbernic-rg35xx
-anbernic-rg35xx-2024: h700-anbernic-rg35xx
-anbernic-rg35xx-h: h700-anbernic-rg35xx
-anbernic-rg35xx-plus: h700-anbernic-rg35xx
-anbernic-rg35xx-pro: h700-anbernic-rg35xx
-anbernic-rg35xx-sp: h700-anbernic-rg35xx
-anbernic-rg40xx-h: h700-anbernic-rg35xx
-anbernic-rg40xx-v: h700-anbernic-rg35xx
+anbernic-rg-cubexx: h700-anbernic-h700
+anbernic-rg-ds: rk3568-anbernic-rg-ds
+anbernic-rg28xx: h700-anbernic-h700
+anbernic-rg34xx: h700-anbernic-h700
+anbernic-rg35xx-2024: h700-anbernic-h700
+anbernic-rg35xx-h: h700-anbernic-h700
+anbernic-rg35xx-plus: h700-anbernic-h700
+anbernic-rg35xx-pro: h700-anbernic-h700
+anbernic-rg35xx-sp: h700-anbernic-h700
+anbernic-rg40xx-h: h700-anbernic-h700
+anbernic-rg40xx-v: h700-anbernic-h700
 
 # RK3568/RK3566 umbrella — anbernic-rgxx3
 anbernic-rg353m: rk3568-anbernic-rgxx3
@@ -109,11 +109,11 @@ orange-pi-plus-2e: h3-orangepi-plus2e
 orange-pi-pc-plus: h3-orangepi-pc
 
 # Allwinner H5/H6 (sun50i)
-orange-pi-pc-2: h5-orangepi-pc2
-libretech-tritium-h5: h5-tritium-h5
-orange-pi-3: h6-orangepi-3
-orange-pi-3-lts: h6-orangepi-3-lts
-orange-pi-one-plus: h6-orangepi-one-plus
+orange-pi-pc-2: sun50i-orangepi-pc2
+libretech-tritium-h5: sun50i-tritium-h5
+orange-pi-3: sun50i-orangepi-3
+orange-pi-3-lts: sun50i-orangepi-3-lts
+orange-pi-one-plus: sun50i-orangepi-one-plus
 
 # Allwinner H616/H618
 banana-pi-m4-berry: h616-bananapi-m4-berry
@@ -174,20 +174,20 @@ hardkernel-odroid-xu3-xu4: xu4-odroidxu4
 hardkernel-odroid-xu3-xu4: xu4-odroidxu4
 
 # Qualcomm
-retroid-pocket-5: sm8250-rp5
-retroid-pocket-mini: sm8250-rpmini
-retroid-pocket-flip2: sm8250-rpflip2
-ayn-odin2: sm8550-odin2
-ayn-odin2-mini: sm8550-odin2
-ayn-odin2-portal: sm8550-odin2portal
-ayaneo-pockets: sm8550-odin2
-ayaneo-pocket-ace: sm8550-odin2
-ayaneo-pocket-dmg: sm8550-odin2
-ayaneo-pocket-ds: sm8550-odin2
-ayaneo-pocket-evo: sm8550-odin2
-retroid-pocket-6: sm8550-odin2
+retroid-pocket-5: sm8250-retroid-sm8250
+retroid-pocket-mini: sm8250-retroid-sm8250
+retroid-pocket-flip2: sm8250-retroid-sm8250
+ayn-odin2: sm8550-ayn-sm8550
+ayn-odin2-mini: sm8550-ayn-sm8550
+ayn-odin2-portal: sm8550-ayn-sm8550
+ayaneo-pockets: sm8550-ayaneo-sm8550
+ayaneo-pocket-ace: sm8550-ayaneo-sm8550
+ayaneo-pocket-dmg: sm8550-ayaneo-sm8550
+ayaneo-pocket-ds: sm8550-ayaneo-sm8550
+ayaneo-pocket-evo: sm8550-ayaneo-sm8550
+retroid-pocket-6: sm8550-retroid-sm8550
 ayn-odin: sdm845-odin
-ayn-thor: sm8550-odin2
+ayn-thor: sm8550-ayn-sm8550
 mangmi-air-x: sm6115-mangmi-air-x
 radxa-dragon-q6a: qcs6490-radxa-dragon-q6a
 
@@ -212,18 +212,14 @@ generic-x86-64: x86_64
 generic-x86-64-v3: x86_64_v3
 
 # Ingenic
-anbernic-rg280m: jz4770
-anbernic-rg280v: jz4770
-anbernic-rg300: jz4770
-anbernic-rg300x: jz4770
-anbernic-rg350: jz4770
-anbernic-rg350m: jz4770
-gcw-zero: jz4770
-rs97: jz4770
+anbernic-rg280v: jz4770-rg280v
+anbernic-rg350: jz4770-rg350
+anbernic-rg350m: jz4770-rg350m
+gcw-zero: jz4770-gcw0
 
 # Nintendo mini
-nintendo-nes-classic: mini
-nintendo-snes-classic: mini
+nintendo-nes-classic: a33-nes-classic
+nintendo-snes-classic: a33-nes-classic
 
 # Intel FPGA
 intel-de10nano: de10nano
@@ -239,3 +235,19 @@ pocketgo-s30: a33-pocketgo-s30
 trimui-smart-pro-s: t527-trimui-smart-pro-s
 unbranded-g28: rk3128-g28
 gpd-xd: rk3288-gpd-xd
+
+# Added 2026-12 for 26.12: images that had no entry
+retroid-pocket-rpnova: sm8550-retroid-sm8550
+retroid-pocket-rp5-visionox: sm8250-retroid-sm8250
+retroid-pocket-flip2-visionox: sm8250-retroid-sm8250
+mangmi-pocketmax: sm8250-mangmi-sm8250
+mangmi-air-y-pro: sm8250-mangmi-sm8250
+ayn-thorlite: sm8250-ayn-sm8250
+anbernic-rg-vita-pro: rk3576-anbernic-rg-vita-pro
+anbernic-rg-vita: ums512-rg-vita
+miyoo-flip: rk3568-miyoo-flip
+magicx-zero-28: a133-magicx-zero-28
+magicx-zero-40: a133-magicx-zero-40
+powkiddy-v90s: a133-powkiddy-v90s
+trimui-brick: a133-trimui-brick
+trimui-smart-pro: a133-trimui-smart-pro
