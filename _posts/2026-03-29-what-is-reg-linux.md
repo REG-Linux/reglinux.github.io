@@ -27,11 +27,11 @@ Under the hood, REG Linux ships [RetroArch](https://retroarch.com/) plus standal
 
 **Device breadth.** REG Linux adds support for new hardware fast — sometimes within days of a device hitting the market. Budget handhelds get first-class treatment, not just the flagship boards.
 
-**RISC-V support.** REG Linux runs on RISC-V hardware, which few retrogaming systems do. The Milk-V Mars, Milk-V Meles, StarFive VisionFive 2, and SpacemiT-based boards are all supported. Read more in our [RISC-V post](/blog/2026/03/29/risc-v-retro-gaming/).
+**RISC-V.** REG Linux also builds for RISC-V hardware, which few retrogaming systems do: StarFive JH7110, T-Head TH1520 and SpacemiT boards are in the works. They are not part of the 26.12 release yet. Read more in our [RISC-V post](/blog/2026/03/29/risc-v-retro-gaming/).
 
 **Live compatibility matrix.** At [compat.reglinux.org](https://compat.reglinux.org), every device has a feature-by-feature status page: boot, WiFi, Bluetooth, display, GPU acceleration, suspend, audio, USB. Real test data from real hardware, not guesswork. Devices can even self-report their compatibility status automatically.
 
-**Minimal and fast.** No systemd, no bloat. Boot times are measured in seconds on most devices. The system image is small enough to fit on a 2GB SD card with room to spare.
+**Minimal and fast.** No systemd, no bloat. Boot times are measured in seconds on most devices. An 8 GB SD card is enough for the system; add a bigger one for your games.
 
 ## Getting started
 
