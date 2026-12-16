@@ -973,9 +973,9 @@ capcom-home-arcade:
   - Koch Media
   soc:
   - Allwinner H3
-  image: /assets/images/capcom_home_arcade.webp
-  image_width: 220
-  image_height: 68
+  image: /assets/images/capcom-home-arcade.webp
+  image_width: 800
+  image_height: 186
   board_url: https://reglinux.org/wiki/handhelds/koch-media/capcom-home-arcade/
   description: REG Linux for Capcom Home Arcade (Allwinner H3).
   lede: Capcom Home Arcade — console powered by Allwinner H3.
