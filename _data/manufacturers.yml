@@ -114,27 +114,37 @@
   logo_image: /assets/images/manufacturers/valve.svg
 - id: Amlogic
   name: Amlogic
+  logo_image: /assets/images/manufacturers/amlogic.svg
 - id: Libre Computer
   name: Libre Computer
   url: https://libre.computer/
+  logo_image: /assets/images/manufacturers/libre-computer.png
 - id: Mangmi
   name: MANGMI
+  logo_image: /assets/images/manufacturers/mangmi.svg
 - id: MiniLoong
   name: MiniLoong
+  logo_image: /assets/images/manufacturers/miniloong.png
 - id: Minix
   name: MINIX
   url: https://minix.com.hk/
+  logo_image: /assets/images/manufacturers/minix.png
 - id: Miyoo
   name: Miyoo
+  logo_image: /assets/images/manufacturers/miyoo.png
 - id: Pine64
   name: PINE64
   url: https://pine64.org/
+  logo_image: /assets/images/manufacturers/pine64.svg
 - id: PocketGo
   name: PocketGo
 - id: TrimUI
   name: TrimUI
+  logo_image: /assets/images/manufacturers/trimui.png
 - id: Tronsmart
   name: Tronsmart
   url: https://www.tronsmart.com/
+  logo_image: /assets/images/manufacturers/tronsmart.png
 - id: WeTek
   name: WeTek
+  logo_image: /assets/images/manufacturers/wetek.png
