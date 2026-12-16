@@ -38,9 +38,9 @@ anbernic-rg-cubexx:
   - Anbernic
   soc:
   - Allwinner H700
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg-cubexx.webp
+  image_width: 632
+  image_height: 372
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg-cubexx/
   description: REG Linux for Anbernic RG CubeXX (Allwinner H700).
   lede: Anbernic RG CubeXX — handheld powered by Allwinner H700.
@@ -737,9 +737,9 @@ ayaneo-pockets:
   - AYANEO
   soc:
   - Qualcomm 8gen2 (SM8550)
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/ayaneo-pockets.webp
+  image_width: 800
+  image_height: 322
   board_url: https://reglinux.org/wiki/handhelds/ayaneo/pockets/
   description: REG Linux for AYANEO Pocket S (Qualcomm 8gen2 (SM8550)).
   lede: AYANEO Pocket S — PC powered by Qualcomm 8gen2 (SM8550).
@@ -798,6 +798,8 @@ ayn-odin2-portal:
   soc:
   - Qualcomm 8gen2 (SM8550)
   image: /assets/images/ayn-odin2-portal.webp
+  image_width: 800
+  image_height: 372
   board_url: https://reglinux.org/wiki/handhelds/ayn/odin2-portal/
   description: REG Linux for Ayn Odin 2 Portal (Qualcomm 8gen2 (SM8550)).
   lede: Ayn Odin 2 Portal — handheld powered by Qualcomm 8gen2 (SM8550).
@@ -843,9 +845,9 @@ banana-pi-m2-zero:
   - Banana Pi
   soc:
   - Allwinner H2+
-  image: /assets/images/bananapim2zero.webp
-  image_width: 220
-  image_height: 155
+  image: /assets/images/banana-pi-m2-zero.webp
+  image_width: 252
+  image_height: 176
   board_url: https://reglinux.org/wiki/sbcs/banana-pi-m2-zero/
   description: REG Linux for Banana Pi M2 Zero (Allwinner H2+).
   lede: Banana Pi M2 Zero — single-board computer powered by Allwinner H2+.
@@ -992,6 +994,8 @@ firefly-renegade:
   soc:
   - Rockchip RK3328
   image: /assets/images/firefly-renegade.webp
+  image_width: 288
+  image_height: 160
   board_url: https://reglinux.org/wiki/sbcs/firefly-renegade/
   description: REG Linux for Firefly Renegade (Rockchip RK3328).
   lede: Firefly Renegade — single-board computer powered by Rockchip RK3328.
@@ -1172,9 +1176,9 @@ hardkernel-odroid-c2:
   - HardKernel
   soc:
   - Amlogic S905(X)
-  image: /assets/images/odroidc2.webp
-  image_width: 220
-  image_height: 156
+  image: /assets/images/hardkernel-odroid-c2.webp
+  image_width: 315
+  image_height: 223
   board_url: https://reglinux.org/wiki/sbcs/hardkernel-odroid-c2/
   description: REG Linux for HardKernel ODROID C2 (Amlogic S905(X)).
   lede: HardKernel ODROID C2 — single-board computer powered by Amlogic S905(X).
@@ -1370,9 +1374,9 @@ hardkernel-odroid-xu3-xu4:
   - HardKernel
   soc:
   - Samsung Exynos 5422
-  image: /assets/images/odroidxu4.webp
-  image_width: 220
-  image_height: 195
+  image: /assets/images/hardkernel-odroid-xu3-xu4.webp
+  image_width: 192
+  image_height: 170
   board_url: https://reglinux.org/wiki/sbcs/hardkernel-odroid-xu3-xu4/
   description: REG Linux for HardKernel ODROID XU3/XU4 (Samsung Exynos 5422).
   lede: HardKernel ODROID XU3/XU4 — single-board computer powered by Samsung Exynos 5422.
@@ -1530,6 +1534,8 @@ libretech-tritium-h5:
   soc:
   - Allwinner H3
   image: /assets/images/libretech-tritium-h5.webp
+  image_width: 317
+  image_height: 197
   board_url: https://reglinux.org/wiki/sbcs/libretech-tritium-h5/
   description: REG Linux for Libre Computer Tritium H5 (Allwinner H3).
   lede: Libre Computer Tritium H5 — single-board computer powered by Allwinner H3.
@@ -1565,6 +1571,8 @@ mangmi-air-x:
   soc:
   - Qualcomm SM6115
   image: /assets/images/mangmi-air-x.webp
+  image_width: 800
+  image_height: 346
   board_url: https://reglinux.org/wiki/handhelds/mangmi/air-x/
   description: REG Linux for Mangmi Air X (Qualcomm SM6115).
   lede: Mangmi Air X — handheld powered by Qualcomm SM6115.
@@ -1601,6 +1609,8 @@ mangmi-pocketmax:
   soc:
   - Qualcomm SD865 (SM8250)
   image: /assets/images/mangmi-pocketmax.webp
+  image_width: 749
+  image_height: 299
   board_url: https://reglinux.org/wiki/handhelds/mangmi/pocketmax/
   description: REG Linux image for Mangmi Pocketmax powered by Qualcomm SD865 (SM8250).
   lede: Mangmi Pocketmax pairs the Qualcomm SD865 (SM8250) SoC with the REG Linux stack for a polished retro console.
@@ -1682,6 +1692,8 @@ miniloong-pocket1:
   soc:
   - Rockchip RK3566/RK3568
   image: /assets/images/miniloong-pocket1.webp
+  image_width: 800
+  image_height: 381
   board_url: https://reglinux.org/wiki/handhelds/miniloong/pocket1/
   description: REG Linux for MiniLoong Pocket 1 (Rockchip RK3566/RK3568).
   lede: MiniLoong Pocket 1 — handheld powered by Rockchip RK3566/RK3568.
@@ -1716,9 +1728,9 @@ miyoo-a30:
   soc:
   - Allwinner A33
   type: handheld
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/miyoo-a30.webp
+  image_width: 638
+  image_height: 292
   board_url: https://reglinux.org/wiki/handhelds/miyoo/a30/
   description: REG Linux for the Miyoo A30 (Allwinner A33).
   lede: Miyoo A30, a handheld powered by the Allwinner A33, running REG Linux from a microSD card.
@@ -1847,6 +1859,8 @@ orange-pi-3:
   soc:
   - Allwinner H5/H6
   image: /assets/images/orange-pi-3.webp
+  image_width: 307
+  image_height: 176
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-3/
   description: REG Linux for Orange Pi 3 (Allwinner H5/H6).
   lede: Orange Pi 3 — single-board computer powered by Allwinner H5/H6.
@@ -1858,6 +1872,8 @@ orange-pi-3-lts:
   soc:
   - Allwinner H5/H6
   image: /assets/images/orange-pi-3-lts.webp
+  image_width: 274
+  image_height: 196
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-3-lts/
   description: REG Linux for Orange Pi 3 LTS (Allwinner H5/H6).
   lede: Orange Pi 3 LTS — single-board computer powered by Allwinner H5/H6.
@@ -1958,9 +1974,9 @@ orange-pi-one:
   - Orange Pi
   soc:
   - Allwinner H3
-  image: /assets/images/orangepione.webp
-  image_width: 220
-  image_height: 192
+  image: /assets/images/orange-pi-one.webp
+  image_width: 201
+  image_height: 176
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-one/
   description: REG Linux for Orange Pi One (Allwinner H3).
   lede: Orange Pi One — single-board computer powered by Allwinner H3.
@@ -1971,9 +1987,9 @@ orange-pi-one-plus:
   - Orange Pi
   soc:
   - Allwinner H6
-  image: /assets/images/orangepi-one-plus_0.webp
-  image_width: 220
-  image_height: 151
+  image: /assets/images/orange-pi-one-plus.webp
+  image_width: 184
+  image_height: 126
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-one-plus/
   description: REG Linux for Orange Pi One Plus (Allwinner H6).
   lede: Orange Pi One Plus — single-board computer powered by Allwinner H6.
@@ -1984,9 +2000,9 @@ orange-pi-pc:
   - Orange Pi
   soc:
   - Allwinner H3
-  image: /assets/images/orangepipc.webp
-  image_width: 220
-  image_height: 152
+  image: /assets/images/orange-pi-pc.webp
+  image_width: 208
+  image_height: 143
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-pc/
   description: REG Linux for Orange Pi PC (Allwinner H3).
   lede: Orange Pi PC — single-board computer powered by Allwinner H3.
@@ -1997,9 +2013,9 @@ orange-pi-pc-2:
   - Orange Pi
   soc:
   - Allwinner H5
-  image: /assets/images/orangepipc2.webp
-  image_width: 220
-  image_height: 148
+  image: /assets/images/orange-pi-pc-2.webp
+  image_width: 296
+  image_height: 201
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-pc-2/
   description: REG Linux for Orange Pi PC 2 (Allwinner H5).
   lede: Orange Pi PC 2 — single-board computer powered by Allwinner H5.
@@ -2011,6 +2027,8 @@ orange-pi-pc-plus:
   soc:
   - Allwinner H3
   image: /assets/images/orange-pi-pc-plus.webp
+  image_width: 261
+  image_height: 175
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-pc-plus/
   description: REG Linux for Orange Pi Pc Plus (Allwinner H3).
   lede: Orange Pi Pc Plus — single-board computer powered by Allwinner H3.
@@ -2021,9 +2039,9 @@ orange-pi-plus-2e:
   - Orange Pi
   soc:
   - Allwinner H3
-  image: /assets/images/orangepiplus2e.webp
-  image_width: 220
-  image_height: 146
+  image: /assets/images/orange-pi-plus-2e.webp
+  image_width: 302
+  image_height: 200
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-plus-2e/
   description: REG Linux for Orange Pi Plus 2E (Allwinner H3).
   lede: Orange Pi Plus 2E — single-board computer powered by Allwinner H3.
@@ -2118,6 +2136,8 @@ pine64-rock64:
   soc:
   - Rockchip RK3328
   image: /assets/images/pine64-rock64.webp
+  image_width: 338
+  image_height: 176
   board_url: https://reglinux.org/wiki/sbcs/pine64-rock64/
   description: REG Linux for Pine64 Rock64 (Rockchip RK3328).
   lede: Pine64 Rock64 — single-board computer powered by Rockchip RK3328.
@@ -2162,9 +2182,9 @@ pocketgo-s30:
   soc:
   - Allwinner A33
   type: handheld
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/pocketgo-s30.webp
+  image_width: 800
+  image_height: 348
   board_url: https://reglinux.org/wiki/handhelds/pocketgo/s30/
   description: REG Linux for the PocketGo S30 (Allwinner A33).
   lede: PocketGo S30, a handheld powered by the Allwinner A33, running REG Linux from a microSD card.
@@ -2590,9 +2610,9 @@ retroid-pocket-5:
   - Retroid
   soc:
   - Qualcomm SD865 (SM8250)
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/retroid-pocket-5.webp
+  image_width: 800
+  image_height: 316
   board_url: https://reglinux.org/wiki/handhelds/retroid/pocket-5/
   description: REG Linux for Retroid Pocket 5 (Qualcomm SD865 (SM8250)).
   lede: Retroid Pocket 5 — handheld powered by Qualcomm SD865 (SM8250).
@@ -2615,9 +2635,9 @@ retroid-pocket-flip2:
   - Retroid
   soc:
   - Qualcomm SD865 (SM8250)
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/retroid-pocket-flip2.webp
+  image_width: 800
+  image_height: 632
   board_url: https://reglinux.org/wiki/handhelds/retroid/pocket-flip2/
   description: REG Linux for Retroid Pocket Flip2 (Qualcomm SD865 (SM8250)).
   lede: Retroid Pocket Flip2 — handheld powered by Qualcomm SD865 (SM8250).
@@ -2792,9 +2812,9 @@ trimui-smart-pro-s:
   soc:
   - Allwinner T527
   type: handheld
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/trimui-smart-pro-s.webp
+  image_width: 800
+  image_height: 351
   board_url: https://reglinux.org/wiki/handhelds/trimui/smart-pro-s/
   description: REG Linux for the TrimUI Smart Pro S (Allwinner T527).
   lede: TrimUI Smart Pro S, a handheld powered by the Allwinner T527, running REG Linux from a microSD card.
