@@ -38,13 +38,13 @@ When it's done, eject the card safely.
 
 Insert the SD card into the RG35XX Plus and power it on. The first boot takes a bit longer than usual — REG Linux expands the data partition to fill the card and sets up initial configuration. Give it a minute or two.
 
-You'll boot into EmulationStation, the graphical frontend. From here you can browse systems, change settings, and launch games.
+You'll boot into REG-Station, the REG Linux frontend. From here you can browse systems, change settings, and launch games.
 
 ## Step 4: Configure WiFi
 
 WiFi lets you transfer ROMs over the network, scrape game metadata, and update the system.
 
-1. In EmulationStation, open **System Settings** (press Start).
+1. In REG-Station, open **System Settings** (press Start).
 2. Go to **Network Settings**.
 3. Select your WiFi network and enter the password.
 
@@ -61,16 +61,16 @@ The device exposes a Samba share on your local network. On your computer, open a
 Power off the device, remove the SD card, and plug it into your computer. Copy ROMs to the `roms` directory on the data partition, organized by system folder.
 
 **Via USB:**
-Plug a USB drive with ROMs into the device via the USB-C port with an OTG adapter. EmulationStation can browse external storage directly.
+Plug a USB drive with ROMs into the device via the USB-C port with an OTG adapter. REG-Station can browse external storage directly.
 
-After adding ROMs, go back to EmulationStation and select **Update Games Lists** from the main menu (press Start). Your games will appear under their respective system entries.
+After adding ROMs, go back to REG-Station and select **Update Games Lists** from the main menu (press Start). Your games will appear under their respective system entries.
 
 ## Step 6: Play
 
 Select a system, pick a game, and press A to launch. Controls are mapped automatically. The RG35XX Plus has a D-pad, dual analog sticks, ABXY buttons, L/R triggers, and Start/Select — more than enough for anything up through PS1.
 
 **Useful hotkeys:**
-- **Select + Start** — quit the current game and return to EmulationStation
+- **Select + Start** — quit the current game and return to REG-Station
 - **Select + R1** — save state
 - **Select + L1** — load state
 - **Select + X** — open the RetroArch quick menu

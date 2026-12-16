@@ -26,11 +26,11 @@ REG Linux currently supports these RISC-V boards:
 - **StarFive VisionFive 2** — Same JH7110 as the Mars, different board layout
 - **SpacemiT-based boards** — K1/M1 SoCs with octa-core X60 cores
 
-You can find all of these on the [download page](/download/). Flash the image to an SD card, boot, and you're in EmulationStation.
+You can find all of these on the [download page](/download/). Flash the image to an SD card, boot, and you're in REG-Station.
 
 ## What works
 
-The basics are solid. Boot, display output, SD card, USB controllers, and network all work on the supported boards. EmulationStation runs, RetroArch runs, and you can play games.
+The basics are solid. Boot, display output, SD card, USB controllers, and network all work on the supported boards. REG-Station runs, RetroArch runs, and you can play games.
 
 Emulators that work well on RISC-V right now:
 
