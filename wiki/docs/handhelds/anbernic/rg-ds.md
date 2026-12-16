@@ -3,7 +3,7 @@ title: Anbernic RG DS
 description: REG Linux on Anbernic RG DS powered by Rockchip RK3568.
 manufacturer: Anbernic
 slug: anbernic/rg-ds
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 ---
 
 # Anbernic RG DS

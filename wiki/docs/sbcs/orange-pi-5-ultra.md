@@ -1,7 +1,7 @@
 ---
 title: Orange Pi 5 Ultra
 description: Orange Pi 5 Ultra — single-board computer powered by Rockchip RK3588.
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 search:
   exclude: true
 ---

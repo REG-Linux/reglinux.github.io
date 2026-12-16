@@ -1,7 +1,7 @@
 ---
 title: HardKernel ODROID C5
 description: HardKernel ODROID C5 — single-board computer powered by Amlogic S905X5M.
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 search:
   exclude: true
 ---

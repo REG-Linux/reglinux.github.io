@@ -1,7 +1,7 @@
 ---
 title: Banana Pi M2S
 description: Banana Pi M2S — single-board computer powered by Amlogic A311D.
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 search:
   exclude: true
 ---

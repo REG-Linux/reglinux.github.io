@@ -1,7 +1,7 @@
 ---
 title: Hardkernel ODROID-XU3/XU4
 description: Hardkernel ODROID-XU3/XU4 — single-board computer powered by Samsung Exynos 5422.
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 ---
 
 # Hardkernel ODROID-XU3/XU4

@@ -1,7 +1,7 @@
 ---
 title: Pine64 STAR64
 description: Pine64 STAR64 pairs the StarFive JH7110 SoC with the REG Linux stack for a polished retro console.
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 search:
   exclude: true
 ---

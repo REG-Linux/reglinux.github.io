@@ -1,7 +1,7 @@
 ---
 title: PINE64 ROCK64
 description: PINE64 ROCK64 — single-board computer powered by Rockchip RK3328.
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 ---
 
 # PINE64 ROCK64

@@ -3,7 +3,7 @@ title: MINIX NEO X8
 description: REG Linux on MINIX NEO X8 powered by Amlogic S812.
 manufacturer: Minix
 slug: minix/neo-x8
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 ---
 
 # MINIX NEO X8

@@ -19,8 +19,10 @@ on the [download page](https://reglinux.org/download/).
 | Device | SoC | Status | Image | Notes |
 |---|---|---|---|---|
 | [AYANEO Pocket S](handhelds/ayaneo/pockets.md) | Qualcomm 8gen2 (SM8550) | Supported | `sm8550-ayaneo-sm8550` | Pocket S 2K only. Bluetooth with a DualShock 4 may still fail. |
+| [AYN Odin 2 Portal](handhelds/ayn/odin2-portal.md) | Qualcomm 8gen2 (SM8550) | Experimental | `sm8550-ayn-sm8550` |  |
 | [Anbernic RG CubeXX](handhelds/anbernic/rg-cubexx.md) | Allwinner H700 | Experimental | `h700-anbernic-h700` | One image for every Anbernic H700 handheld; pick the device tree for your model, see [Anbernic H700 device trees](https://reglinux.org/wiki/handhelds/anbernic/h700-device-trees/). |
 | [Anbernic RG DS](handhelds/anbernic/rg-ds.md) | Rockchip RK3568 | Supported | `rk3568-anbernic-rg-ds` |  |
+| [Anbernic RG Vita Pro](handhelds/anbernic/rg-vita-pro.md) | Rockchip RK3576 | Supported | `rk3576-anbernic-rg-vita-pro` |  |
 | [Anbernic RG28XX](handhelds/anbernic/rg28xx.md) | Allwinner H700 | Experimental | `h700-anbernic-h700` | One image for every Anbernic H700 handheld; pick the device tree for your model, see [Anbernic H700 device trees](https://reglinux.org/wiki/handhelds/anbernic/h700-device-trees/). |
 | [Anbernic RG34XX](handhelds/anbernic/rg34xx.md) | Allwinner H700 | Experimental | `h700-anbernic-h700` | One image for every Anbernic H700 handheld; pick the device tree for your model, see [Anbernic H700 device trees](https://reglinux.org/wiki/handhelds/anbernic/h700-device-trees/). |
 | [Anbernic RG35XX 2024](handhelds/anbernic/rg35xx-2024.md) | Allwinner H700 | Experimental | `h700-anbernic-h700` | One image for every Anbernic H700 handheld; pick the device tree for your model, see [Anbernic H700 device trees](https://reglinux.org/wiki/handhelds/anbernic/h700-device-trees/). |
@@ -30,8 +32,6 @@ on the [download page](https://reglinux.org/download/).
 | [Anbernic RG35XX SP](handhelds/anbernic/rg35xx-sp.md) | Allwinner H700 | Experimental | `h700-anbernic-h700` | One image for every Anbernic H700 handheld; pick the device tree for your model, see [Anbernic H700 device trees](https://reglinux.org/wiki/handhelds/anbernic/h700-device-trees/). |
 | [Anbernic RG40XX H](handhelds/anbernic/rg40xx-h.md) | Allwinner H700 | Experimental | `h700-anbernic-h700` | One image for every Anbernic H700 handheld; pick the device tree for your model, see [Anbernic H700 device trees](https://reglinux.org/wiki/handhelds/anbernic/h700-device-trees/). |
 | [Anbernic RG40XX V](handhelds/anbernic/rg40xx-v.md) | Allwinner H700 | Experimental | `h700-anbernic-h700` | One image for every Anbernic H700 handheld; pick the device tree for your model, see [Anbernic H700 device trees](https://reglinux.org/wiki/handhelds/anbernic/h700-device-trees/). |
-| [Anbernic RG Vita Pro](handhelds/anbernic/rg-vita-pro.md) | Rockchip RK3576 | Supported | `rk3576-anbernic-rg-vita-pro` |  |
-| [AYN Odin 2 Portal](handhelds/ayn/odin2-portal.md) | Qualcomm 8gen2 (SM8550) | Experimental | `sm8550-ayn-sm8550` |  |
 | [GameForce Ace](handhelds/gameforce/ace.md) | Rockchip RK3588 | Supported | `rk3588-gameforce-ace` |  |
 | [MANGMI Air X](handhelds/mangmi/air-x.md) | Qualcomm SM6115 | Experimental | `sm6115-mangmi-air-x` |  |
 | [MANGMI Pocket Max](handhelds/mangmi/pocketmax.md) | Qualcomm SD865 (SM8250) | Experimental | `sm8250-mangmi-sm8250` |  |
@@ -71,8 +71,8 @@ on the [download page](https://reglinux.org/download/).
 
 | Device | SoC | Status | Image | Notes |
 |---|---|---|---|---|
+| [MINIX NEO X8](tvboxes/minix/neo-x8.md) | Amlogic S812 | Experimental | `s812` |  |
 | [MXIII Plus TV Box](tvboxes/amlogic/mxiii-plus.md) | Amlogic S812 | Experimental | `s812` |  |
 | [MXIII TV Box](tvboxes/amlogic/mxiii.md) | Amlogic S812 | Experimental | `s812` |  |
-| [MINIX NEO X8](tvboxes/minix/neo-x8.md) | Amlogic S812 | Experimental | `s812` |  |
 | [Tronsmart S82](tvboxes/tronsmart/s82.md) | Amlogic S812 | Experimental | `s812` |  |
 | [WeTek Core](tvboxes/wetek/core.md) | Amlogic S812 | Experimental | `s812` |  |

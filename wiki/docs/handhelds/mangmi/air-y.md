@@ -3,7 +3,7 @@ title: Mangmi Air Y
 description: REG Linux on Mangmi Air Y powered by Qualcomm SM6115.
 manufacturer: Mangmi
 slug: mangmi/air-y
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 search:
   exclude: true
 ---

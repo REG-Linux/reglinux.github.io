@@ -1,7 +1,7 @@
 ---
 title: Hardkernel ODROID-C2
 description: Hardkernel ODROID-C2 — single-board computer powered by Amlogic S905(X).
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 ---
 
 # Hardkernel ODROID-C2

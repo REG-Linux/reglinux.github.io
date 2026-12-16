@@ -3,7 +3,7 @@ title: Anbernic RG Vita Pro
 description: REG Linux on Anbernic RG Vita Pro powered by Rockchip RK3576.
 manufacturer: Anbernic
 slug: anbernic/rg-vita-pro
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 ---
 
 # Anbernic RG Vita Pro

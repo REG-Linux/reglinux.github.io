@@ -3,7 +3,7 @@ title: MANGMI Pocket Max
 description: REG Linux on MANGMI Pocket Max powered by Qualcomm SD865 (SM8250).
 manufacturer: Mangmi
 slug: mangmi/pocketmax
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 ---
 
 # MANGMI Pocket Max

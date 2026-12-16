@@ -3,7 +3,7 @@ title: MANGMI Air X
 description: REG Linux on MANGMI Air X powered by Qualcomm SM6115.
 manufacturer: Mangmi
 slug: mangmi/air-x
-generated: 2026-12-15 17:04:42
+generated: 2026-12-16 01:02:37
 ---
 
 # MANGMI Air X
