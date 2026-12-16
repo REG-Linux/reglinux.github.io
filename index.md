@@ -80,7 +80,7 @@ preload_image: /assets/images/logo-regstation.webp
       {% for stat in home.stats %}
         <div class="stat-badge">
           <span class="stat-icon">{{ stat.icon }}</span>
-          <span class="stat-label">{{ stat.label }}</span>
+          <span class="stat-label">{{ stat.label | replace: "%DEVICES%", rel_total }}</span>
         </div>
       {% endfor %}
     </div>
