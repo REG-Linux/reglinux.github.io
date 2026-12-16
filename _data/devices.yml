@@ -67,9 +67,9 @@ anbernic-rg-ds:
   - Anbernic
   soc:
   - Rockchip RK3568
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg-ds.webp
+  image_width: 800
+  image_height: 800
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg-ds/
   description: REG Linux for Anbernic RG DS (Rockchip RK3568).
   lede: Anbernic RG DS — handheld powered by Rockchip RK3568.
