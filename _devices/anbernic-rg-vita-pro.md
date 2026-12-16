@@ -1,4 +1,4 @@
 ---
 layout: device
-title: "Anbernic Rg Vita Pro"
+title: "Anbernic RG Vita Pro"
 ---

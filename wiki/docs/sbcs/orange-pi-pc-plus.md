@@ -1,15 +1,15 @@
 ---
-title: Orange Pi Pc Plus
-description: Orange Pi Pc Plus — single-board computer powered by Allwinner H3.
+title: Orange Pi PC Plus
+description: Orange Pi PC Plus — single-board computer powered by Allwinner H3.
 generated: 2026-12-15 17:04:42
 ---
 
-# Orange Pi Pc Plus
+# Orange Pi PC Plus
 
 !!! warning "Experimental in REG Linux 26.12"
     An image for this device is part of the REG Linux 26.12 release, as experimental. It has not been tested on this release yet.
 
-Orange Pi Pc Plus — single-board computer powered by Allwinner H3.
+Orange Pi PC Plus — single-board computer powered by Allwinner H3.
 
 
 ## Hardware & Compatibility
@@ -19,11 +19,11 @@ Orange Pi Pc Plus — single-board computer powered by Allwinner H3.
 
 ## Installation notes
 
-1. Grab the image. Download the latest Orange Pi Pc Plus build from the downloads page.
+1. Grab the image. Download the latest Orange Pi PC Plus build from the downloads page.
 
 2. Flash to storage. Use balenaEtcher, Raspberry Pi Imager, or `dd` to write the image to an SD card or eMMC. Make sure to verify the checksum before booting.
 
-3. First boot setup. Insert the media into your Orange Pi Pc Plus, power on, and let REG Linux expand the filesystem. Pair controllers inside REG Station once prompted.
+3. First boot setup. Insert the media into your Orange Pi PC Plus, power on, and let REG Linux expand the filesystem. Pair controllers inside REG Station once prompted.
 
 ## Resources
 

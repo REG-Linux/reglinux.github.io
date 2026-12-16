@@ -1,12 +1,12 @@
 ---
-title: Ayn Odin 2 Portal
-description: REG Linux on Ayn Odin 2 Portal powered by Qualcomm 8gen2 (SM8550).
+title: AYN Odin 2 Portal
+description: REG Linux on AYN Odin 2 Portal powered by Qualcomm 8gen2 (SM8550).
 manufacturer: Ayn
 slug: ayn/odin2-portal
 generated: 2026-12-15 17:04:42
 ---
 
-# Ayn Odin 2 Portal
+# AYN Odin 2 Portal
 
 !!! warning "Experimental in REG Linux 26.12"
     An image for this device is part of the REG Linux 26.12 release, as experimental. It has not been tested on this release yet.

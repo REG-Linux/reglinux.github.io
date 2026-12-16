@@ -32,11 +32,11 @@ The download catalog now exposes one REG Linux page per supported single-board p
 - [Nano Pi M4v2](nano-pi-m4v2.md) — **SoC:** Rockchip RK3399 — Nano Pi M4v2 pairs the Rockchip RK3399 SoC with the REG Linux stack for a polished retro console.
 
 ### HardKernel
-- [HardKernel ODROID C2](hardkernel-odroid-c2.md) — **SoC:** Amlogic S905(X) — HardKernel ODROID C2 pairs the Amlogic S905(X) SoC with the REG Linux stack for a polished retro console.
+- [Hardkernel ODROID-C2](hardkernel-odroid-c2.md) — **SoC:** Amlogic S905(X) — Hardkernel ODROID-C2 pairs the Amlogic S905(X) SoC with the REG Linux stack for a polished retro console.
 - [HardKernel ODROID C4](hardkernel-odroid-c4.md) — **SoC:** Amlogic S905X3 — HardKernel ODROID C4 pairs the Amlogic S905X3 SoC with the REG Linux stack for a polished retro console.
 - [HardKernel ODROID C5](hardkernel-odroid-c5.md) — **SoC:** Amlogic S905X5M — HardKernel ODROID C5 pairs the Amlogic S905X5M SoC with the REG Linux stack for a polished retro console.
 - [HardKernel ODROID M1](hardkernel-odroid-m1.md) — **SoC:** Rockchip RK3568 — HardKernel ODROID M1 pairs the Rockchip RK3568 SoC with the REG Linux stack for a polished retro console.
-- [HardKernel ODROID XU3/XU4](hardkernel-odroid-xu3-xu4.md) — **SoC:** Samsung Exynos 5422 — HardKernel ODROID XU3/XU4 pairs the Samsung Exynos 5422 SoC with the REG Linux stack for a polished retro console.
+- [Hardkernel ODROID-XU3/XU4](hardkernel-odroid-xu3-xu4.md) — **SoC:** Samsung Exynos 5422 — Hardkernel ODROID-XU3/XU4 pairs the Samsung Exynos 5422 SoC with the REG Linux stack for a polished retro console.
 
 ### Khadas
 - [Khadas Edge 2](khadas-edge-2.md) — **SoC:** Rockchip RK3588 — Khadas Edge 2 pairs the Rockchip RK3588 SoC with the REG Linux stack for a polished retro console.

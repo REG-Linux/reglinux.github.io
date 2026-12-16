@@ -1,12 +1,12 @@
 ---
-title: Mangmi Air X
-description: REG Linux on Mangmi Air X powered by Qualcomm SM6115.
+title: MANGMI Air X
+description: REG Linux on MANGMI Air X powered by Qualcomm SM6115.
 manufacturer: Mangmi
 slug: mangmi/air-x
 generated: 2026-12-15 17:04:42
 ---
 
-# Mangmi Air X
+# MANGMI Air X
 
 !!! warning "Experimental in REG Linux 26.12"
     An image for this device is part of the REG Linux 26.12 release, as experimental. It has not been tested on this release yet.

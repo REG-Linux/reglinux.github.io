@@ -1,12 +1,12 @@
 ---
-title: Minix Neo X8
-description: REG Linux on Minix Neo X8 powered by Amlogic S812.
+title: MINIX NEO X8
+description: REG Linux on MINIX NEO X8 powered by Amlogic S812.
 manufacturer: Minix
 slug: minix/neo-x8
 generated: 2026-12-15 17:04:42
 ---
 
-# Minix Neo X8
+# MINIX NEO X8
 
 !!! warning "Experimental in REG Linux 26.12"
     An image for this device is part of the REG Linux 26.12 release, as experimental. It has not been tested on this release yet.

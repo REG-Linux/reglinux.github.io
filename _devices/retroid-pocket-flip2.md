@@ -1,4 +1,4 @@
 ---
 layout: device
-title: Retroid Pocket Flip2
+title: Retroid Pocket Flip 2
 ---

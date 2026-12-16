@@ -62,7 +62,7 @@ nav:
     - "Anbernic":
       - "Anbernic RG CubeXX": handhelds/anbernic/rg-cubexx.md
       - "Anbernic RG DS": handhelds/anbernic/rg-ds.md
-      - "Anbernic Rg Vita Pro": handhelds/anbernic/rg-vita-pro.md
+      - "Anbernic RG Vita Pro": handhelds/anbernic/rg-vita-pro.md
       - "Anbernic RG28XX": handhelds/anbernic/rg28xx.md
       - "Anbernic RG34XX": handhelds/anbernic/rg34xx.md
       - "Anbernic RG35XX 2024": handhelds/anbernic/rg35xx-2024.md
@@ -75,14 +75,14 @@ nav:
     - "AYANEO":
       - "AYANEO Pocket S": handhelds/ayaneo/pockets.md
     - "Ayn":
-      - "Ayn Odin 2 Portal": handhelds/ayn/odin2-portal.md
+      - "AYN Odin 2 Portal": handhelds/ayn/odin2-portal.md
     - "Gameforce":
-      - "Gameforce ACE": handhelds/gameforce/ace.md
+      - "GameForce Ace": handhelds/gameforce/ace.md
     - "Koch Media":
       - "Capcom Home Arcade": handhelds/koch-media/capcom-home-arcade.md
     - "Mangmi":
-      - "Mangmi Air X": handhelds/mangmi/air-x.md
-      - "Mangmi Pocketmax": handhelds/mangmi/pocketmax.md
+      - "MANGMI Air X": handhelds/mangmi/air-x.md
+      - "MANGMI Pocket Max": handhelds/mangmi/pocketmax.md
     - "MiniLoong":
       - "MiniLoong Pocket 1": handhelds/miniloong/pocket1.md
     - "Miyoo":
@@ -91,7 +91,7 @@ nav:
       - "PocketGo S30": handhelds/pocketgo/s30.md
     - "Retroid":
       - "Retroid Pocket 5": handhelds/retroid/pocket-5.md
-      - "Retroid Pocket Flip2": handhelds/retroid/pocket-flip2.md
+      - "Retroid Pocket Flip 2": handhelds/retroid/pocket-flip2.md
     - "TrimUI":
       - "TrimUI Smart Pro S": handhelds/trimui/smart-pro-s.md
   - Single-Board Computers:
@@ -108,8 +108,8 @@ nav:
     - "Firefly":
       - "Firefly Renegade": sbcs/firefly-renegade.md
     - "HardKernel":
-      - "HardKernel ODROID C2": sbcs/hardkernel-odroid-c2.md
-      - "HardKernel ODROID XU3/XU4": sbcs/hardkernel-odroid-xu3-xu4.md
+      - "Hardkernel ODROID-C2": sbcs/hardkernel-odroid-c2.md
+      - "Hardkernel ODROID-XU3/XU4": sbcs/hardkernel-odroid-xu3-xu4.md
     - "Libre Computer":
       - "Libre Computer Tritium H5": sbcs/libretech-tritium-h5.md
     - "Orange Pi":
@@ -119,16 +119,16 @@ nav:
       - "Orange Pi One Plus": sbcs/orange-pi-one-plus.md
       - "Orange Pi PC": sbcs/orange-pi-pc.md
       - "Orange Pi PC 2": sbcs/orange-pi-pc-2.md
-      - "Orange Pi Pc Plus": sbcs/orange-pi-pc-plus.md
+      - "Orange Pi PC Plus": sbcs/orange-pi-pc-plus.md
       - "Orange Pi Plus 2E": sbcs/orange-pi-plus-2e.md
     - "Pine64":
-      - "Pine64 Rock64": sbcs/pine64-rock64.md
+      - "PINE64 ROCK64": sbcs/pine64-rock64.md
   - TV Boxes:
     - "Amlogic":
       - "MXIII Plus TV Box": tvboxes/amlogic/mxiii-plus.md
       - "MXIII TV Box": tvboxes/amlogic/mxiii.md
     - "Minix":
-      - "Minix Neo X8": tvboxes/minix/neo-x8.md
+      - "MINIX NEO X8": tvboxes/minix/neo-x8.md
     - "Tronsmart":
       - "Tronsmart S82": tvboxes/tronsmart/s82.md
     - "WeTek":

@@ -12,7 +12,7 @@
   name: AYN
   url: https://www.ayntec.com/
   logo: AYN
-  logo_image: /assets/images/manufacturers/ayn.png
+  logo_image: /assets/images/manufacturers/ayn-white.png
 - id: ASUS
   name: ASUS
   url: https://www.asus.com/
@@ -40,9 +40,8 @@
   logo_image: /assets/images/manufacturers/firefly.png
 - id: Gameforce
   name: GameForce
-  url: https://gameforce.store/
   logo: GameForce
-  logo_image: /assets/images/manufacturers/gameforce.png
+  logo_image: /assets/images/manufacturers/gameforce-white.png
 - id: HardKernel
   name: HardKernel
   url: https://www.hardkernel.com/
@@ -115,12 +114,11 @@
   logo_image: /assets/images/manufacturers/valve.svg
 - id: Amlogic
   name: Amlogic
-  url: https://www.amlogic.com/
 - id: Libre Computer
   name: Libre Computer
   url: https://libre.computer/
 - id: Mangmi
-  name: Mangmi
+  name: MANGMI
 - id: MiniLoong
   name: MiniLoong
 - id: Minix

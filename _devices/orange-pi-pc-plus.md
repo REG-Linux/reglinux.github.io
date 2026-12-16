@@ -1,4 +1,4 @@
 ---
 layout: device
-title: Orange Pi Pc Plus
+title: Orange Pi PC Plus
 ---

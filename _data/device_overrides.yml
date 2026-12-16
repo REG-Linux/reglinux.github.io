@@ -200,7 +200,7 @@ libretech-tritium-h5:
   brand: Libre Computer
   image: /assets/images/libretech-tritium-h5.webp
 mangmi-air-x:
-  title: Mangmi Air X
+  title: MANGMI Air X
   brand: Mangmi
   image: /assets/images/mangmi-air-x.webp
 milk-v-jupiter:
@@ -225,7 +225,7 @@ minix-neo-u1:
   brand: Minix
   image: /assets/images/minix-neo-u1.webp
 minix-neo-x8:
-  title: Minix Neo X8
+  title: MINIX NEO X8
   brand: Minix
   image: /assets/images/minix-neo-x8.webp
 mqmaker-miqi:
@@ -310,7 +310,7 @@ orange-pi-r2s:
   brand: Orange Pi
   image: /assets/images/orange-pi-r2s.webp
 pine64-rock64:
-  title: Pine64 Rock64
+  title: PINE64 ROCK64
   brand: Pine64
   image: /assets/images/pine64-rock64.webp
 pine64-rockpro64:
@@ -375,9 +375,9 @@ retroid-pocket-5:
   image: /assets/images/device-placeholder.svg
   status: testing
 retroid-pocket-flip2:
-  title: Retroid Pocket Flip2
+  title: Retroid Pocket Flip 2
   brand: Retroid
-  image: /assets/images/device-placeholder.svg
+  image: /assets/images/retroid-pocket-flip2.webp
 retroid-pocket-mini:
   title: Retroid Pocket Mini
   brand: Retroid
@@ -422,6 +422,7 @@ anbernic-rg-vita-pro:
   title: Anbernic RG Vita Pro
   status: wip
 gameforce-ace:
+  title: GameForce Ace
   status: testing
 anbernic-rg503:
   status: wip
@@ -430,7 +431,15 @@ anbernic-rg552:
 gameforce-chi:
   status: wip
 mangmi-pocketmax:
-  title: Mangmi Pocket Max
+  title: MANGMI Pocket Max
   status: todo
 capcom-home-arcade:
   status: testing
+orange-pi-pc-plus:
+  title: Orange Pi PC Plus
+ayn-odin2-portal:
+  title: AYN Odin 2 Portal
+hardkernel-odroid-c2:
+  title: Hardkernel ODROID-C2
+hardkernel-odroid-xu3-xu4:
+  title: Hardkernel ODROID-XU3/XU4

@@ -1,12 +1,12 @@
 ---
-title: Retroid Pocket Flip2
-description: REG Linux on Retroid Pocket Flip2 powered by Qualcomm SD865 (SM8250).
+title: Retroid Pocket Flip 2
+description: REG Linux on Retroid Pocket Flip 2 powered by Qualcomm SD865 (SM8250).
 manufacturer: Retroid
 slug: retroid/pocket-flip2
 generated: 2026-12-15 17:04:42
 ---
 
-# Retroid Pocket Flip2
+# Retroid Pocket Flip 2
 
 !!! warning "Experimental in REG Linux 26.12"
     An image for this device is part of the REG Linux 26.12 release, as experimental. It has not been tested on this release yet.

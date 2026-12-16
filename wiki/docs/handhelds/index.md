@@ -11,7 +11,7 @@ Handhelds in the [REG Linux 26.12 release](../release.md), grouped by manufactur
 
 - [Anbernic RG CubeXX](anbernic/rg-cubexx.md)
 - [Anbernic RG DS](anbernic/rg-ds.md)
-- [Anbernic Rg Vita Pro](anbernic/rg-vita-pro.md)
+- [Anbernic RG Vita Pro](anbernic/rg-vita-pro.md)
 - [Anbernic RG28XX](anbernic/rg28xx.md)
 - [Anbernic RG34XX](anbernic/rg34xx.md)
 - [Anbernic RG35XX 2024](anbernic/rg35xx-2024.md)
@@ -28,11 +28,11 @@ Handhelds in the [REG Linux 26.12 release](../release.md), grouped by manufactur
 
 ## Ayn
 
-- [Ayn Odin 2 Portal](ayn/odin2-portal.md)
+- [AYN Odin 2 Portal](ayn/odin2-portal.md)
 
 ## Gameforce
 
-- [Gameforce ACE](gameforce/ace.md)
+- [GameForce Ace](gameforce/ace.md)
 
 ## Koch Media
 
@@ -40,8 +40,8 @@ Handhelds in the [REG Linux 26.12 release](../release.md), grouped by manufactur
 
 ## Mangmi
 
-- [Mangmi Air X](mangmi/air-x.md)
-- [Mangmi Pocketmax](mangmi/pocketmax.md)
+- [MANGMI Air X](mangmi/air-x.md)
+- [MANGMI Pocket Max](mangmi/pocketmax.md)
 
 ## MiniLoong
 
@@ -58,7 +58,7 @@ Handhelds in the [REG Linux 26.12 release](../release.md), grouped by manufactur
 ## Retroid
 
 - [Retroid Pocket 5](retroid/pocket-5.md)
-- [Retroid Pocket Flip2](retroid/pocket-flip2.md)
+- [Retroid Pocket Flip 2](retroid/pocket-flip2.md)
 
 ## TrimUI
 

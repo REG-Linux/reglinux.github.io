@@ -1,4 +1,4 @@
 ---
 layout: device
-title: "Mangmi Pocketmax"
+title: "MANGMI Pocket Max"
 ---

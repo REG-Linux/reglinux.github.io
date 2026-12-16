@@ -200,11 +200,11 @@ firefly-station-m3-roc-rk3588s-pc:
 firefly-station-p2-roc-rk3568-pc:
   meta_description: REG Linux for Firefly Station P2 / ROC-RK3568-PC brings an SBC image with Rockchip RK3568, REG-Station UI, HDMI-first setup, and easy controller pairing.
 gameforce-ace:
-  meta_description: Download REG Linux for Gameforce ACE to get a handheld image with Rockchip RK3588, REG-Station UI, and quick setup.
+  meta_description: Download REG Linux for GameForce Ace to get a handheld image with Rockchip RK3588, REG-Station UI, and quick setup.
 gameforce-chi:
   meta_description: REG Linux for Gameforce CHI brings an SBC image with Rockchip RK3326, REG-Station UI, HDMI-first setup, and easy controller pairing.
 hardkernel-odroid-c2:
-  meta_description: Use REG Linux on HardKernel ODROID C2 for an SBC build with Amlogic S905(X), REG-Station menus, stable display output, and simple flashing.
+  meta_description: Use REG Linux on Hardkernel ODROID-C2 for an SBC build with Amlogic S905(X), REG-Station menus, stable display output, and simple flashing.
 hardkernel-odroid-c4:
   meta_description: REG Linux for HardKernel ODROID C4 brings an SBC image with Amlogic S905X3, REG-Station UI, HDMI-first setup, and easy controller pairing.
 hardkernel-odroid-go-super:
@@ -214,7 +214,7 @@ hardkernel-odroid-go-ultra:
 hardkernel-odroid-m1:
   meta_description: Use REG Linux on HardKernel ODROID M1 for an SBC build with Rockchip RK3568, REG-Station menus, stable display output, and simple flashing.
 hardkernel-odroid-xu3-xu4:
-  meta_description: REG Linux for HardKernel ODROID XU3/XU4 brings an SBC image with Samsung Exynos 5422, REG-Station UI, HDMI-first setup, and easy controller pairing.
+  meta_description: REG Linux for Hardkernel ODROID-XU3/XU4 brings an SBC image with Samsung Exynos 5422, REG-Station UI, HDMI-first setup, and easy controller pairing.
 khadas-edge-2:
   meta_description: Use REG Linux on Khadas Edge 2 for an SBC build with Rockchip RK3588, REG-Station menus, stable display output, and simple flashing.
 khadas-vim-1:

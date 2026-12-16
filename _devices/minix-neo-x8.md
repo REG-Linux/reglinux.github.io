@@ -1,4 +1,4 @@
 ---
 layout: device
-title: Minix Neo X8
+title: MINIX NEO X8
 ---

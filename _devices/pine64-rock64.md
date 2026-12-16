@@ -1,4 +1,4 @@
 ---
 layout: device
-title: Pine64 Rock64
+title: PINE64 ROCK64
 ---
