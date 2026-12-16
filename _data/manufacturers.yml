@@ -113,3 +113,30 @@
   url: https://www.valvesoftware.com/
   logo: Valve
   logo_image: /assets/images/manufacturers/valve.svg
+- id: Amlogic
+  name: Amlogic
+  url: https://www.amlogic.com/
+- id: Libre Computer
+  name: Libre Computer
+  url: https://libre.computer/
+- id: Mangmi
+  name: Mangmi
+- id: MiniLoong
+  name: MiniLoong
+- id: Minix
+  name: MINIX
+  url: https://minix.com.hk/
+- id: Miyoo
+  name: Miyoo
+- id: Pine64
+  name: PINE64
+  url: https://pine64.org/
+- id: PocketGo
+  name: PocketGo
+- id: TrimUI
+  name: TrimUI
+- id: Tronsmart
+  name: Tronsmart
+  url: https://www.tronsmart.com/
+- id: WeTek
+  name: WeTek

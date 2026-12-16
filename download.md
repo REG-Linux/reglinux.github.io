@@ -97,20 +97,21 @@ description: Download REG Linux 26.12 for your handheld, single-board computer o
       {% for mfr in sorted_manufacturers %}
         {% assign mfr_count = 0 %}
         {% for d in devices_data %}
-          {% if d[1].brand == mfr.id and d[1].dropped != true and release_devices[d[0]] %}
+          {% assign d_slug = d[0] %}{% assign d_rel = release_devices[d_slug] %}
+          {% if d[1].brand == mfr.id and d[1].dropped != true and d_rel %}
             {% assign mfr_count = mfr_count | plus: 1 %}
           {% endif %}
         {% endfor %}
         {% if mfr_count > 0 %}
-        <a href="{{ mfr.url }}" target="_blank" rel="noreferrer" class="manufacturer-card" title="{{ mfr.name }}">
+        {% if mfr.url %}<a href="{{ mfr.url }}" target="_blank" rel="noreferrer" class="manufacturer-card" title="{{ mfr.name }}">{% else %}<div class="manufacturer-card" title="{{ mfr.name }}">{% endif %}
           <div class="mfr-logo">
-            <img src="{{ mfr.logo_image | relative_url }}" alt="{{ mfr.name }}" loading="lazy" />
+            {% if mfr.logo_image %}<img src="{{ mfr.logo_image | relative_url }}" alt="{{ mfr.name }}" loading="lazy" />{% else %}<span class="mfr-logo-text" aria-hidden="true">{{ mfr.name | slice: 0 }}</span>{% endif %}
           </div>
           <div class="mfr-info">
             <strong>{{ mfr.name }}</strong>
             <span class="mfr-count">{{ mfr_count }} device{% if mfr_count != 1 %}s{% endif %}</span>
           </div>
-        </a>
+        {% if mfr.url %}</a>{% else %}</div>{% endif %}
         {% endif %}
       {% endfor %}
     </div>
@@ -223,6 +224,7 @@ description: Download REG Linux 26.12 for your handheld, single-board computer o
 .device-status-todo { color: #fca5a5; background: rgba(239,68,68,0.15); }
 .device-card-todo { opacity: 0.5; }
 .manufacturer-section { margin-top: 3rem; }
+.mfr-logo-text { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--border, rgba(255,255,255,0.15)); font-weight: 700; font-size: 1.3rem; color: var(--text-muted); }
 .manufacturer-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
