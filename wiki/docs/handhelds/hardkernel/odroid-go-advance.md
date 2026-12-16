@@ -3,7 +3,9 @@ title: Odroid Go Advance
 description: REG Linux on Odroid Go Advance powered by Rockchip RK3326.
 manufacturer: HardKernel
 slug: hardkernel/odroid-go-advance
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 17:04:42
+search:
+  exclude: true
 ---
 
 # Odroid Go Advance

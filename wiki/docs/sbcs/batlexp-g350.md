@@ -1,7 +1,9 @@
 ---
 title: BatlExp G350
 description: BatlExp G350 — handheld powered by Rockchip RK3326.
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 17:04:42
+search:
+  exclude: true
 ---
 
 # BatlExp G350

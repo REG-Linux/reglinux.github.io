@@ -1,7 +1,9 @@
 ---
 title: PS7000
 description: PS7000 — handheld powered by Rockchip RK3128.
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 17:04:42
+search:
+  exclude: true
 ---
 
 # PS7000

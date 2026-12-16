@@ -1,4 +1,4 @@
 ---
 layout: device
-title: HardKernel ODROID C2
+title: Hardkernel ODROID-C2
 ---

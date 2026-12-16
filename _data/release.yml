@@ -8,7 +8,7 @@
 #   3. review the regenerated links, set `available: true` below, and push
 #
 # `tag: latest` follows the newest GitHub release instead of pinning one.
-tag: "26.11"
+tag: "26.12"
 
 # While false, download pages show a "coming soon" banner and Download buttons
 # are disabled. Set to true once the release is published and the links point

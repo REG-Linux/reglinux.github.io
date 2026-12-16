@@ -1,7 +1,9 @@
 ---
 title: Libre Computer S912-PC
 description: Libre Computer S912-PC — single-board computer powered by Amlogic S912.
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 17:04:42
+search:
+  exclude: true
 ---
 
 # Libre Computer S912-PC

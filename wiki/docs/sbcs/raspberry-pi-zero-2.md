@@ -1,7 +1,9 @@
 ---
 title: Raspberry Pi Zero 2
 description: Raspberry Pi Zero 2 — single-board computer powered by Broadcom BCM2837.
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 17:04:42
+search:
+  exclude: true
 ---
 
 # Raspberry Pi Zero 2

@@ -15,6 +15,7 @@ Requires: GITHUB_TOKEN env var or gh CLI authenticated.
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -107,13 +108,15 @@ def main() -> None:
         name = asset["name"]
         url = asset["browser_download_url"]
 
-        # Strip "reglinux-" prefix and "-{version}-{date}.img.gz" suffix
-        # e.g. "reglinux-h700-anbernic-rg35xx-25.09-20251003.img.gz"
-        #   → "h700-anbernic-rg35xx"
-        slug = name.removeprefix("reglinux-")
-        # Remove version-date suffix: find the version pattern
-        import re
-        slug = re.sub(r'-\d+\.\d+-\d{8}\.img\.gz$', '', slug)
+        # Strip "reglinux-" prefix and "-{version}-{date}.{img.gz,wsl}" suffix.
+        # The version has two or three parts:
+        #   "reglinux-h700-anbernic-h700-26.12.0-20261215.img.gz" → "h700-anbernic-h700"
+        #   "reglinux-wsl2-26.12-20261231.wsl"                      → "wsl2"
+        # Anything else (checksums, boot tarballs) is not a downloadable image.
+        m = re.fullmatch(r'reglinux-(.+?)-\d+\.\d+(?:\.\d+)?-\d{8}\.(?:img\.gz|wsl)', name)
+        if not m:
+            continue
+        slug = m.group(1)
 
         asset_urls[slug] = url
 

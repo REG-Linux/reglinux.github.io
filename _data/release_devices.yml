@@ -1,0 +1,73 @@
+# Devices in the current REG Linux release, read by compat/scripts/generate_wiki.py.
+#
+# status:
+#   supported     tested by the team on the release images
+#   experimental  image published, not tested on this release yet (default note)
+#                 or with the known issues given in `note`
+#
+# A device page gets a banner from its status; the wiki page
+# wiki/docs/release.md lists every device below. Device IDs are the keys of
+# _data/devices.yml; the image is the one _data/download_map.yml gives.
+release: "26.12"
+
+devices:
+  # Handhelds
+  trimui-smart-pro-s: supported
+  gameforce-ace: supported
+  ayaneo-pockets:
+    status: supported
+    note: Pocket S 2K only. Bluetooth with a DualShock 4 may still fail.
+  ayn-odin2-portal: experimental
+  retroid-pocket-5: supported
+  retroid-pocket-flip2: experimental
+  mangmi-pocketmax: experimental
+  mangmi-air-x: experimental
+  anbernic-rg-ds: supported
+  miniloong-pocket1:
+    status: experimental
+    note: No tester owns this device.
+  anbernic-rg-vita-pro: supported
+  miyoo-a30: supported
+  pocketgo-s30: supported
+
+  # Anbernic H700 handhelds: one image, the DTB is chosen by hand
+  anbernic-rg28xx: &h700
+    status: experimental
+    note: One image for every Anbernic H700 handheld; pick the device tree for your model, see [Anbernic H700 device trees](https://reglinux.org/wiki/handhelds/anbernic/h700-device-trees/).
+  anbernic-rg34xx: *h700
+  anbernic-rg35xx-2024: *h700
+  anbernic-rg35xx-h: *h700
+  anbernic-rg35xx-plus: *h700
+  anbernic-rg35xx-pro: *h700
+  anbernic-rg35xx-sp: *h700
+  anbernic-rg40xx-h: *h700
+  anbernic-rg40xx-v: *h700
+  anbernic-rg-cubexx: *h700
+
+  # Consoles
+  capcom-home-arcade: supported
+
+  # Single-board computers
+  orange-pi-one: experimental        # H3
+  orange-pi-pc: experimental         # H3
+  orange-pi-pc-plus: experimental    # H3
+  orange-pi-plus-2e: experimental    # H3
+  banana-pi-m2-zero: experimental    # H2+, h3 image
+  orange-pi-pc-2: experimental       # H5
+  libretech-tritium-h5: experimental # H5
+  orange-pi-3: experimental          # H6
+  orange-pi-3-lts: experimental      # H6
+  orange-pi-one-plus: experimental   # H6
+  hardkernel-odroid-xu3-xu4:
+    status: experimental
+    note: Not tested on the 7.3 kernel yet.
+  hardkernel-odroid-c2: experimental
+  pine64-rock64: experimental        # RK3328
+  firefly-renegade: experimental     # RK3328
+
+  # TV boxes
+  wetek-core: experimental           # S812
+  amlogic-mxiii: experimental        # S812
+  amlogic-mxiii-plus: experimental   # S812
+  tronsmart-s82: experimental        # S812
+  minix-neo-x8: experimental         # S812

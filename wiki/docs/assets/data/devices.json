@@ -43,7 +43,7 @@
   },
   {
     "slug": "anbernic-rg-vita-pro",
-    "title": "Anbernic Rg Vita Pro",
+    "title": "Anbernic RG Vita Pro",
     "brand": "Anbernic",
     "soc": "Rockchip RK3576",
     "board_url": "https://reglinux.org/wiki/handhelds/anbernic/rg-vita-pro/"
@@ -302,7 +302,7 @@
   },
   {
     "slug": "ayn-odin2-portal",
-    "title": "Ayn Odin 2 Portal",
+    "title": "AYN Odin 2 Portal",
     "brand": "Ayn",
     "soc": "Qualcomm 8gen2 (SM8550)",
     "board_url": "https://reglinux.org/wiki/handhelds/ayn/odin2-portal/"
@@ -449,7 +449,7 @@
   },
   {
     "slug": "gameforce-ace",
-    "title": "Gameforce ACE",
+    "title": "GameForce Ace",
     "brand": "Gameforce",
     "soc": "Rockchip RK3588",
     "board_url": "https://reglinux.org/wiki/handhelds/gameforce/ace/"
@@ -505,7 +505,7 @@
   },
   {
     "slug": "hardkernel-odroid-c2",
-    "title": "HardKernel ODROID C2",
+    "title": "Hardkernel ODROID-C2",
     "brand": "HardKernel",
     "soc": "Amlogic S905(X)",
     "board_url": "https://reglinux.org/wiki/sbcs/hardkernel-odroid-c2/"
@@ -589,7 +589,7 @@
   },
   {
     "slug": "hardkernel-odroid-xu3-xu4",
-    "title": "HardKernel ODROID XU3/XU4",
+    "title": "Hardkernel ODROID-XU3/XU4",
     "brand": "HardKernel",
     "soc": "Samsung Exynos 5422",
     "board_url": "https://reglinux.org/wiki/sbcs/hardkernel-odroid-xu3-xu4/"
@@ -701,10 +701,10 @@
   },
   {
     "slug": "mangmi-air-x",
-    "title": "Mangmi Air X",
+    "title": "MANGMI Air X",
     "brand": "Mangmi",
     "soc": "Qualcomm SM6115",
-    "board_url": "https://reglinux.org/wiki/sbcs/mangmi-air-x/"
+    "board_url": "https://reglinux.org/wiki/handhelds/mangmi/air-x/"
   },
   {
     "slug": "mangmi-air-y",
@@ -722,7 +722,7 @@
   },
   {
     "slug": "mangmi-pocketmax",
-    "title": "Mangmi Pocketmax",
+    "title": "MANGMI Pocket Max",
     "brand": "Mangmi",
     "soc": "Qualcomm SD865 (SM8250)",
     "board_url": "https://reglinux.org/wiki/handhelds/mangmi/pocketmax/"
@@ -785,10 +785,10 @@
   },
   {
     "slug": "minix-neo-x8",
-    "title": "Minix Neo X8",
+    "title": "MINIX NEO X8",
     "brand": "Minix",
     "soc": "Amlogic S812",
-    "board_url": "https://reglinux.org/wiki/sbcs/minix-neo-x8/"
+    "board_url": "https://reglinux.org/wiki/tvboxes/minix/neo-x8/"
   },
   {
     "slug": "miyoo-a30",
@@ -967,7 +967,7 @@
   },
   {
     "slug": "orange-pi-pc-plus",
-    "title": "Orange Pi Pc Plus",
+    "title": "Orange Pi PC Plus",
     "brand": "Orange Pi",
     "soc": "Allwinner H3",
     "board_url": "https://reglinux.org/wiki/sbcs/orange-pi-pc-plus/"
@@ -1030,7 +1030,7 @@
   },
   {
     "slug": "pine64-rock64",
-    "title": "Pine64 Rock64",
+    "title": "PINE64 ROCK64",
     "brand": "Pine64",
     "soc": "Rockchip RK3328",
     "board_url": "https://reglinux.org/wiki/sbcs/pine64-rock64/"
@@ -1275,7 +1275,7 @@
   },
   {
     "slug": "retroid-pocket-flip2",
-    "title": "Retroid Pocket Flip2",
+    "title": "Retroid Pocket Flip 2",
     "brand": "Retroid",
     "soc": "Qualcomm SD865 (SM8250)",
     "board_url": "https://reglinux.org/wiki/handhelds/retroid/pocket-flip2/"

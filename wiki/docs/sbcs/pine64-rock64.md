@@ -1,12 +1,15 @@
 ---
-title: Pine64 Rock64
-description: Pine64 Rock64 — single-board computer powered by Rockchip RK3328.
-generated: 2026-11-24 11:02:08
+title: PINE64 ROCK64
+description: PINE64 ROCK64 — single-board computer powered by Rockchip RK3328.
+generated: 2026-12-15 17:04:42
 ---
 
-# Pine64 Rock64
+# PINE64 ROCK64
 
-Pine64 Rock64 — single-board computer powered by Rockchip RK3328.
+!!! warning "Experimental in REG Linux 26.12"
+    An image for this device is part of the REG Linux 26.12 release, as experimental. It has not been tested on this release yet.
+
+PINE64 ROCK64 — single-board computer powered by Rockchip RK3328.
 
 
 ## Hardware & Compatibility

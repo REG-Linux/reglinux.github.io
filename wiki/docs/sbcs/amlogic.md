@@ -27,7 +27,7 @@ Supported devices:
 * Libretech Le Potato (v1 & v2)
 * Minix Neo U1 (untested)
 * NanoPi K2
-* HardKernel ODROID C2
+* Hardkernel ODROID-C2
 * Generic TV-box image for boxes based on S905 / S905X that bundles a dozen S905 DTBs.
 
 For TV-Box image, you will probably need to adjust your DTB to get your device working properly.

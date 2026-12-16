@@ -2,10 +2,32 @@
 layout: default
 title: Retro Gaming OS for Handhelds, SBCs & PCs
 body_class: home
-description: Free retrogaming OS for 186+ handhelds, SBCs and PCs, built on open source, with RISC-V support. Flash, boot, play.
+description: Free retrogaming OS for handhelds, single-board computers and TV boxes, built on open source. Flash, boot, play.
 preload_image: /assets/images/logo-regstation.webp
 ---
 {% assign home = site.data.home %}
+{% comment %} Device counts and brands of the current release, computed at build time. {% endcomment %}
+{% assign rel_devices = site.data.release_devices.devices %}
+{% assign rel_total = 0 %}{% assign n_pc = 0 %}{% assign n_handheld = 0 %}{% assign n_sbc = 0 %}{% assign n_box = 0 %}
+{% assign b_handheld = "" %}{% assign b_sbc = "" %}{% assign b_box = "" %}
+{% for entry in rel_devices %}
+  {% assign slug = entry[0] %}
+  {% assign device = site.data.devices[slug] %}
+  {% unless device %}{% continue %}{% endunless %}
+  {% include device-type.html slug=slug device=device %}
+  {% assign rel_total = rel_total | plus: 1 %}
+  {% if device_type == "handheld" or device_type == "console" %}
+    {% assign n_handheld = n_handheld | plus: 1 %}{% assign b_handheld = b_handheld | append: device.brand | append: "|" %}
+  {% elsif device_type == "tvbox" or device_type == "pc" %}
+    {% if device_type == "pc" %}{% assign n_pc = n_pc | plus: 1 %}{% endif %}
+    {% assign n_box = n_box | plus: 1 %}{% assign b_box = b_box | append: device.brand | append: "|" %}
+  {% else %}
+    {% assign n_sbc = n_sbc | plus: 1 %}{% assign b_sbc = b_sbc | append: device.brand | append: "|" %}
+  {% endif %}
+{% endfor %}
+{% assign b_handheld = b_handheld | split: "|" | uniq | sort_natural | join: ", " %}
+{% assign b_sbc = b_sbc | split: "|" | uniq | sort_natural | join: ", " %}
+{% assign b_box = b_box | split: "|" | uniq | sort_natural | join: ", " %}
 {% assign community_channels = site.data.community.channels %}
 {% assign home_channel_order = "discord|wiki|github" | split: "|" %}
 {% include site-header.html nav_current="home" %}
@@ -17,7 +39,7 @@ preload_image: /assets/images/logo-regstation.webp
       <h1>Retro gaming OS<br/>for any device</h1>
       <p class="lede">
         Flash. Boot. Play.<br/>
-        186 devices. 50+ emulated systems. Pre-configured and ready to go.
+        {{ rel_total }} devices. 50+ emulated systems. Pre-configured and ready to go.
       </p>
       <div class="hero-cta">
         <a class="btn primary large" href="{{ '/download/' | relative_url }}">Download REG Linux</a>
@@ -41,7 +63,7 @@ preload_image: /assets/images/logo-regstation.webp
         <img src="https://img.shields.io/github/stars/REG-Linux/REG-Linux?style=flat-square&logo=github&label=GitHub%20Stars&color=2bb0e9" alt="GitHub Stars" loading="lazy" />
       </a>
       <a href="https://discord.gg/a9HH4ZpVqp" target="_blank" rel="noreferrer">
-        <img src="https://img.shields.io/discord/885430145677164554?style=flat-square&logo=discord&label=Discord&color=5865F2" alt="Discord Members" loading="lazy" />
+        <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2Fa9HH4ZpVqp%3Fwith_counts%3Dtrue&amp;query=%24.approximate_member_count&amp;label=Discord&amp;suffix=%20members&amp;logo=discord&amp;logoColor=white&amp;color=5865F2&amp;style=flat-square" alt="Discord members" loading="lazy" />
       </a>
       <a href="https://github.com/REG-Linux/REG-Linux" target="_blank" rel="noreferrer">
         <img src="https://img.shields.io/github/commit-activity/m/REG-Linux/REG-Linux?style=flat-square&logo=github&label=Monthly%20Commits&color=22c55e" alt="Monthly Commits" loading="lazy" />
@@ -58,7 +80,7 @@ preload_image: /assets/images/logo-regstation.webp
       {% for stat in home.stats %}
         <div class="stat-badge">
           <span class="stat-icon">{{ stat.icon }}</span>
-          <span class="stat-label">{{ stat.label }}</span>
+          <span class="stat-label">{{ stat.label | replace: "%DEVICES%", rel_total }}</span>
         </div>
       {% endfor %}
     </div>
@@ -91,24 +113,30 @@ preload_image: /assets/images/logo-regstation.webp
   <section class="cv-auto" id="hardware">
     <div class="section-heading">
       <h2>Runs on your hardware</h2>
-      <p>186 devices across ARM, AArch64, RISC-V, and x86_64.</p>
+      <p>{{ rel_total }} devices in REG Linux {{ site.data.release_devices.release }}.</p>
     </div>
     <div class="hw-cards">
+      {% if n_handheld > 0 %}
       <a class="card hw-link" href="{{ '/download/' | relative_url }}">
         <h3>🎮 Handhelds</h3>
-        <p>Anbernic, Powkiddy, Retroid, AYN, AYANEO. Controls and suspend work out of the box.</p>
-        <span class="hw-count">56 devices</span>
+        <p>{{ b_handheld }}.</p>
+        <span class="hw-count">{{ n_handheld }} device{% if n_handheld != 1 %}s{% endif %}</span>
       </a>
+      {% endif %}
+      {% if n_sbc > 0 %}
       <a class="card hw-link" href="{{ '/download/' | relative_url }}">
         <h3>🖥️ SBCs</h3>
-        <p>Raspberry Pi, Orange Pi, Radxa, Khadas. Plug in, boot, play.</p>
-        <span class="hw-count">89 devices</span>
+        <p>{{ b_sbc }}.</p>
+        <span class="hw-count">{{ n_sbc }} device{% if n_sbc != 1 %}s{% endif %}</span>
       </a>
+      {% endif %}
+      {% if n_box > 0 %}
       <a class="card hw-link" href="{{ '/download/' | relative_url }}">
-        <h3>💻 PCs & TV Boxes</h3>
-        <p>Steam Deck, ROG Ally, x86_64 machines, and Android TV boxes.</p>
-        <span class="hw-count">41 devices</span>
+        <h3>{% if n_pc > 0 %}💻 PCs & TV Boxes{% else %}📺 TV Boxes{% endif %}</h3>
+        <p>{{ b_box }}.</p>
+        <span class="hw-count">{{ n_box }} device{% if n_box != 1 %}s{% endif %}</span>
       </a>
+      {% endif %}
     </div>
   </section>
 

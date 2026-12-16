@@ -13,11 +13,11 @@ Here's what happened between then and now.
 
 ## The numbers
 
-- **186 supported devices** across 49 brands and 4 CPU architectures (ARM, AArch64, RISC-V, x86_64)
+- **A wide range of devices**: handhelds, single-board computers and TV boxes, on ARM, AArch64, RISC-V and x86_64
 - **52 SoCs** with tested board support packages
 - **176 pull requests** merged on the main repo
 - Buildroot toolchain maintained in sync with upstream, kernel forks for dozens of SoCs
-- EmulationStation frontend, RetroArch, and 60+ standalone emulators and game engines
+- REG-Station, our own frontend, RetroArch, and 60+ standalone emulators and game engines
 
 ## What we shipped
 
@@ -43,7 +43,7 @@ The **25.09-preview** tag is on the current development branch. Before we call i
 
 - Fill in the compatibility matrix with real test data from more devices
 - Complete the remaining device images that don't have clean boot
-- Polish the EmulationStation theme and defaults for smaller screens
+- Polish the REG-Station theme and defaults for smaller screens
 - Documentation pass on the wiki for the most popular devices
 - Ship the `reglinux-compat` package in a build so devices auto-report
 
@@ -55,4 +55,4 @@ If you have a supported device, the best thing you can do is flash an image, tes
 
 Bug reports and pull requests go to [GitHub](https://github.com/REG-Linux/REG-Linux). Discussion happens on [Discord](https://discord.gg/a9HH4ZpVqp).
 
-Two years of building. 186 devices. Four architectures. Approaching release. Grab an image from the [download page](/download/) and try it.
+Two years of building. Approaching release. Grab an image from the [download page](/download/) and try it.

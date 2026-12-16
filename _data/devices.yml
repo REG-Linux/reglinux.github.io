@@ -17,6 +17,8 @@ amlogic-mxiii:
   soc:
   - Amlogic S812
   image: /assets/images/amlogic-mxiii.webp
+  image_width: 624
+  image_height: 479
   board_url: https://reglinux.org/wiki/tvboxes/amlogic/mxiii/
   description: REG Linux for MXIII TV Box (Amlogic S812).
   lede: MXIII TV Box — TV box powered by Amlogic S812.
@@ -28,6 +30,8 @@ amlogic-mxiii-plus:
   soc:
   - Amlogic S812
   image: /assets/images/amlogic-mxiii-plus.webp
+  image_width: 637
+  image_height: 508
   board_url: https://reglinux.org/wiki/tvboxes/amlogic/mxiii-plus/
   description: REG Linux for MXIII Plus TV Box (Amlogic S812).
   lede: MXIII Plus TV Box — TV box powered by Amlogic S812.
@@ -38,9 +42,9 @@ anbernic-rg-cubexx:
   - Anbernic
   soc:
   - Allwinner H700
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg-cubexx.webp
+  image_width: 632
+  image_height: 372
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg-cubexx/
   description: REG Linux for Anbernic RG CubeXX (Allwinner H700).
   lede: Anbernic RG CubeXX — handheld powered by Allwinner H700.
@@ -67,9 +71,9 @@ anbernic-rg-ds:
   - Anbernic
   soc:
   - Rockchip RK3568
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg-ds.webp
+  image_width: 800
+  image_height: 800
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg-ds/
   description: REG Linux for Anbernic RG DS (Rockchip RK3568).
   lede: Anbernic RG DS — handheld powered by Rockchip RK3568.
@@ -96,7 +100,7 @@ anbernic-rg-vita:
   description: REG Linux image for Anbernic powered by Unisoc T618 (UMS512).
   lede: Anbernic pairs the Unisoc T618 (UMS512) SoC with the REG Linux stack for a polished retro console.
 anbernic-rg-vita-pro:
-  title: Anbernic Rg Vita Pro
+  title: Anbernic RG Vita Pro
   brand: Anbernic
   manufacturer:
   - Anbernic
@@ -104,8 +108,8 @@ anbernic-rg-vita-pro:
   - Rockchip RK3576
   image: /assets/images/anbernic-rg-vita-pro.webp
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg-vita-pro/
-  description: REG Linux image for Anbernic Rg Vita Pro powered by Rockchip RK3576.
-  lede: Anbernic Rg Vita Pro pairs the Rockchip RK3576 SoC with the REG Linux stack for a polished retro console.
+  description: REG Linux image for Anbernic RG Vita Pro powered by Rockchip RK3576.
+  lede: Anbernic RG Vita Pro pairs the Rockchip RK3576 SoC with the REG Linux stack for a polished retro console.
 anbernic-rg280m:
   title: Anbernic RG280M
   brand: Anbernic
@@ -135,9 +139,9 @@ anbernic-rg28xx:
   - Anbernic
   soc:
   - Allwinner H700
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg28xx.webp
+  image_width: 602
+  image_height: 281
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg28xx/
   description: REG Linux for Anbernic RG28XX (Allwinner H700).
   lede: Anbernic RG28XX — handheld powered by Allwinner H700.
@@ -186,9 +190,9 @@ anbernic-rg34xx:
   - Anbernic
   soc:
   - Allwinner H700
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg34xx.webp
+  image_width: 550
+  image_height: 314
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg34xx/
   description: REG Linux for Anbernic RG34XX (Allwinner H700).
   lede: Anbernic RG34XX — handheld powered by Allwinner H700.
@@ -362,9 +366,9 @@ anbernic-rg35xx-2024:
   - Anbernic
   soc:
   - Allwinner H700
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg35xx-2024.webp
+  image_width: 338
+  image_height: 482
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg35xx-2024/
   description: REG Linux for Anbernic RG35XX 2024 (Allwinner H700).
   lede: Anbernic RG35XX 2024 — handheld powered by Allwinner H700.
@@ -391,9 +395,9 @@ anbernic-rg35xx-h:
   - Anbernic
   soc:
   - Allwinner H700
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg35xx-h.webp
+  image_width: 616
+  image_height: 312
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg35xx-h/
   description: REG Linux for Anbernic RG35XX H (Allwinner H700).
   lede: Anbernic RG35XX H — handheld powered by Allwinner H700.
@@ -420,9 +424,9 @@ anbernic-rg35xx-plus:
   - Anbernic
   soc:
   - Allwinner H700
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg35xx-plus.webp
+  image_width: 344
+  image_height: 480
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg35xx-plus/
   description: REG Linux for Anbernic RG35XX Plus (Allwinner H700).
   lede: Anbernic RG35XX Plus — handheld powered by Allwinner H700.
@@ -449,9 +453,9 @@ anbernic-rg35xx-pro:
   - Anbernic
   soc:
   - Allwinner H700
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg35xx-pro.webp
+  image_width: 383
+  image_height: 597
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg35xx-pro/
   description: REG Linux for Anbernic RG35XX Pro (Allwinner H700).
   lede: Anbernic RG35XX Pro — handheld powered by Allwinner H700.
@@ -478,9 +482,9 @@ anbernic-rg35xx-sp:
   - Anbernic
   soc:
   - Allwinner H700
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg35xx-sp.webp
+  image_width: 367
+  image_height: 643
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg35xx-sp/
   description: REG Linux for Anbernic RG35XX SP (Allwinner H700).
   lede: Anbernic RG35XX SP — handheld powered by Allwinner H700.
@@ -507,9 +511,9 @@ anbernic-rg40xx-h:
   - Anbernic
   soc:
   - Allwinner H700
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg40xx-h.webp
+  image_width: 591
+  image_height: 290
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg40xx-h/
   description: REG Linux for Anbernic RG40XX H (Allwinner H700).
   lede: Anbernic RG40XX H — handheld powered by Allwinner H700.
@@ -536,9 +540,9 @@ anbernic-rg40xx-v:
   - Anbernic
   soc:
   - Allwinner H700
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/anbernic-rg40xx-v.webp
+  image_width: 370
+  image_height: 559
   board_url: https://reglinux.org/wiki/handhelds/anbernic/rg40xx-v/
   description: REG Linux for Anbernic RG40XX V (Allwinner H700).
   lede: Anbernic RG40XX V — handheld powered by Allwinner H700.
@@ -737,9 +741,9 @@ ayaneo-pockets:
   - AYANEO
   soc:
   - Qualcomm 8gen2 (SM8550)
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/ayaneo-pockets.webp
+  image_width: 800
+  image_height: 322
   board_url: https://reglinux.org/wiki/handhelds/ayaneo/pockets/
   description: REG Linux for AYANEO Pocket S (Qualcomm 8gen2 (SM8550)).
   lede: AYANEO Pocket S — PC powered by Qualcomm 8gen2 (SM8550).
@@ -791,16 +795,18 @@ ayn-odin2-mini:
   description: REG Linux for Ayn ODIN2MINI (Qualcomm 8gen2 (SM8550)).
   lede: Ayn ODIN2MINI — handheld powered by Qualcomm 8gen2 (SM8550).
 ayn-odin2-portal:
-  title: Ayn Odin 2 Portal
+  title: AYN Odin 2 Portal
   brand: Ayn
   manufacturer:
   - Ayn
   soc:
   - Qualcomm 8gen2 (SM8550)
   image: /assets/images/ayn-odin2-portal.webp
+  image_width: 800
+  image_height: 372
   board_url: https://reglinux.org/wiki/handhelds/ayn/odin2-portal/
-  description: REG Linux for Ayn Odin 2 Portal (Qualcomm 8gen2 (SM8550)).
-  lede: Ayn Odin 2 Portal — handheld powered by Qualcomm 8gen2 (SM8550).
+  description: REG Linux for AYN Odin 2 Portal (Qualcomm 8gen2 (SM8550)).
+  lede: AYN Odin 2 Portal — handheld powered by Qualcomm 8gen2 (SM8550).
 ayn-thor:
   title: Ayn Thor
   brand: Ayn
@@ -843,9 +849,9 @@ banana-pi-m2-zero:
   - Banana Pi
   soc:
   - Allwinner H2+
-  image: /assets/images/bananapim2zero.webp
-  image_width: 220
-  image_height: 155
+  image: /assets/images/banana-pi-m2-zero.webp
+  image_width: 252
+  image_height: 176
   board_url: https://reglinux.org/wiki/sbcs/banana-pi-m2-zero/
   description: REG Linux for Banana Pi M2 Zero (Allwinner H2+).
   lede: Banana Pi M2 Zero — single-board computer powered by Allwinner H2+.
@@ -967,9 +973,9 @@ capcom-home-arcade:
   - Koch Media
   soc:
   - Allwinner H3
-  image: /assets/images/capcom_home_arcade.webp
-  image_width: 220
-  image_height: 68
+  image: /assets/images/capcom-home-arcade.webp
+  image_width: 800
+  image_height: 186
   board_url: https://reglinux.org/wiki/handhelds/koch-media/capcom-home-arcade/
   description: REG Linux for Capcom Home Arcade (Allwinner H3).
   lede: Capcom Home Arcade — console powered by Allwinner H3.
@@ -992,6 +998,8 @@ firefly-renegade:
   soc:
   - Rockchip RK3328
   image: /assets/images/firefly-renegade.webp
+  image_width: 288
+  image_height: 160
   board_url: https://reglinux.org/wiki/sbcs/firefly-renegade/
   description: REG Linux for Firefly Renegade (Rockchip RK3328).
   lede: Firefly Renegade — single-board computer powered by Rockchip RK3328.
@@ -1046,7 +1054,7 @@ firefly-station-p2-roc-rk3568-pc:
   description: REG Linux for Firefly Station P2 / ROC-RK3568-PC (Rockchip RK3568).
   lede: Firefly Station P2 / ROC-RK3568-PC — single-board computer powered by Rockchip RK3568.
 gameforce-ace:
-  title: Gameforce ACE
+  title: GameForce Ace
   brand: Gameforce
   manufacturer:
   - Gameforce
@@ -1056,8 +1064,8 @@ gameforce-ace:
   image_width: 220
   image_height: 96
   board_url: https://reglinux.org/wiki/handhelds/gameforce/ace/
-  description: REG Linux for Gameforce ACE (Rockchip RK3588).
-  lede: Gameforce ACE — handheld powered by Rockchip RK3588.
+  description: REG Linux for GameForce Ace (Rockchip RK3588).
+  lede: GameForce Ace — handheld powered by Rockchip RK3588.
   install_notes: '## Install REG Linux
 
 
@@ -1166,18 +1174,18 @@ h96-max:
   description: REG Linux for H96 Max (Amlogic S905X3).
   lede: H96 Max — TV box powered by Amlogic S905X3.
 hardkernel-odroid-c2:
-  title: HardKernel ODROID C2
+  title: Hardkernel ODROID-C2
   brand: HardKernel
   manufacturer:
   - HardKernel
   soc:
   - Amlogic S905(X)
-  image: /assets/images/odroidc2.webp
-  image_width: 220
-  image_height: 156
+  image: /assets/images/hardkernel-odroid-c2.webp
+  image_width: 315
+  image_height: 223
   board_url: https://reglinux.org/wiki/sbcs/hardkernel-odroid-c2/
-  description: REG Linux for HardKernel ODROID C2 (Amlogic S905(X)).
-  lede: HardKernel ODROID C2 — single-board computer powered by Amlogic S905(X).
+  description: REG Linux for Hardkernel ODROID-C2 (Amlogic S905(X)).
+  lede: Hardkernel ODROID-C2 — single-board computer powered by Amlogic S905(X).
 hardkernel-odroid-c4:
   title: HardKernel ODROID C4
   brand: HardKernel
@@ -1364,18 +1372,18 @@ hardkernel-odroid-n2l:
   description: REG Linux for ODROID-N2L (Amlogic S922X).
   lede: ODROID-N2L — single-board computer powered by Amlogic S922X.
 hardkernel-odroid-xu3-xu4:
-  title: HardKernel ODROID XU3/XU4
+  title: Hardkernel ODROID-XU3/XU4
   brand: HardKernel
   manufacturer:
   - HardKernel
   soc:
   - Samsung Exynos 5422
-  image: /assets/images/odroidxu4.webp
-  image_width: 220
-  image_height: 195
+  image: /assets/images/hardkernel-odroid-xu3-xu4.webp
+  image_width: 192
+  image_height: 170
   board_url: https://reglinux.org/wiki/sbcs/hardkernel-odroid-xu3-xu4/
-  description: REG Linux for HardKernel ODROID XU3/XU4 (Samsung Exynos 5422).
-  lede: HardKernel ODROID XU3/XU4 — single-board computer powered by Samsung Exynos 5422.
+  description: REG Linux for Hardkernel ODROID-XU3/XU4 (Samsung Exynos 5422).
+  lede: Hardkernel ODROID-XU3/XU4 — single-board computer powered by Samsung Exynos 5422.
 hugsun-x99:
   title: Hugsun X99
   brand: Hugsun
@@ -1530,6 +1538,8 @@ libretech-tritium-h5:
   soc:
   - Allwinner H3
   image: /assets/images/libretech-tritium-h5.webp
+  image_width: 317
+  image_height: 197
   board_url: https://reglinux.org/wiki/sbcs/libretech-tritium-h5/
   description: REG Linux for Libre Computer Tritium H5 (Allwinner H3).
   lede: Libre Computer Tritium H5 — single-board computer powered by Allwinner H3.
@@ -1558,16 +1568,19 @@ magicx-zero-40:
   description: REG Linux image for MagicX Zero 40 powered by Allwinner A133.
   lede: MagicX Zero 40 pairs the Allwinner A133 SoC with the REG Linux stack for a polished retro console.
 mangmi-air-x:
-  title: Mangmi Air X
+  title: MANGMI Air X
   brand: Mangmi
   manufacturer:
   - Mangmi
   soc:
   - Qualcomm SM6115
   image: /assets/images/mangmi-air-x.webp
-  board_url: https://reglinux.org/wiki/sbcs/mangmi-air-x/
-  description: REG Linux for Mangmi Air X (Qualcomm SM6115).
-  lede: Mangmi Air X — handheld powered by Qualcomm SM6115.
+  image_width: 800
+  image_height: 346
+  board_url: https://reglinux.org/wiki/handhelds/mangmi/air-x/
+  description: REG Linux for MANGMI Air X (Qualcomm SM6115).
+  lede: MANGMI Air X — handheld powered by Qualcomm SM6115.
+  type: handheld
 mangmi-air-y:
   title: Mangmi Air Y
   brand: Mangmi
@@ -1593,16 +1606,18 @@ mangmi-air-y-pro:
   description: REG Linux image for Mangmi Air Y Pro powered by Qualcomm SD865 (SM8250).
   lede: Mangmi Air Y Pro pairs the Qualcomm SD865 (SM8250) SoC with the REG Linux stack for a polished retro console.
 mangmi-pocketmax:
-  title: Mangmi Pocketmax
+  title: MANGMI Pocket Max
   brand: Mangmi
   manufacturer:
   - Mangmi
   soc:
   - Qualcomm SD865 (SM8250)
   image: /assets/images/mangmi-pocketmax.webp
+  image_width: 749
+  image_height: 299
   board_url: https://reglinux.org/wiki/handhelds/mangmi/pocketmax/
-  description: REG Linux image for Mangmi Pocketmax powered by Qualcomm SD865 (SM8250).
-  lede: Mangmi Pocketmax pairs the Qualcomm SD865 (SM8250) SoC with the REG Linux stack for a polished retro console.
+  description: REG Linux image for MANGMI Pocket Max powered by Qualcomm SD865 (SM8250).
+  lede: MANGMI Pocket Max pairs the Qualcomm SD865 (SM8250) SoC with the REG Linux stack for a polished retro console.
 microsoft-wsl2:
   title: Microsoft
   brand: Microsoft
@@ -1681,6 +1696,8 @@ miniloong-pocket1:
   soc:
   - Rockchip RK3566/RK3568
   image: /assets/images/miniloong-pocket1.webp
+  image_width: 800
+  image_height: 381
   board_url: https://reglinux.org/wiki/handhelds/miniloong/pocket1/
   description: REG Linux for MiniLoong Pocket 1 (Rockchip RK3566/RK3568).
   lede: MiniLoong Pocket 1 — handheld powered by Rockchip RK3566/RK3568.
@@ -1696,16 +1713,19 @@ minix-neo-u1:
   description: REG Linux for Minix Neo U1 (Amlogic S905(X)).
   lede: Minix Neo U1 — device powered by Amlogic S905(X).
 minix-neo-x8:
-  title: Minix Neo X8
+  title: MINIX NEO X8
   brand: Minix
   manufacturer:
   - Minix
   soc:
   - Amlogic S812
   image: /assets/images/minix-neo-x8.webp
-  board_url: https://reglinux.org/wiki/sbcs/minix-neo-x8/
-  description: REG Linux for Minix Neo X8 (Amlogic S812).
-  lede: Minix Neo X8 — device powered by Amlogic S812.
+  image_width: 368
+  image_height: 420
+  board_url: https://reglinux.org/wiki/tvboxes/minix/neo-x8/
+  description: REG Linux for MINIX NEO X8 (Amlogic S812).
+  lede: MINIX NEO X8 — device powered by Amlogic S812.
+  type: tvbox
 miyoo-a30:
   title: Miyoo A30
   brand: Miyoo
@@ -1714,9 +1734,9 @@ miyoo-a30:
   soc:
   - Allwinner A33
   type: handheld
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/miyoo-a30.webp
+  image_width: 638
+  image_height: 292
   board_url: https://reglinux.org/wiki/handhelds/miyoo/a30/
   description: REG Linux for the Miyoo A30 (Allwinner A33).
   lede: Miyoo A30, a handheld powered by the Allwinner A33, running REG Linux from a microSD card.
@@ -1845,6 +1865,8 @@ orange-pi-3:
   soc:
   - Allwinner H5/H6
   image: /assets/images/orange-pi-3.webp
+  image_width: 307
+  image_height: 176
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-3/
   description: REG Linux for Orange Pi 3 (Allwinner H5/H6).
   lede: Orange Pi 3 — single-board computer powered by Allwinner H5/H6.
@@ -1856,6 +1878,8 @@ orange-pi-3-lts:
   soc:
   - Allwinner H5/H6
   image: /assets/images/orange-pi-3-lts.webp
+  image_width: 274
+  image_height: 196
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-3-lts/
   description: REG Linux for Orange Pi 3 LTS (Allwinner H5/H6).
   lede: Orange Pi 3 LTS — single-board computer powered by Allwinner H5/H6.
@@ -1956,9 +1980,9 @@ orange-pi-one:
   - Orange Pi
   soc:
   - Allwinner H3
-  image: /assets/images/orangepione.webp
-  image_width: 220
-  image_height: 192
+  image: /assets/images/orange-pi-one.webp
+  image_width: 201
+  image_height: 176
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-one/
   description: REG Linux for Orange Pi One (Allwinner H3).
   lede: Orange Pi One — single-board computer powered by Allwinner H3.
@@ -1969,9 +1993,9 @@ orange-pi-one-plus:
   - Orange Pi
   soc:
   - Allwinner H6
-  image: /assets/images/orangepi-one-plus_0.webp
-  image_width: 220
-  image_height: 151
+  image: /assets/images/orange-pi-one-plus.webp
+  image_width: 184
+  image_height: 126
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-one-plus/
   description: REG Linux for Orange Pi One Plus (Allwinner H6).
   lede: Orange Pi One Plus — single-board computer powered by Allwinner H6.
@@ -1982,9 +2006,9 @@ orange-pi-pc:
   - Orange Pi
   soc:
   - Allwinner H3
-  image: /assets/images/orangepipc.webp
-  image_width: 220
-  image_height: 152
+  image: /assets/images/orange-pi-pc.webp
+  image_width: 208
+  image_height: 143
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-pc/
   description: REG Linux for Orange Pi PC (Allwinner H3).
   lede: Orange Pi PC — single-board computer powered by Allwinner H3.
@@ -1995,23 +2019,25 @@ orange-pi-pc-2:
   - Orange Pi
   soc:
   - Allwinner H5
-  image: /assets/images/orangepipc2.webp
-  image_width: 220
-  image_height: 148
+  image: /assets/images/orange-pi-pc-2.webp
+  image_width: 296
+  image_height: 201
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-pc-2/
   description: REG Linux for Orange Pi PC 2 (Allwinner H5).
   lede: Orange Pi PC 2 — single-board computer powered by Allwinner H5.
 orange-pi-pc-plus:
-  title: Orange Pi Pc Plus
+  title: Orange Pi PC Plus
   brand: Orange Pi
   manufacturer:
   - Orange Pi
   soc:
   - Allwinner H3
   image: /assets/images/orange-pi-pc-plus.webp
+  image_width: 261
+  image_height: 175
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-pc-plus/
-  description: REG Linux for Orange Pi Pc Plus (Allwinner H3).
-  lede: Orange Pi Pc Plus — single-board computer powered by Allwinner H3.
+  description: REG Linux for Orange Pi PC Plus (Allwinner H3).
+  lede: Orange Pi PC Plus — single-board computer powered by Allwinner H3.
 orange-pi-plus-2e:
   title: Orange Pi Plus 2E
   brand: Orange Pi
@@ -2019,9 +2045,9 @@ orange-pi-plus-2e:
   - Orange Pi
   soc:
   - Allwinner H3
-  image: /assets/images/orangepiplus2e.webp
-  image_width: 220
-  image_height: 146
+  image: /assets/images/orange-pi-plus-2e.webp
+  image_width: 302
+  image_height: 200
   board_url: https://reglinux.org/wiki/sbcs/orange-pi-plus-2e/
   description: REG Linux for Orange Pi Plus 2E (Allwinner H3).
   lede: Orange Pi Plus 2E — single-board computer powered by Allwinner H3.
@@ -2109,16 +2135,18 @@ pine64-quartzpro64:
   description: REG Linux for Pine64 QuartzPro64 (Rockchip RK3588).
   lede: Pine64 QuartzPro64 — single-board computer powered by Rockchip RK3588.
 pine64-rock64:
-  title: Pine64 Rock64
+  title: PINE64 ROCK64
   brand: Pine64
   manufacturer:
   - Pine64
   soc:
   - Rockchip RK3328
   image: /assets/images/pine64-rock64.webp
+  image_width: 338
+  image_height: 176
   board_url: https://reglinux.org/wiki/sbcs/pine64-rock64/
-  description: REG Linux for Pine64 Rock64 (Rockchip RK3328).
-  lede: Pine64 Rock64 — single-board computer powered by Rockchip RK3328.
+  description: REG Linux for PINE64 ROCK64 (Rockchip RK3328).
+  lede: PINE64 ROCK64 — single-board computer powered by Rockchip RK3328.
 pine64-rockpro64:
   title: Pine64 RockPro64
   brand: Pine64
@@ -2160,9 +2188,9 @@ pocketgo-s30:
   soc:
   - Allwinner A33
   type: handheld
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/pocketgo-s30.webp
+  image_width: 800
+  image_height: 348
   board_url: https://reglinux.org/wiki/handhelds/pocketgo/s30/
   description: REG Linux for the PocketGo S30 (Allwinner A33).
   lede: PocketGo S30, a handheld powered by the Allwinner A33, running REG Linux from a microSD card.
@@ -2588,9 +2616,9 @@ retroid-pocket-5:
   - Retroid
   soc:
   - Qualcomm SD865 (SM8250)
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/retroid-pocket-5.webp
+  image_width: 800
+  image_height: 316
   board_url: https://reglinux.org/wiki/handhelds/retroid/pocket-5/
   description: REG Linux for Retroid Pocket 5 (Qualcomm SD865 (SM8250)).
   lede: Retroid Pocket 5 — handheld powered by Qualcomm SD865 (SM8250).
@@ -2607,18 +2635,18 @@ retroid-pocket-6:
   description: REG Linux for Retroid Pocket RP6 (Qualcomm 8gen2 (SM8550)).
   lede: Retroid Pocket RP6 — handheld powered by Qualcomm 8gen2 (SM8550).
 retroid-pocket-flip2:
-  title: Retroid Pocket Flip2
+  title: Retroid Pocket Flip 2
   brand: Retroid
   manufacturer:
   - Retroid
   soc:
   - Qualcomm SD865 (SM8250)
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/retroid-pocket-flip2.webp
+  image_width: 800
+  image_height: 632
   board_url: https://reglinux.org/wiki/handhelds/retroid/pocket-flip2/
-  description: REG Linux for Retroid Pocket Flip2 (Qualcomm SD865 (SM8250)).
-  lede: Retroid Pocket Flip2 — handheld powered by Qualcomm SD865 (SM8250).
+  description: REG Linux for Retroid Pocket Flip 2 (Qualcomm SD865 (SM8250)).
+  lede: Retroid Pocket Flip 2 — handheld powered by Qualcomm SD865 (SM8250).
   has_fan: true
 retroid-pocket-flip2-visionox:
   title: Retroid Pocket FLIP2 Visionox
@@ -2790,9 +2818,9 @@ trimui-smart-pro-s:
   soc:
   - Allwinner T527
   type: handheld
-  image: /assets/images/device-placeholder.svg
-  image_width: 220
-  image_height: 130
+  image: /assets/images/trimui-smart-pro-s.webp
+  image_width: 800
+  image_height: 351
   board_url: https://reglinux.org/wiki/handhelds/trimui/smart-pro-s/
   description: REG Linux for the TrimUI Smart Pro S (Allwinner T527).
   lede: TrimUI Smart Pro S, a handheld powered by the Allwinner T527, running REG Linux from a microSD card.
@@ -2804,6 +2832,8 @@ tronsmart-s82:
   soc:
   - Amlogic S812
   image: /assets/images/tronsmart-s82.webp
+  image_width: 608
+  image_height: 506
   board_url: https://reglinux.org/wiki/tvboxes/tronsmart/s82/
   description: REG Linux for Tronsmart S82 (Amlogic S812).
   lede: Tronsmart S82 — TV box powered by Amlogic S812.
@@ -2884,6 +2914,8 @@ wetek-core:
   soc:
   - Amlogic S812
   image: /assets/images/wetek-core.webp
+  image_width: 435
+  image_height: 356
   board_url: https://reglinux.org/wiki/tvboxes/wetek/core/
   description: REG Linux for WeTek Core (Amlogic S812).
   lede: WeTek Core — TV box powered by Amlogic S812.

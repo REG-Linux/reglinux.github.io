@@ -1277,7 +1277,7 @@
   },
   {
     "id": "ayn-odin2-portal",
-    "title": "Ayn Odin 2 Portal",
+    "title": "AYN Odin 2 Portal",
     "brand": "Ayn",
     "type": "handheld",
     "soc_slug": "qualcomm-8gen2-sm8550",
@@ -1912,7 +1912,7 @@
   },
   {
     "id": "gameforce-ace",
-    "title": "Gameforce ACE",
+    "title": "GameForce Ace",
     "brand": "Gameforce",
     "type": "handheld",
     "soc_slug": "rockchip-rk3588",
@@ -2096,7 +2096,7 @@
   },
   {
     "id": "hardkernel-odroid-c2",
-    "title": "HardKernel ODROID C2",
+    "title": "Hardkernel ODROID-C2",
     "brand": "HardKernel",
     "type": "sbc",
     "soc_slug": "amlogic-s905-x",
@@ -2504,7 +2504,7 @@
   },
   {
     "id": "hardkernel-odroid-xu3-xu4",
-    "title": "HardKernel ODROID XU3/XU4",
+    "title": "Hardkernel ODROID-XU3/XU4",
     "brand": "HardKernel",
     "type": "sbc",
     "soc_slug": "samsung-exynos-5422",
@@ -2982,7 +2982,7 @@
   },
   {
     "id": "mangmi-air-x",
-    "title": "Mangmi Air X",
+    "title": "MANGMI Air X",
     "brand": "Mangmi",
     "type": "unknown",
     "soc_slug": "qualcomm-sm6115",
@@ -3176,7 +3176,7 @@
   },
   {
     "id": "minix-neo-x8",
-    "title": "Minix Neo X8",
+    "title": "MINIX NEO X8",
     "brand": "Minix",
     "type": "unknown",
     "soc_slug": "amlogic-s812",
@@ -4000,7 +4000,7 @@
   },
   {
     "id": "orange-pi-pc-plus",
-    "title": "Orange Pi Pc Plus",
+    "title": "Orange Pi PC Plus",
     "brand": "Orange Pi",
     "type": "sbc",
     "soc_slug": "allwinner-h3",
@@ -4280,7 +4280,7 @@
   },
   {
     "id": "pine64-rock64",
-    "title": "Pine64 Rock64",
+    "title": "PINE64 ROCK64",
     "brand": "Pine64",
     "type": "sbc",
     "soc_slug": "rockchip-rk3328",
@@ -5263,7 +5263,7 @@
   },
   {
     "id": "retroid-pocket-flip2",
-    "title": "Retroid Pocket Flip2",
+    "title": "Retroid Pocket Flip 2",
     "brand": "Retroid",
     "type": "handheld",
     "soc_slug": "qualcomm-sd865-sm8250",

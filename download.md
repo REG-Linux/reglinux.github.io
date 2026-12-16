@@ -1,11 +1,13 @@
 ---
 layout: default
-title: Download — 186 Supported Devices
+title: Download — REG Linux 26.12
 permalink: /download/
 body_class: download
-description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxes, and PCs supported.
+description: Download REG Linux 26.12 for your handheld, single-board computer or TV box.
 ---
 {% assign devices_data = site.data.devices %}
+{% comment %} Only the devices of the release are listed; the other device pages stay online. {% endcomment %}
+{% assign release_devices = site.data.release_devices.devices %}
 {% assign manufacturers = site.data.manufacturers %}
 {% include site-header.html nav_current="download" %}
 
@@ -34,11 +36,9 @@ description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxe
           <button class="filter-btn" data-filter="console">Consoles <span id="count-console"></span></button>
         </div>
         <div class="filter-group" id="status-filters">
-          <button class="filter-btn status-filter active" data-status="all">All statuses</button>
-          <button class="filter-btn status-filter" data-status="released">Released</button>
-          <button class="filter-btn status-filter" data-status="testing">Testing</button>
-          <button class="filter-btn status-filter" data-status="wip">WIP</button>
-          <button class="filter-btn status-filter" data-status="todo">Planned</button>
+          <button class="filter-btn status-filter active" data-status="released">Supported</button>
+          <button class="filter-btn status-filter" data-status="testing">Experimental</button>
+          <button class="filter-btn status-filter" data-status="all">All</button>
         </div>
       </div>
     </div>
@@ -51,22 +51,13 @@ description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxe
         {% assign slug = entry[0] %}
         {% assign device = entry[1] %}
         {% if device.dropped %}{% continue %}{% endif %}
+        {% assign rel = release_devices[slug] %}
+        {% unless rel %}{% continue %}{% endunless %}
+        {% assign rel_status = rel.status | default: rel %}
         {% assign soc_name = device.soc | first | default: "" %}
-        {% assign device_type = "unknown" %}
-        {% if slug contains "rg" or slug contains "rgb" or slug contains "pocket" or slug contains "odin" or slug contains "gameforce" or slug contains "powkiddy" or slug contains "odroid-go" or slug contains "ayaneo" or slug contains "trimui" or slug contains "miniloong" or slug contains "mangmi" %}
-          {% assign device_type = "handheld" %}
-        {% elsif slug contains "steam-deck" or slug contains "rog-ally" %}
-          {% assign device_type = "pc" %}
-        {% elsif slug contains "x96" or slug contains "h96" or slug contains "a95x" or slug contains "tx3" or slug contains "nexbox" or slug contains "wetek" or slug contains "tronsmart" or slug contains "mxiii" or slug contains "beelink" %}
-          {% assign device_type = "tvbox" %}
-        {% elsif slug contains "capcom" or slug contains "nintendo" %}
-          {% assign device_type = "console" %}
-        {% elsif slug contains "raspberry" or slug contains "banana-pi" or slug contains "orange-pi" or slug contains "khadas" or slug contains "radxa" or slug contains "firefly" or slug contains "milk-v" or slug contains "starfive" or slug contains "pine64" or slug contains "tinker" or slug contains "miqi" %}
-          {% assign device_type = "sbc" %}
-        {% endif %}
-        {% assign dev_override = site.data.device_overrides[slug] %}
-        {% assign dev_status = dev_override.status | default: "todo" %}
-        <a class="device-card{% if dev_status == 'todo' %} device-card-todo{% endif %}" href="{{ '/download/' | append: slug | append: '/' | relative_url }}"
+        {% include device-type.html slug=slug device=device %}
+        {% if rel_status == "supported" %}{% assign dev_status = "released" %}{% else %}{% assign dev_status = "testing" %}{% endif %}
+        <a class="device-card" href="{{ '/download/' | append: slug | append: '/' | relative_url }}"
            data-type="{{ device_type }}"
            data-status="{{ dev_status }}"
            data-brand="{{ device.brand | downcase }}"
@@ -106,20 +97,21 @@ description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxe
       {% for mfr in sorted_manufacturers %}
         {% assign mfr_count = 0 %}
         {% for d in devices_data %}
-          {% if d[1].brand == mfr.id and d[1].dropped != true %}
+          {% assign d_slug = d[0] %}{% assign d_rel = release_devices[d_slug] %}
+          {% if d[1].brand == mfr.id and d[1].dropped != true and d_rel %}
             {% assign mfr_count = mfr_count | plus: 1 %}
           {% endif %}
         {% endfor %}
         {% if mfr_count > 0 %}
-        <a href="{{ mfr.url }}" target="_blank" rel="noreferrer" class="manufacturer-card" title="{{ mfr.name }}">
+        {% if mfr.url %}<a href="{{ mfr.url }}" target="_blank" rel="noreferrer" class="manufacturer-card" title="{{ mfr.name }}">{% else %}<div class="manufacturer-card" title="{{ mfr.name }}">{% endif %}
           <div class="mfr-logo">
-            <img src="{{ mfr.logo_image | relative_url }}" alt="{{ mfr.name }}" loading="lazy" />
+            {% if mfr.logo_image %}<img src="{{ mfr.logo_image | relative_url }}" alt="{{ mfr.name }}" loading="lazy" />{% else %}<span class="mfr-logo-text" aria-hidden="true">{{ mfr.name | slice: 0 }}</span>{% endif %}
           </div>
           <div class="mfr-info">
             <strong>{{ mfr.name }}</strong>
             <span class="mfr-count">{{ mfr_count }} device{% if mfr_count != 1 %}s{% endif %}</span>
           </div>
-        </a>
+        {% if mfr.url %}</a>{% else %}</div>{% endif %}
         {% endif %}
       {% endfor %}
     </div>
@@ -164,7 +156,7 @@ description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxe
 }
 .filter-btn:hover { color: var(--text, #f4f6fb); border-color: var(--accent, #2bb0e9); }
 .filter-btn.active { background: var(--accent, #2bb0e9); color: #030915; border-color: var(--accent, #2bb0e9); }
-.filter-btn span { opacity: 0.6; font-size: 0.75em; }
+.filter-btn span { opacity: 0.85; font-size: 0.75em; }
 .device-count { font-size: 0.8rem; color: var(--text-muted, #b2bed1); margin: 0 0 1rem; }
 .device-grid {
   display: grid;
@@ -232,6 +224,7 @@ description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxe
 .device-status-todo { color: #fca5a5; background: rgba(239,68,68,0.15); }
 .device-card-todo { opacity: 0.5; }
 .manufacturer-section { margin-top: 3rem; }
+.mfr-logo-text { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--border, rgba(255,255,255,0.15)); font-weight: 700; font-size: 1.3rem; color: var(--text-muted); }
 .manufacturer-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -267,21 +260,32 @@ description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxe
   var statusFilters = document.getElementById('status-filters');
   var cards = Array.from(grid.querySelectorAll('.device-card'));
   var activeType = 'all';
-  var activeStatus = 'all';
+  // Supported devices by default; experimental ones only when asked for.
+  var activeStatus = 'released';
 
-  // Count per type
-  var typeCounts = {};
-  cards.forEach(function(c) {
-    var t = c.dataset.type || 'unknown';
-    typeCounts[t] = (typeCounts[t] || 0) + 1;
-  });
-  document.getElementById('count-all').textContent = '(' + cards.length + ')';
-  ['handheld','sbc','tvbox','pc','console'].forEach(function(t) {
-    var el = document.getElementById('count-' + t);
-    if (el) el.textContent = typeCounts[t] ? '(' + typeCounts[t] + ')' : '(0)';
-  });
+  function statusMatches(card) {
+    return activeStatus === 'all' || (card.dataset.status || '') === activeStatus;
+  }
+
+  // Count per type, among the devices of the selected status
+  function updateCounts() {
+    var typeCounts = {};
+    var total = 0;
+    cards.forEach(function(c) {
+      if (!statusMatches(c)) return;
+      var t = c.dataset.type || 'unknown';
+      typeCounts[t] = (typeCounts[t] || 0) + 1;
+      total++;
+    });
+    document.getElementById('count-all').textContent = '(' + total + ')';
+    ['handheld','sbc','tvbox','pc','console'].forEach(function(t) {
+      var el = document.getElementById('count-' + t);
+      if (el) el.textContent = typeCounts[t] ? '(' + typeCounts[t] + ')' : '(0)';
+    });
+  }
 
   function filter() {
+    updateCounts();
     var q = search.value.toLowerCase();
     var visible = 0;
     cards.forEach(function(card) {
@@ -289,9 +293,8 @@ description: Download REG Linux for your device — 186 handhelds, SBCs, TV boxe
       var brand = card.dataset.brand || '';
       var soc = card.dataset.soc || '';
       var type = card.dataset.type || '';
-      var status = card.dataset.status || 'todo';
       var matchesType = activeType === 'all' || type === activeType;
-      var matchesStatus = activeStatus === 'all' || status === activeStatus;
+      var matchesStatus = statusMatches(card);
       var matchesSearch = !q || title.indexOf(q) >= 0 || brand.indexOf(q) >= 0 || soc.indexOf(q) >= 0;
       var show = matchesType && matchesStatus && matchesSearch;
       card.setAttribute('data-hidden', show ? 'false' : 'true');

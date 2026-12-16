@@ -1,4 +1,4 @@
 ---
 layout: device
-title: Mangmi Air X
+title: MANGMI Air X
 ---

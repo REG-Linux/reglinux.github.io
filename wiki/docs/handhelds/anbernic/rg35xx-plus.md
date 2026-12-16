@@ -3,10 +3,13 @@ title: Anbernic RG35XX Plus
 description: REG Linux on Anbernic RG35XX Plus powered by Allwinner H700.
 manufacturer: Anbernic
 slug: anbernic/rg35xx-plus
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 17:04:42
 ---
 
 # Anbernic RG35XX Plus
+
+!!! warning "Experimental in REG Linux 26.12"
+    An image for this device is part of the REG Linux 26.12 release, as experimental. One image for every Anbernic H700 handheld; pick the device tree for your model, see [Anbernic H700 device trees](https://reglinux.org/wiki/handhelds/anbernic/h700-device-trees/).
 
 
 ## Hardware & Compatibility

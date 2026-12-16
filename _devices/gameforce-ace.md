@@ -1,4 +1,4 @@
 ---
 layout: device
-title: Gameforce ACE
+title: GameForce Ace
 ---

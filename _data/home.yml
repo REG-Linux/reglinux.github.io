@@ -7,7 +7,7 @@ hero:
 
 stats:
 - icon: "\U0001F4F1"
-  label: "186 devices"
+  label: "%DEVICES% devices"
 - icon: "\U0001F3AE"
   label: "50+ systems"
 - icon: "\U0001F3AF"

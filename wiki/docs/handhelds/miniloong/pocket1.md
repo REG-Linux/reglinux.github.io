@@ -3,10 +3,13 @@ title: MiniLoong Pocket 1
 description: REG Linux on MiniLoong Pocket 1 powered by Rockchip RK3566/RK3568.
 manufacturer: MiniLoong
 slug: miniloong/pocket1
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 17:04:42
 ---
 
 # MiniLoong Pocket 1
+
+!!! warning "Experimental in REG Linux 26.12"
+    An image for this device is part of the REG Linux 26.12 release, as experimental. No tester owns this device.
 
 
 ## Hardware & Compatibility

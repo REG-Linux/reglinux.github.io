@@ -39,15 +39,15 @@ REG Linux device coverage is tracked here. Status values are editable in
 | [Firefly Station M2 / ROC-RK3566-PC](https://reglinux.org/wiki/sbcs/firefly-station-m2-roc-rk3566-pc/) | Firefly | Rockchip RK3566 | unknown |  |
 | [Firefly Station M3 / ROC-RK3588S-PC](https://reglinux.org/wiki/sbcs/firefly-station-m3-roc-rk3588s-pc/) | Firefly | Rockchip RK3588 | unknown |  |
 | [Firefly Station P2 / ROC-RK3568-PC](https://reglinux.org/wiki/sbcs/firefly-station-p2-roc-rk3568-pc/) | Firefly | Rockchip RK3568 | unknown |  |
-| [Gameforce ACE](https://reglinux.org/wiki/handhelds/gameforce/gameforce-ace/) | Gameforce | Rockchip RK3588 | unknown |  |
+| [GameForce Ace](https://reglinux.org/wiki/handhelds/gameforce/gameforce-ace/) | Gameforce | Rockchip RK3588 | unknown |  |
 | [Gameforce CHI](https://reglinux.org/wiki/sbcs/gameforce-chi/) | Gameforce | Rockchip RK3326 | unknown |  |
-| [HardKernel ODROID C2](https://reglinux.org/wiki/sbcs/hardkernel-odroid-c2/) | HardKernel | Amlogic S905(X) | unknown |  |
+| [Hardkernel ODROID-C2](https://reglinux.org/wiki/sbcs/hardkernel-odroid-c2/) | HardKernel | Amlogic S905(X) | unknown |  |
 | [HardKernel ODROID C4](https://reglinux.org/wiki/sbcs/hardkernel-odroid-c4/) | HardKernel | Amlogic S905X3 | unknown |  |
 | [HardKernel ODROID C5](https://reglinux.org/wiki/sbcs/hardkernel-odroid-c5/) | HardKernel | Amlogic S905X5M | unknown |  |
 | [HardKernel ODROID Go Super](https://reglinux.org/wiki/handhelds/hardkernel/odroid-go-super/) | HardKernel | Rockchip RK3326 | unknown |  |
 | [HardKernel ODROID GO Ultra](https://reglinux.org/wiki/handhelds/hardkernel/odroid-go-ultra/) | HardKernel | Amlogic S922X | unknown |  |
 | [HardKernel ODROID M1](https://reglinux.org/wiki/sbcs/hardkernel-odroid-m1/) | HardKernel | Rockchip RK3568 | unknown |  |
-| [HardKernel ODROID XU3/XU4](https://reglinux.org/wiki/sbcs/hardkernel-odroid-xu3-xu4/) | HardKernel | Samsung Exynos 5422 | unknown |  |
+| [Hardkernel ODROID-XU3/XU4](https://reglinux.org/wiki/sbcs/hardkernel-odroid-xu3-xu4/) | HardKernel | Samsung Exynos 5422 | unknown |  |
 | [Khadas Edge 2](https://reglinux.org/wiki/sbcs/khadas-edge-2/) | Khadas | Rockchip RK3588 | unknown |  |
 | [Khadas VIM 1](https://reglinux.org/wiki/sbcs/khadas-vim-1/) | Khadas | Amlogic S905(X) | unknown |  |
 | [Khadas VIM 1S](https://reglinux.org/wiki/sbcs/khadas-vim-1s/) | Khadas | Amlogic S905Y4 | unknown |  |
@@ -85,7 +85,7 @@ REG Linux device coverage is tracked here. Status values are editable in
 | [Raspberry Pi Zero](https://reglinux.org/wiki/sbcs/raspberry-pi-zero/) | Raspberry | Broadcom BCM2835 | unknown |  |
 | [Raspberry Pi Zero 2](https://reglinux.org/wiki/sbcs/raspberry-pi-zero-2/) | Raspberry | Broadcom BCM2837 | unknown |  |
 | [Retroid Pocket 5](https://reglinux.org/wiki/handhelds/retroid/retroid-pocket-5/) | Retroid | Qualcomm SD865 (SM8250) | unknown |  |
-| [Retroid Pocket Flip2](https://reglinux.org/wiki/handhelds/retroid/retroid-pocket-flip2/) | Retroid | Qualcomm SD865 (SM8250) | unknown |  |
+| [Retroid Pocket Flip 2](https://reglinux.org/wiki/handhelds/retroid/retroid-pocket-flip2/) | Retroid | Qualcomm SD865 (SM8250) | unknown |  |
 | [Retroid Pocket Mini](https://reglinux.org/wiki/handhelds/retroid/retroid-pocket-mini/) | Retroid | Qualcomm SD865 (SM8250) | unknown |  |
 | [RGB10 Max 3](https://reglinux.org/wiki/handhelds/powkiddy/rgb10-max-3/) | Powkiddy | Rockchip RK3566 | unknown |  |
 | [RGB20SX](https://reglinux.org/wiki/handhelds/powkiddy/rgb20sx/) | Powkiddy | Rockchip RK3566 | unknown |  |

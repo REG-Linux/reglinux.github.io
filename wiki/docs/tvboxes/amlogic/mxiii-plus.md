@@ -3,10 +3,13 @@ title: MXIII Plus TV Box
 description: REG Linux on MXIII Plus TV Box powered by Amlogic S812.
 manufacturer: Amlogic
 slug: amlogic/mxiii-plus
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 17:04:42
 ---
 
 # MXIII Plus TV Box
+
+!!! warning "Experimental in REG Linux 26.12"
+    An image for this device is part of the REG Linux 26.12 release, as experimental. It has not been tested on this release yet.
 
 
 ## Hardware & Compatibility

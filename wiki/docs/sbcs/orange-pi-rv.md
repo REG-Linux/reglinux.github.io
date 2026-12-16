@@ -1,7 +1,9 @@
 ---
 title: Orange Pi Rv
 description: Orange Pi Rv pairs the StarFive JH7110 SoC with the REG Linux stack for a polished retro console.
-generated: 2026-11-24 11:02:08
+generated: 2026-12-15 17:04:42
+search:
+  exclude: true
 ---
 
 # Orange Pi Rv
@@ -20,7 +22,7 @@ Orange Pi Rv pairs the StarFive JH7110 SoC with the REG Linux stack for a polish
 
 2. Flash to storage. Use balenaEtcher, Raspberry Pi Imager, or `dd` to write the image to an SD card or eMMC. Make sure to verify the checksum before booting.
 
-3. First boot setup. Insert the media into your Orange Pi Rv, power on, and let REG Linux expand the filesystem. Pair controllers inside EmulationStation once prompted.
+3. First boot setup. Insert the media into your Orange Pi Rv, power on, and let REG Linux expand the filesystem. Pair controllers inside REG Station once prompted.
 
 ## Resources
 
