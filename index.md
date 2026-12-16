@@ -63,7 +63,7 @@ preload_image: /assets/images/logo-regstation.webp
         <img src="https://img.shields.io/github/stars/REG-Linux/REG-Linux?style=flat-square&logo=github&label=GitHub%20Stars&color=2bb0e9" alt="GitHub Stars" loading="lazy" />
       </a>
       <a href="https://discord.gg/a9HH4ZpVqp" target="_blank" rel="noreferrer">
-        <img src="https://img.shields.io/discord/885430145677164554?style=flat-square&logo=discord&label=Discord&color=5865F2" alt="Discord Members" loading="lazy" />
+        <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2Fa9HH4ZpVqp%3Fwith_counts%3Dtrue&amp;query=%24.approximate_member_count&amp;label=Discord&amp;suffix=%20members&amp;logo=discord&amp;logoColor=white&amp;color=5865F2&amp;style=flat-square" alt="Discord members" loading="lazy" />
       </a>
       <a href="https://github.com/REG-Linux/REG-Linux" target="_blank" rel="noreferrer">
         <img src="https://img.shields.io/github/commit-activity/m/REG-Linux/REG-Linux?style=flat-square&logo=github&label=Monthly%20Commits&color=22c55e" alt="Monthly Commits" loading="lazy" />
