@@ -156,7 +156,7 @@ description: Download REG Linux 26.12 for your handheld, single-board computer o
 }
 .filter-btn:hover { color: var(--text, #f4f6fb); border-color: var(--accent, #2bb0e9); }
 .filter-btn.active { background: var(--accent, #2bb0e9); color: #030915; border-color: var(--accent, #2bb0e9); }
-.filter-btn span { opacity: 0.6; font-size: 0.75em; }
+.filter-btn span { opacity: 0.85; font-size: 0.75em; }
 .device-count { font-size: 0.8rem; color: var(--text-muted, #b2bed1); margin: 0 0 1rem; }
 .device-grid {
   display: grid;

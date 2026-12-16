@@ -10,24 +10,19 @@ theme:
   logo: assets/logo.svg
   favicon: assets/favicon.png
   palette:
-  - media: "(prefers-color-scheme)"
+  # Dark first: it is the default for every visitor, light is one click away.
+  - scheme: slate
+    primary: custom
+    accent: custom
     toggle:
-      icon: material/brightness-auto
+      icon: material/brightness-4
       name: Switch to light mode
-  - media: "(prefers-color-scheme: light)"
-    scheme: default
+  - scheme: default
     primary: custom
     accent: custom
     toggle:
       icon: material/brightness-7
       name: Switch to dark mode
-  - media: "(prefers-color-scheme: dark)"
-    scheme: slate
-    primary: custom
-    accent: custom
-    toggle:
-      icon: material/brightness-4
-      name: Switch to system preference
   features:
   - navigation.sections
   - search.suggest
