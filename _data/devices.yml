@@ -88,6 +88,18 @@ anbernic-rg-ds:
 
 
     Download the current RK3566/RK3568 REG Linux image from the REG Linux download page. Flash it to an SD card.'
+anbernic-rg-ds-plus:
+  title: Anbernic Rg DS Plus
+  brand: Anbernic
+  type: handheld
+  manufacturer:
+  - Anbernic
+  soc:
+  - Rockchip RK3566/RK3568
+  image: /assets/images/anbernic-rg-ds-plus.webp
+  board_url: https://reglinux.org/wiki/handhelds/anbernic/rg-ds-plus/
+  description: REG Linux image for Anbernic Rg DS Plus powered by Rockchip RK3566/RK3568.
+  lede: Anbernic Rg DS Plus pairs the Rockchip RK3566/RK3568 SoC with the REG Linux stack for a polished retro console.
 anbernic-rg-vita:
   title: Anbernic
   brand: Anbernic
@@ -2707,6 +2719,30 @@ retroid-pocket-rpnova:
   board_url: https://reglinux.org/wiki/handhelds/retroid/pocket-rpnova/
   description: REG Linux image for Retroid Pocket Rpnova powered by Qualcomm 8gen2 (SM8550).
   lede: Retroid Pocket Rpnova pairs the Qualcomm 8gen2 (SM8550) SoC with the REG Linux stack for a polished retro console.
+rg406v:
+  title: Unknown RG406V
+  brand: Unknown
+  type: handheld
+  manufacturer:
+  - Unknown
+  soc:
+  - Unknown UMS9620
+  image: /assets/images/rg406v.webp
+  board_url: https://reglinux.org/wiki/handhelds/unknown/rg406v/
+  description: REG Linux image for Unknown RG406V powered by Unknown UMS9620.
+  lede: Unknown RG406V pairs the Unknown UMS9620 SoC with the REG Linux stack for a polished retro console.
+rg52mini:
+  title: Unknown RG52 MINI
+  brand: Unknown
+  type: handheld
+  manufacturer:
+  - Unknown
+  soc:
+  - Unknown RK3562
+  image: /assets/images/rg52mini.webp
+  board_url: https://reglinux.org/wiki/handhelds/unknown/rg52mini/
+  description: REG Linux image for Unknown RG52 MINI powered by Unknown RK3562.
+  lede: Unknown RG52 MINI pairs the Unknown RK3562 SoC with the REG Linux stack for a polished retro console.
 rs97:
   title: RS-97
   brand: Unbranded
